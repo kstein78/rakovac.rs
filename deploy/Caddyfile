@@ -252,6 +252,27 @@ stein-1.com, www.stein-1.com {
 www.7pro8.rs {
 	root * /srv/rakovac/7pro8/current
 	encode zstd gzip
+
+	# "/" opens the language the visitor chose before in the switcher (cookie p8lang, kept a year),
+	# otherwise the browser's first language: Serbian, Croatian, Bosnian, Montenegrin -> /sr/,
+	# German -> /de/, everything else -> /en/. The site's own /index.html does the same in JS as a fallback.
+	map {header.Accept-Language} {p8lang} {
+		~^(sr|hr|bs|sh|cnr|me)\b sr
+		~^de\b de
+		default en
+	}
+	@prohome path /
+	@procsr header_regexp Cookie (^|;\s*)p8lang=sr(;|$)
+	@procen header_regexp Cookie (^|;\s*)p8lang=en(;|$)
+	@procde header_regexp Cookie (^|;\s*)p8lang=de(;|$)
+	route @prohome {
+		header Vary "Accept-Language, Cookie"
+		redir @procsr /sr/ 302
+		redir @procen /en/ 302
+		redir @procde /de/ 302
+		redir * /{p8lang}/ 302
+	}
+
 	file_server
 
 	header {
