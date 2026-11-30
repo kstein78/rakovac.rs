@@ -94,3 +94,15 @@ if [ -z "${STEIN_SKIP:-}" ] && [ "$(id -un)" = deploy ]; then
   timeout 5m bash "$repo/deploy/stein-update" >> "$BASE/stein/update.log" 2>&1 \
     || echo "warning: stein.today update failed, see $BASE/stein/update.log (rakovac.rs is live anyway)" >&2
 fi
+
+# www.7pro8.rs (ready-made static files from github.com/kstein78/7pro8-site, see deploy/7pro8-update): the same as
+# stein.today — the deploy user's cron runs it every minute, and it runs once now. Errors are only logged.
+if [ -z "${P8_SKIP:-}" ] && [ "$(id -un)" = deploy ]; then
+  mkdir -p "$BASE/7pro8"
+  cronline="* * * * * bash $repo/deploy/7pro8-update >> $BASE/7pro8/update.log 2>&1"
+  { crontab -l 2>/dev/null | grep -F 'deploy/7pro8-update' >/dev/null; } \
+    || { { crontab -l 2>/dev/null || true; echo "$cronline"; } | crontab -; } \
+    || echo "warning: could not install the 7pro8.rs cron entry" >&2
+  timeout 5m bash "$repo/deploy/7pro8-update" >> "$BASE/7pro8/update.log" 2>&1 \
+    || echo "warning: 7pro8.rs update failed, see $BASE/7pro8/update.log (rakovac.rs is live anyway)" >&2
+fi

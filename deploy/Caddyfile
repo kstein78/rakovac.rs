@@ -246,3 +246,36 @@ stein-1.com, www.stein-1.com {
 		redir https://stein.today/en/cv/ 301
 	}
 }
+
+# www.7pro8.rs (7PRO8 DOO, repo github.com/kstein78/7pro8-site): ready-made static files from its branch "live",
+# switched every minute by deploy/7pro8-update into /srv/rakovac/7pro8/current. Canonical address: www.7pro8.rs.
+www.7pro8.rs {
+	root * /srv/rakovac/7pro8/current
+	encode zstd gzip
+	file_server
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		X-Frame-Options "SAMEORIGIN"
+		-Server
+	}
+	@prohtml path / *.html */
+	header @prohtml Cache-Control "no-cache"
+	header /version.txt Cache-Control "no-store"
+	# CSS and JS have fixed names, so they are revalidated; photos and fonts are kept a week.
+	header /static/css/* Cache-Control "no-cache"
+	header /static/js/* Cache-Control "no-cache"
+	header /static/img/* Cache-Control "public, max-age=604800"
+	header /static/fonts/* Cache-Control "public, max-age=604800"
+
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+}
+
+7pro8.rs {
+	redir https://www.7pro8.rs{uri} permanent
+}
