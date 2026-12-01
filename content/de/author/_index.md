@@ -9,7 +9,7 @@ hide_children: true
 portrait: author-kosta
 ---
 
-Ich bin Konstantin Stein, für meine Nachbarn Kosta. Heute dreht sich meine Arbeit um Kreativität, Promotion und den Aufbau neuer Projekte mit Hilfe künstlicher Intelligenz. Diese Website ist eines davon: Ich mache sie gemeinsam mit Claude, einem KI-Modell von Anthropic. Mehr über meine Projekte finden Sie auf meiner persönlichen Website, [stein-1.com](https://stein-1.com). Hier in Rakovac verantworte ich außerdem die Geschäftsentwicklung und internationale Partnerschaften von [7pro8]({{< relref "business/7pro8" >}}), einem örtlichen Unternehmen, das Trennwände für Luxusfahrzeuge baut: [www.7pro8.rs](https://www.7pro8.rs/).
+Ich bin Konstantin Stein, für meine Nachbarn Kosta. Heute dreht sich meine Arbeit um Kreativität, Promotion und den Aufbau neuer Projekte mit Hilfe künstlicher Intelligenz. Diese Website ist eines davon: Ich mache sie gemeinsam mit Claude, einem KI-Modell von Anthropic. Mehr über meine Projekte finden Sie auf meiner persönlichen Website, [stein-1.com](https://stein-1.com). Hier in Rakovac unterstütze ich außerdem [7pro8]({{< relref "business/7pro8" >}}), ein örtliches Unternehmen, das Trennwände für Luxusfahrzeuge baut, bei der Geschäftsentwicklung und bei internationalen Partnerschaften: [www.7pro8.rs](https://www.7pro8.rs/).
 
 Ich bin in Charkiw geboren und habe viele Jahre große digitale Medien geleitet. Seit Juni 2023 lebe ich mit meiner Frau und unseren zwei Töchtern in Stari Rakovac: Die ältere kam 2020 zur Welt, die jüngere 2025, schon hier in Serbien. Was ich für das Dorf tue und was ich gemeinsam lösen möchte: [Meine Vorschläge für Rakovac]({{< relref "author/kosta" >}}).
 

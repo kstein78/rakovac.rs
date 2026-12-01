@@ -9,7 +9,7 @@ hide_children: true
 portrait: author-kosta
 ---
 
-Konstantin Stein vagyok, a szomszédaimnak egyszerűen Kosta. Mostanában a munkám a kreativitásról, a promócióról és arról szól, hogy mesterséges intelligencia segítségével új projekteket építsek. Ez a weboldal is ezek egyike: Claude-dal, az Anthropic MI-modelljével együtt készítem. A projektjeimről bővebben a személyes weboldalamon olvashat: [stein-1.com](https://stein-1.com). Itt, Rakovacon a [7pro8]({{< relref "business/7pro8" >}}) helyi cég üzletfejlesztéséért és nemzetközi partnerségeiért is felelek; a cég luxusautókba gyárt elválasztófalakat: [www.7pro8.rs](https://www.7pro8.rs/).
+Konstantin Stein vagyok, a szomszédaimnak egyszerűen Kosta. Mostanában a munkám a kreativitásról, a promócióról és arról szól, hogy mesterséges intelligencia segítségével új projekteket építsek. Ez a weboldal is ezek egyike: Claude-dal, az Anthropic MI-modelljével együtt készítem. A projektjeimről bővebben a személyes weboldalamon olvashat: [stein-1.com](https://stein-1.com). Itt, Rakovacon a [7pro8]({{< relref "business/7pro8" >}}) helyi cégnek is segítek az üzletfejlesztésben és a nemzetközi partnerségekben; a cég luxusautókba gyárt elválasztófalakat: [www.7pro8.rs](https://www.7pro8.rs/).
 
 Harkivban születtem, és sok évig nagy digitális médiumokat vezettem. 2023 júniusa óta Stari Rakovacon élek a feleségemmel és két lányunkkal: az idősebb 2020-ban, a fiatalabb 2025-ben született, már itt, Szerbiában. Mit teszek a faluért, és mit oldanék meg közösen: [Javaslataim Rakovacnak]({{< relref "author/kosta" >}}).
 
