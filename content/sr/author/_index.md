@@ -9,7 +9,7 @@ hide_children: true
 portrait: author-kosta
 ---
 
-Zovem se Konstantin Stein, a komšijama sam Kosta. Danas se bavim kreativnim radom, promocijom i stvaranjem novih projekata uz pomoć veštačke inteligencije. Ovaj sajt je jedan od njih: pravim ga zajedno sa Claude-om, AI modelom kompanije Anthropic. Više o mojim projektima nalazi se na mom ličnom sajtu, [stein-1.com](https://stein-1.com).
+Zovem se Konstantin Stein, a komšijama sam Kosta. Danas se bavim kreativnim radom, promocijom i stvaranjem novih projekata uz pomoć veštačke inteligencije. Ovaj sajt je jedan od njih: pravim ga zajedno sa Claude-om, AI modelom kompanije Anthropic. Više o mojim projektima nalazi se na mom ličnom sajtu, [stein-1.com](https://stein-1.com). Ovde u Rakovcu sam zadužen i za razvoj poslovanja i međunarodna partnerstva firme [7pro8]({{< relref "business/7pro8" >}}), koja proizvodi pregrade za luksuzna vozila: [www.7pro8.rs](https://www.7pro8.rs/).
 
 Rođen sam u Harkovu i dugo sam vodio velike digitalne medije. Od juna 2023. živim u Starom Rakovcu sa suprugom i dve ćerke: starija je rođena 2020, a mlađa 2025, već ovde, u Srbiji. Šta radim za selo i šta bih voleo da zajedno rešimo: [Moji predlozi za Rakovac]({{< relref "author/kosta" >}}).
 

@@ -28,6 +28,7 @@ KEEP_WORDS = {
     # foreign names, brands and abbreviations that Serbian Cyrillic texts also write in Latin
     'Google', 'YouTube', 'Facebook', 'Instagram', 'Threads', 'Telegram', 'Viber', 'Viberu', 'Viberom', 'Vibera', 'WhatsApp', 'WhatsAppa',
     'OpenStreetMap', 'Wikiloc', 'Strava', 'GPX', 'GPS', 'QR', 'CSS', 'HTML', 'PDF', 'ZIP', 'SVG', 'PNG', 'MIT',
+    'Mercedes', 'Benz', 'Range', 'Rover', 'Cadillac',  # car brands on business/7pro8
     'CC', 'BY', 'SA', 'OFL', 'Anthropic', 'Claude', 'Claude-om', 'Wikimedia', 'Commons', 'Booking', 'Windows',
     'Leaflet', 'Mistrowitz', 'Futtak', 'Neusatz', 'Forrest', 'Relax', 'Spa', 'Resort', 'Mövenpick', 'Salaxia',
     'Imperator', 'Demeter', 'Invent', 'SR', 'MAS', 'IPA', 'AMSS', 'Literata', 'Rakovac.rs', 'rakovac', 'rs',
