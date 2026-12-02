@@ -534,6 +534,15 @@
    "status": "skipped",
    "title": "Nemanja Vilić resigned as deputy president of the Beočin municipal assembly",
    "reason": "politics, no direct effect on residents"
+  },
+  {
+   "key": "run:2026-12-02-2208",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "seen": "2026-12-02",
+   "date": "2026-12-02",
+   "status": "skipped",
+   "title": "Run 2 Dec 22:08: nothing new. ED NoviSad Dan_0–3 (02–05.12): Vršac, Zrenjanin, Kikinda, Sr. Mitrovica, Novi Sad, Subotica — no Beočin/Bač rows, 05.12 empty; beocin.rs newest id 2573, Javni pozivi unchanged; beocinuzivo — nothing new (Mesne zajednice 06.11, Crveni krst 04.11 — old), servisne newest 25.11; bac.rs unchanged; meteoalarm 02–04.12 Bačka/Srem yellow (_2), 05.12 none; FB JKP newest 25.11; РАКОВАЦ — puppy near Čerević (seen); «моје село» — political repost; Sve i svašta — live-sale ad; WebSearch — only old items.",
+   "reason": "nothing new; Claude in Chrome worked, own tab closed"
   }
  ]
 }
