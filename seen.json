@@ -525,6 +525,15 @@
    "status": "skipped",
    "title": "Run 2 Dec 20:10: nothing new. ED NoviSad Dan_0–3 (02–05.12): Vršac, Zrenjanin, Kikinda, Sr. Mitrovica, Novi Sad, Subotica — no Beočin/Bač rows, 05.12 empty. beocin.rs newest id 2573, Javni pozivi unchanged; beocinuzivo — sport/library only, servisne newest 25.11; bac.rs unchanged (newest: grant training); meteoalarm 02–04.12 Bačka/Srem yellow (_2), 05.12 none; FB JKP newest 25.11; РАКОВАЦ — puppy near Čerević (already seen), reposts; «моје село» — repost 05:34; Sve i svašta — ads/live sales; WebSearch Beočin/Vajska/Provala/Dunav — only old.",
    "reason": "nothing new since run 18:00; Claude in Chrome worked, own tab closed"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/nemanja-vilic-podneo-ostavku-skupstina-opstine-beocin/",
+   "site": "rakovac.rs",
+   "seen": "2026-12-02",
+   "date": "2026-12-02",
+   "status": "skipped",
+   "title": "Nemanja Vilić resigned as deputy president of the Beočin municipal assembly",
+   "reason": "politics, no direct effect on residents"
   }
  ]
 }
