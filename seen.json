@@ -516,6 +516,15 @@
    "date": "2026-12-02",
    "status": "skipped",
    "title": "Run 2 Dec 18:00: nothing new. ED NoviSad Dan_0–3 (02–05.12): Vršac, Zrenjanin, Kikinda, Sr. Mitrovica, Novi Sad, Subotica — no Beočin/Bač rows, 05.12 empty. beocin.rs newest id 2573; beocinuzivo — nothing new (servisne newest 25.11); bac.rs — nothing new (newest «Održana obuka za korisnike grantova»); meteoalarm 02–04.12 Bačka/Srem yellow (_2), 05.12 none; FB JKP newest 25.11; RAKOVAC — blind dog search and Čerević puppy (private, seen), political repost; «moje selo» — ads (badger fat, cleaning firm), «16 dana aktivizma» repost; Sve i svašta — ads/live sale; WebSearch Beočin/Rakovac, Vajska/Bač/Provala, Danube — only old."
+  },
+  {
+   "key": "run:2026-12-02-2010",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "seen": "2026-12-02",
+   "date": "2026-12-02",
+   "status": "skipped",
+   "title": "Run 2 Dec 20:10: nothing new. ED NoviSad Dan_0–3 (02–05.12): Vršac, Zrenjanin, Kikinda, Sr. Mitrovica, Novi Sad, Subotica — no Beočin/Bač rows, 05.12 empty. beocin.rs newest id 2573, Javni pozivi unchanged; beocinuzivo — sport/library only, servisne newest 25.11; bac.rs unchanged (newest: grant training); meteoalarm 02–04.12 Bačka/Srem yellow (_2), 05.12 none; FB JKP newest 25.11; РАКОВАЦ — puppy near Čerević (already seen), reposts; «моје село» — repost 05:34; Sve i svašta — ads/live sales; WebSearch Beočin/Vajska/Provala/Dunav — only old.",
+   "reason": "nothing new since run 18:00; Claude in Chrome worked, own tab closed"
   }
  ]
 }
