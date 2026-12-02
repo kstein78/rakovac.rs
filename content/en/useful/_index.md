@@ -23,6 +23,10 @@ groups:
     url_label: gsp_timetable
   - name: Ferry Beočin – Futog
     what: 'Across the Danube to Futog and Bačka, every hour, but call before you go: it does not always run. [Timetable, prices and phone](/en/nearby/ferry-beocin-futog/).'
+    phone: "+381 64 28 13 481"
+  - name: Ferry Banoštor – Begeč
+    what: 'The small ferry Jole in Banoštor, 17 km by road: from 7:00 until dusk, no timetable; it kept running in summer 2026 when the Beočin ferry stopped. [Hours, prices and phone](/en/nearby/ferry-banostor-begec/).'
+    phone: "+381 66 056 239"
 - id: park-fee
   title: 'Fruška Gora National Park: fee for cars and visitors'
   intro: '**Since 5 November 2026** the national park charges cars electronically: 100 dinars for up to an hour, 300 a day. Residents of 20 nearby municipalities, Beočin with Rakovac among them, do not pay and need not register. Prices, exemptions and how to pay: [Fruška Gora park fee](/en/useful/fruska-gora-park-fee/).'

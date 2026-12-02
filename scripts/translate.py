@@ -37,8 +37,8 @@ API_URL = (os.environ.get('TRANSLATE_API_URL') or 'https://api.anthropic.com').r
 # Front matter: free text / structured fields with text inside / everything else must stay identical.
 TEXT_KEYS = {'title', 'linkTitle', 'kicker', 'slogan', 'summary', 'lead', 'tile', 'list_title',
              'featured_title', 'sections_title', 'years', 'sort_name', 'address', 'seo_title', 'seo_description'}
-STRUCT_KEYS = {'facts', 'videos', 'keyfacts', 'groups', 'group_titles'}
-LOCKED_LEAVES = {'id', 'url', 'url_label', 'coords', 'phone', 'website', 'email', 'key', 'map'}
+STRUCT_KEYS = {'facts', 'videos', 'keyfacts', 'groups', 'group_titles', 'callbox'}
+LOCKED_LEAVES = {'id', 'url', 'url_label', 'coords', 'phone', 'local', 'website', 'email', 'key', 'map'}
 # Shortcode parameters that must not change (the rest, e.g. title/caption/name, are text).
 LOCKED_PARAMS = {'key', 'id', 'class', 'type', 'level', 'start', 'src', 'icon', 'latin'}
 LOCAL_KEYS = {'translation_locked', 'slug'}  # keys only a translation may have (slug = its own URL word, e.g. for Serbian search)

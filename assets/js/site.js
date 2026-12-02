@@ -409,4 +409,15 @@ document.addEventListener('DOMContentLoaded', function () {
       if (Math.abs(dx) > 50) { show(cur + (dx < 0 ? 1 : -1)); setPlay(!!timer); }
     });
   });
+
+  /* Call box (ferry pages): once the highlighted phone block has scrolled out of view, keep the main number(s)
+     in a slim bar at the bottom of the screen. */
+  (function () {
+    var box = document.getElementById('callbox'), bar = document.getElementById('callbar');
+    if (!box || !bar || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (es) {
+      var e = es[0];
+      bar.hidden = e.isIntersecting || e.boundingClientRect.top > 0;
+    }).observe(box);
+  })();
 });

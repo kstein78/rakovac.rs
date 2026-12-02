@@ -23,6 +23,10 @@ groups:
     url_label: gsp_timetable
   - name: Beočin–Futak komp
     what: 'Át a Dunán Futakra és Bácskába, óránként, de indulás előtt telefonáljon: nem mindig jár. [Menetrend, árak és telefon](/hu/nearby/ferry-beocin-futog/).'
+    phone: "+381 64 28 13 481"
+  - name: Banoštor–Begecs komp
+    what: 'A kis Jole komp Banoštorban, 17 km közúton: 7 órától sötétedésig, menetrend nélkül; 2026 nyarán is járt, amikor a beočini komp állt. [Üzemidő, árak és telefon](/hu/nearby/ferry-banostor-begec/).'
+    phone: "+381 66 056 239"
 - id: park-fee
   title: 'Tarcal-hegység (Fruška Gora) Nemzeti Park: díj autókra és látogatókra'
   intro: '**2026. november 5-től** a nemzeti park elektronikusan szed díjat az autóktól: legfeljebb egy órára 100 dinár, napi 300. 20 környező község lakói, köztük Beočin Rakovaccal, nem fizetnek és nem regisztrálnak. Árak, mentességek, fizetés: [Fruška Gora parkdíj](/hu/useful/fruska-gora-park-fee/).'

@@ -23,6 +23,10 @@ groups:
     url_label: gsp_timetable
   - name: Fähre Beočin – Futog
     what: 'Über die Donau nach Futog und in die Batschka, stündlich, aber vorher anrufen: Sie fährt nicht immer. [Fahrplan, Preise und Telefon](/de/nearby/ferry-beocin-futog/).'
+    phone: "+381 64 28 13 481"
+  - name: Fähre Banoštor – Begeč
+    what: 'Die kleine Fähre Jole in Banoštor, 17 km Straße: ab 7 Uhr bis zur Dämmerung, kein Fahrplan; im Sommer 2026 fuhr sie weiter, als die Fähre in Beočin stillstand. [Zeiten, Preise und Telefon](/de/nearby/ferry-banostor-begec/).'
+    phone: "+381 66 056 239"
 - id: park-fee
   title: 'Nationalpark Fruška Gora: Gebühr für Autos und Besucher'
   intro: '**Seit 5. November 2026** erhebt der Nationalpark die Gebühr für Autos elektronisch: 100 Dinar bis zu einer Stunde, 300 pro Tag. Bewohner von 20 umliegenden Gemeinden, darunter Beočin mit Rakovac, zahlen nicht und melden sich nicht an. Preise, Befreiungen, Bezahlung: [Gebühr Fruška Gora](/de/useful/fruska-gora-park-fee/).'

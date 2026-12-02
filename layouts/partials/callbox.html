@@ -1,0 +1,23 @@
+{{/* Highlighted phone block under the page title (front matter `callbox:` with title, note, phones[label, phone, main]).
+  Made for the ferry pages, where visitors kept calling the site's author instead of the ferry.
+  site.js shows a slim bar at the bottom of the screen with the main number(s) once the block has scrolled away. */}}
+{{ with .Params.callbox }}
+{{ $icon := `<svg class="callbox-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5 9 3l1.6 4.2-2 1.5a11 11 0 0 0 6.7 6.7l1.5-2L21 15l-.5 2.4A2.4 2.4 0 0 1 18.2 19 15.2 15.2 0 0 1 5 5.8a2.4 2.4 0 0 1 1.6-2.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>` }}
+<section class="callbox" id="callbox" aria-labelledby="callbox-title" data-pagefind-weight="2">
+  <h2 class="callbox-title" id="callbox-title">{{ $icon | safeHTML }} {{ .title }}</h2>
+  <ul class="callbox-list">
+    {{ range .phones }}
+    <li class="{{ if .main }}is-main{{ end }}">
+      <a class="callbox-num" href="tel:{{ replace .phone " " "" }}">{{ $icon | safeHTML }}<span class="callbox-digits">{{ .local | default .phone }}</span></a>
+      <span class="callbox-label">{{ .label }}</span>
+    </li>
+    {{ end }}
+  </ul>
+  {{ with .note }}<p class="callbox-note">{{ . | markdownify }}</p>{{ end }}
+</section>
+<div class="callbar" id="callbar" hidden data-nosnippet>
+  <span class="callbar-title">{{ .short | default .title }}</span>
+  {{ range .phones }}{{ if .main }}<a class="callbar-num" href="tel:{{ replace .phone " " "" }}">{{ $icon | safeHTML }}<span>{{ .local | default .phone }}</span></a>{{ end }}{{ end }}
+  <a class="callbar-more" href="#callbox">{{ i18n "callbox_more" }}</a>
+</div>
+{{ end }}

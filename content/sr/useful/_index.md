@@ -23,6 +23,10 @@ groups:
     url_label: gsp_timetable
   - name: Skela Beočin – Futog
     what: 'Preko Dunava do Futoga i Bačke, svakog sata, ali pozovite pre polaska: ne radi uvek. [Red vožnje, cene i telefon](/sr/nearby/ferry-beocin-futog/).'
+    phone: "+381 64 28 13 481"
+  - name: Skela Banoštor – Begeč
+    what: 'Mala skela Jole u Banoštoru, 17 km putem: od 7 časova do mraka, bez reda vožnje; radila je leti 2026, kada je beočinska skela stajala. [Radno vreme, cene i telefon](/sr/nearby/skela-banostor-begec/).'
+    phone: "+381 66 056 239"
 - id: park-fee
   title: 'Nacionalni park Fruška gora: naknada za vozila i posetioce'
   intro: '**Od 5. novembra 2026.** nacionalni park elektronski naplaćuje naknadu za vozila: 100 dinara do jednog sata, 300 dnevno. Stanovnici 20 okolnih opština, među njima Beočin sa Rakovcem, ne plaćaju i ne prijavljuju se. Cene, oslobođenja i plaćanje: [Naknada za Frušku goru](/sr/useful/naknada-fruska-gora/).'

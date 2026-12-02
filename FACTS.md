@@ -152,6 +152,11 @@ Kamenolom memorial, on site (Kosta's photos, 2026-09): introductory plaque text 
 | Red sunset photo at the ferry landing = partial solar eclipse at sunset, 12 Aug 2026 (Novi Sad: starts 19:52, sets eclipsed) | B | Kosta; 021.rs 12 Aug 2026 |
 | Summer 2026 low Danube: Beočin–Futog ferry stopped for a while; Banoštor–Begeč ferry kept running, small capacity | C | Kosta, 2026-09-29 |
 | Ferry "Jole" Banoštor–Begeč: from 7:00 (Banoštor) to 17:00 (last from Begeč) | B | ozon.rs 1 Feb 2023 |
+| Ferry Jole Banoštor–Begeč: since 1999; owner Miloš Vince (70), handed over to son Jovan; first 7:00 from Banoštor, last from Begeč 18:00 (Oct 2025, daylight); car 500, lorry ≤5 t 1,000, on foot 70 dinars | B | Sremske novine 26 Oct 2025 |
+| Ferry Jole: last crossing 17:00 from Begeč in winter, summer until ~19–20; no timetable, crosses as needed; daylight only | B | Ozon 2023 + 5 Oct 2025; Telegraf 2023; Dnevnik via backapalankavesti.com 2018; novisad.travel |
+| Ferry Jole: 14 t, ~10,000 vehicles a year; 4–5 cars; tug also named Jole; lands at Čarda Jole (Banoštor) and next to Čarda kod Braše (Begeč) | B | Telegraf 2023; sd.rs 2016; travelmagazine.rs; novisad.travel |
+| Ferry Jole phones: 066 056 239 (Google listing "Skela Jole", Svetozara Markovića 33a; FB page "Čarda - skela JOLE I": "066/056-239 Miloš"); 062 859 5158 (Ozon 5 Oct 2025 "Telefon (info)"; Instagram of Čarda Jole II, same address) — not yet confirmed by a call | B | Google Search panel 2026-12-02; ozon.rs; instagram carda_skela_jole_ |
+| Ferry Jole landing Banoštor 45.2147439, 19.6119098 (OSM way 560976622); Rakovac → landing 16.6 km by road (OSRM) | B | OSM/Overpass + OSRM, 2026-12-02 |
 | Ferry Beočin–Futog not running on Saturday 26 Sep 2026 (seen by a neighbour); site now says to call before going | C | neighbour via Kosta, 2026-09-29 |
 | Hospital on Mišeluk ("Nova opšta bolnica u Novom Sadu" on Google Maps), 45.2264567, 19.8734435: former COVID hospital opened 2 Sep 2021, >600 beds (220 critical care) | A | mod.gov.rs 2 Sep 2021; Google Maps (link from Kosta) |
 | Mišeluk hospital used by UKCV since 2023: dialysis centre, radiology (2 CT), ophthalmology and ENT wards, rehabilitation day hospital | B | 021.rs 27 Jun 2023; mojnovisad.com 9 Oct 2023; 021.rs (rehabilitation) |
