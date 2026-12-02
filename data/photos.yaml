@@ -3181,6 +3181,28 @@ card-water-cut:
   alt_cyr: "Цртежи фењера, сеоске пумпне станице и капи воде"
   alt_de: "Strichzeichnungen einer Laterne, eines dörflichen Pumpenhauses und von Wassertropfen"
   alt_hu: "Vonalrajzok: lámpás, falusi szivattyúház és vízcseppek"
+card-budget-hearing:
+  src: "img/card-budget-hearing.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a scroll, a pair of scales and a stack of coins"
+  temp: false
+  alt_ru: "Рисунки свитка, весов и стопки монет"
+  alt_sr: "Crteži svitka, vage i gomilice novčića"
+  alt_cyr: "Цртежи свитка, ваге и гомилице новчића"
+  alt_de: "Strichzeichnungen einer Schriftrolle, einer Waage und eines Münzstapels"
+  alt_hu: "Vonalrajzok: tekercs, mérleg és egy halom érme"
+card-redar:
+  src: "img/card-redar.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a street lantern, a quill and a village water pump house"
+  temp: false
+  alt_ru: "Рисунки уличного фонаря, пера и сельской водокачки"
+  alt_sr: "Crteži uličnog fenjera, pera i seoske pumpne stanice"
+  alt_cyr: "Цртежи уличног фењера, пера и сеоске пумпне станице"
+  alt_de: "Strichzeichnungen einer Straßenlaterne, einer Schreibfeder und eines dörflichen Pumpenhauses"
+  alt_hu: "Vonalrajzok: utcai lámpás, lúdtoll és falusi szivattyúház"
 card-student-scholarships:
   src: "img/card-student-scholarships.jpg"
   author: "rakovac.rs"
