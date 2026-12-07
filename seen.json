@@ -605,9 +605,11 @@
    "date": "2026-12-09",
    "seen": "2026-12-07",
    "title": "Planned power cut Vajska Wed 9 Dec 2026 10:00–12:00: Zmaj Jovina, M. Oreškovića, M. Stojanovića, Njegoševa, part of Vase Miskina and S. Kovačevića (ED NoviSad Dan_2, ogranak Sombor; column «Општина» says Оџаци, not Bač)",
-   "status": "proposed",
+   "status": "published",
    "draft": "draft/2026-12-07-vajska-power-cut",
-   "reason": "missed by run 20:01 (filtered by municipality Bač); found by place name in street column"
+   "reason": "missed by run 20:01 (filtered by municipality Bač); found by place name in street column; approved by Kosta 7 Dec, main fbe4bea, Build and deploy success, all 5 languages 200",
+   "published": "2026-12-07",
+   "url": "https://vajska.rs/sr/news/2026-12-07-vajska-power-cut-9-dec/"
   },
   {
    "key": "https://www.facebook.com/groups/567065282836972/posts/1136700435873451/",
@@ -615,8 +617,9 @@
    "date": "2026-12-05",
    "seen": "2026-12-07",
    "title": "Salt spread in Rakovac (Cara Lazara, to the school) 5 Dec; residents can take salt at JKP Beočin depot with own sacks/buckets (private person, closed group «RAKOVAC 2025», reposted in «Раковац – моје село»)",
-   "status": "asked",
-   "reason": "private person, not confirmed by JKP (FB JKP newest 24.11); salting itself already past; asked Kosta whether to check with JKP and publish a winter-service note"
+   "status": "proposed",
+   "reason": "Kosta confirmed 7 Dec: he took salt at the depot 6 Dec (workers helped, own containers); neighbour 7 Dec: residents say open 24h, self-service outside JKP hours; depot not in JKP building. Maps link he sent has no pin (view centred near Stari Ledinci) — asked for exact location",
+   "draft": "draft/2026-12-07-jkp-salt-depot"
   },
   {
    "key": "https://beocinuzivo.rs/vesti/beocinska-hronika/tehnicki-direktor-holcima-meraci-rade-dvadeset-cetiri-casa-dnevno-zasto-beocin-jos-ceka-plan-kvaliteta-vazduha/",
