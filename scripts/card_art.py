@@ -40,6 +40,9 @@ EXTRA = {
           "M10 44 H30 C37 44 39 52 34 54 C30 56 27 53 28 50", "M44 22 H58 M40 26 H52"],
  'lantern': ["M24 14 H40 L44 22 H20Z", "M32 14 V8 M28 8 H36", "M22 22 H42 V50 H22Z", "M18 50 H46 V56 H18Z",
              "M32 30 C28 36 29 42 32 44 C35 42 36 36 32 30Z", "M22 22 L26 50 M42 22 L38 50"],
+ 'heart': ["M32 54 C20 44 8 36 8 24 C8 15 15 10 22 10 C27 10 30 13 32 17 C34 13 37 10 42 10 C49 10 56 15 56 24 C56 36 44 44 32 54Z",
+           "M14 30 H24 L28 22 L34 38 L38 30 H50"],
+ 'clock': [("c", 32, 32, 24), "M32 18 V32 L22 38", "M32 10 V13 M32 51 V54 M10 32 H13 M51 32 H54", ("c", 32, 32, 2, 1)],
  'crosier': ["M32 14 V60", "M32 14 C32 6 22 4 18 10 C16 14 20 18 24 16", "M32 14 C32 6 42 4 46 10 C48 14 44 18 40 16",
              "M26 24 H38"],
 }
@@ -54,6 +57,7 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'water-cut': ['lantern', 'fountain', 'drops'],
  'budget-hearing': ['scroll', 'scales', 'coins'],
  'redar': ['lantern', 'quill', 'fountain'],
+ 'blood-donation': ['drops', 'heart', 'clock'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):

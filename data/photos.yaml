@@ -3214,6 +3214,29 @@ card-student-scholarships:
   alt_cyr: "Цртежи отворене књиге, студентске капе и гомилице новчића"
   alt_de: "Strichzeichnungen eines aufgeschlagenen Buchs, eines Doktorhuts und eines Münzstapels"
   alt_hu: "Vonalrajzok: nyitott könyv, ballagási kalap és egy halom érme"
+card-blood-donation:
+  src: "img/card-blood-donation.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of blood drops, a heart with a pulse line and a clock showing eight o'clock"
+  temp: false
+  alt_ru: "Рисунки капель крови, сердца с линией пульса и часов, показывающих восемь"
+  alt_sr: "Crteži kapi krvi, srca sa linijom pulsa i sata koji pokazuje osam"
+  alt_cyr: "Цртежи капи крви, срца са линијом пулса и сата који показује осам"
+  alt_de: "Strichzeichnungen von Bluttropfen, einem Herz mit Pulslinie und einer Uhr, die acht Uhr zeigt"
+  alt_hu: "Vonalrajzok: vércseppek, szív pulzusvonallal és nyolc órát mutató óra"
+shot-crveni-krst-beocin-2026-12-07:
+  src: "img/shot-crveni-krst-beocin-2026-12-07.jpg"
+  author: "Crveni krst Beočin"
+  page: "https://www.facebook.com/share/p/156z2ntB4Ps/"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Red Cross of Beočin: invitation to voluntary blood donation on Thursday, 10 December, from 08:00 to 11:00, at the Beočin Sports Centre"
+  temp: false
+  alt_ru: "Пост Красного Креста Беочина в Facebook: приглашение на добровольную сдачу крови в четверг, 10 декабря, с 08:00 до 11:00, в Спортивном центре Беочина"
+  alt_sr: "Objava Crvenog krsta Beočin na Facebook stranici: poziv na dobrovoljno davanje krvi u četvrtak, 10. decembra, od 08:00 do 11:00, u Sportskom centru Beočin"
+  alt_cyr: "Објава Црвеног крста Беочин на Facebook страници: позив на добровољно давање крви у четвртак, 10. децембра, од 08:00 до 11:00, у Спортском центру Беочин"
+  alt_de: "Facebook-Beitrag des Roten Kreuzes Beočin: Einladung zur freiwilligen Blutspende am Donnerstag, 10. Dezember, von 08:00 bis 11:00 Uhr im Sportzentrum Beočin"
+  alt_hu: "A Beočini Vöröskereszt Facebook-bejegyzése: meghívás önkéntes véradásra december 10-én, csütörtökön 08:00 és 11:00 között a Beočini Sportközpontban"
 iriski-venac-info-centre:
   src: img/iriski-venac-info-centre.jpg
   author: Konstantin Stein
