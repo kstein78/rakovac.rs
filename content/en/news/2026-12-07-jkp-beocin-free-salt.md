@@ -3,13 +3,13 @@ title: 'Free road salt for residents at the JKP Beočin depot: bring your own bu
 date: '2026-12-07T20:35:00+01:00'
 feed: local
 cover: monastery-road-winter
-lead: 'Rakovac residents can take salt for icy yards, steps and lanes free of charge at the salt depot of the public utility JKP Beočin. You need your own containers. The depot is not in the JKP Beočin office building.'
+lead: 'Rakovac residents can take salt for icy yards, steps and lanes free of charge at the salt depot of the public utility JKP Beočin. You need your own containers. The depot is in Beočin, just around the corner from JP Toplana Beočin (corner of Karađorđeva and Desanke Maksimović streets), not in the JKP Beočin office building.'
 ---
 
 The salt depot of the public utility **JKP Beočin** gives salt to residents for icy yards, steps, pavements and lanes, **free of charge**.
 
 - **Bring your own containers:** buckets, sacks or strong bags.
-- **The depot is not in the JKP Beočin office building.**
+- **Where:** in Beočin, just around the corner from the district heating company **JP Toplana Beočin**, at the corner of **Karađorđeva** and **Desanke Maksimović** streets ([JP Toplana Beočin on the map](https://maps.app.goo.gl/KZpg9f3JoqppqoqDA)). The depot is not in the JKP Beočin office building.
 - **During JKP working hours** staff are on site. When Konstantin Stein, the author of this site, went there on Sunday, 6 December 2026, the workers helped load the salt into buckets and bags.
 - **Outside working hours**, local residents said on 7 December, the depot stays open and you take the salt yourself.
 

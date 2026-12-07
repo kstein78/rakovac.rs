@@ -3,13 +3,13 @@ title: 'Ingyenes útsó a lakosoknak a JKP Beočin raktárában: hozzon saját v
 date: '2026-12-07T20:35:00+01:00'
 feed: local
 cover: monastery-road-winter
-lead: 'A rakováci lakosok ingyen vihetnek sót a jeges udvarokra, lépcsőkre és közökre a JKP Beočin kommunális vállalat sóraktárából. Saját edény szükséges. A raktár nem a JKP Beočin épületében van.'
+lead: 'A rakováci lakosok ingyen vihetnek sót a jeges udvarokra, lépcsőkre és közökre a JKP Beočin kommunális vállalat sóraktárából. Saját edény szükséges. A raktár Beočinban van, közvetlenül a JP Toplana Beočin távfűtő vállalat mögött a sarkon (Karađorđeva és Desanke Maksimović utca sarka), nem a JKP Beočin épületében.'
 ---
 
 A **JKP Beočin** kommunális vállalat sóraktárából a lakosok **ingyen** vihetnek sót a jeges udvarokra, lépcsőkre, járdákra és közökre.
 
 - **Hozzon saját edényt:** vödröt, zsákot vagy erős szatyrot.
-- **A raktár nem a JKP Beočin épületében van.**
+- **Hol:** Beočinban, közvetlenül a **JP Toplana Beočin** távfűtő vállalat mögött a sarkon, a **Karađorđeva** és a **Desanke Maksimović** utca sarkánál ([JP Toplana Beočin a térképen](https://maps.app.goo.gl/KZpg9f3JoqppqoqDA)). A raktár nem a JKP Beočin épületében van.
 - **A JKP munkaidejében** dolgozók vannak a helyszínen. Amikor Konstantin Stein, az oldal szerzője 2026. december 6-án, vasárnap ott járt, a dolgozók segítettek a sót vödrökbe és szatyrokba tölteni.
 - **Munkaidőn kívül** a helyi lakosok szerint (december 7.) a raktár nyitva van, és a sót mindenki maga veszi.
 
