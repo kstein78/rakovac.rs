@@ -639,6 +639,24 @@
    "seen": "2026-12-07",
    "status": "skipped",
    "title": "Run 7 Dec 20:08 (parallel to run 20:01): 1 proposed — Vajska power cut 9 Dec (missed by 20:01). Blood donation already proposed by 20:01 (my duplicate draft not pushed). ED NoviSad Dan_0–3 (07–10.12) re-read: Beočin–Erdelj 08.12 12–13 (summary), Vajska 09.12 10–12 under «Оџаци». ZTKV schedule confirms Beočin 10.12 08–11 Sportski centar. meteoalarm 07–09.12 all yellow. beocin.rs newest id 2573; bac.rs newest 27.11. FB JKP newest 24.11; РАКОВАЦ/моје село/Sve i svašta — see items above, rest politics/ads. Claude in Chrome worked, own tab closed."
+  },
+  {
+   "key": "multifokus:bezbedni-prilazi-skolama-beocin-2026-12-07",
+   "site": "rakovac.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "status": "skipped",
+   "title": "MultiFokus: approaches to schools, kindergartens and health centres in Beočin safe and passable since the morning of 7 Dec (reposted in group RAKOVAC 2025)",
+   "reason": "status report on winter service, already past; ice/salt topic already covered by published salt-depot news"
+  },
+  {
+   "key": "run:2026-12-07-2207",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "status": "skipped",
+   "title": "Run 7 Dec 22:07: nothing new. ED NoviSad Dan_0–3 (07–10.12) re-read via Chrome: Beočin–Erdelj 08.12 12–13 (summary only), Vajska 09.12 10–12 under «Оџаци» (already published); no Rakovac rows, no other Bač-municipality rows; 10.12 nothing for Beočin/Bač. meteoalarm 08–09.12: all regions yellow (_2), issued 07.12 12:33. beocinuzivo.rs newest = blood donation / Erdelj / Čarobni kofer / Muzej živih ljudi (all seen); beocin.rs newest 27.11; bac.rs newest = grant training (seen). FB: JKP Beočin newest 25.11; РАКОВАЦ — politics/reposts; «моје село» — politics reposts + Red Cross blood call (published); RAKOVAC 2025 — Red Cross repost, MultiFokus winter-service report (skipped); Sve i svašta — ads. WebSearch Beočin/Rakovac, Vajska/Bač/Provala, NP Fruška Gora — only old items (novosti 1457469 Stari Rakovac sewer is from 05.02.2025).",
+   "reason": "Claude in Chrome worked; own tab closed"
   }
  ]
 }
