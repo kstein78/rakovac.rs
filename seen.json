@@ -598,6 +598,42 @@
    "status": "skipped",
    "title": "Run 7 Dec 20:01: 1 proposed (blood donation). ED NoviSad Dan_0–3 (07–10.12): only Beočin–Erdelj 08.12 12–13; no Rakovac, no Bač. beocin.rs newest still id 2573, javni pozivi unchanged; bac.rs nothing new (newest grant training 27.11; MZ elections page is 2021). FB: JKP Beočin no new posts (newest 24.11); RAKOVAC — reposts/politics, Alarm za vazduh video (opinion), lost-and-found; «моје село» — reposts; Sve i svašta — ads. RHMZ: Danube Bezdan–NS below low navigation levels until 14.12. WebSearch Vajska/Bač/Provala, Rakovac, NP Fruška Gora, GSP 77/78 — nothing new.",
    "reason": "Chrome worked; own tabs closed"
+  },
+  {
+   "key": "elektro:2026-12-09:Vajska",
+   "site": "vajska.rs",
+   "date": "2026-12-09",
+   "seen": "2026-12-07",
+   "title": "Planned power cut Vajska Wed 9 Dec 2026 10:00–12:00: Zmaj Jovina, M. Oreškovića, M. Stojanovića, Njegoševa, part of Vase Miskina and S. Kovačevića (ED NoviSad Dan_2, ogranak Sombor; column «Општина» says Оџаци, not Bač)",
+   "status": "proposed",
+   "draft": "draft/2026-12-07-vajska-power-cut",
+   "reason": "missed by run 20:01 (filtered by municipality Bač); found by place name in street column"
+  },
+  {
+   "key": "https://www.facebook.com/groups/567065282836972/posts/1136700435873451/",
+   "site": "rakovac.rs",
+   "date": "2026-12-05",
+   "seen": "2026-12-07",
+   "title": "Salt spread in Rakovac (Cara Lazara, to the school) 5 Dec; residents can take salt at JKP Beočin depot with own sacks/buckets (private person, closed group «RAKOVAC 2025», reposted in «Раковац – моје село»)",
+   "status": "asked",
+   "reason": "private person, not confirmed by JKP (FB JKP newest 24.11); salting itself already past; asked Kosta whether to check with JKP and publish a winter-service note"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/beocinska-hronika/tehnicki-direktor-holcima-meraci-rade-dvadeset-cetiri-casa-dnevno-zasto-beocin-jos-ceka-plan-kvaliteta-vazduha/",
+   "site": "rakovac.rs",
+   "date": "2026-12-05",
+   "seen": "2026-12-07",
+   "title": "Air quality in Beočin: RTV report 4 Dec, Holcim technical director on measurements; municipality to start the Air Quality Plan in 2027",
+   "status": "skipped",
+   "reason": "commentary/dossier; municipal statement only second-hand (RTV via beocinuzivo); air-quality question to Kosta still open since 24.11"
+  },
+  {
+   "key": "run:2026-12-07-2008",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "status": "skipped",
+   "title": "Run 7 Dec 20:08 (parallel to run 20:01): 1 proposed — Vajska power cut 9 Dec (missed by 20:01). Blood donation already proposed by 20:01 (my duplicate draft not pushed). ED NoviSad Dan_0–3 (07–10.12) re-read: Beočin–Erdelj 08.12 12–13 (summary), Vajska 09.12 10–12 under «Оџаци». ZTKV schedule confirms Beočin 10.12 08–11 Sportski centar. meteoalarm 07–09.12 all yellow. beocin.rs newest id 2573; bac.rs newest 27.11. FB JKP newest 24.11; РАКОВАЦ/моје село/Sve i svašta — see items above, rest politics/ads. Claude in Chrome worked, own tab closed."
   }
  ]
 }
