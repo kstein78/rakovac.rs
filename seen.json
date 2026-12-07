@@ -543,6 +543,61 @@
    "status": "skipped",
    "title": "Run 2 Dec 22:08: nothing new. ED NoviSad Dan_0–3 (02–05.12): Vršac, Zrenjanin, Kikinda, Sr. Mitrovica, Novi Sad, Subotica — no Beočin/Bač rows, 05.12 empty; beocin.rs newest id 2573, Javni pozivi unchanged; beocinuzivo — nothing new (Mesne zajednice 06.11, Crveni krst 04.11 — old), servisne newest 25.11; bac.rs unchanged; meteoalarm 02–04.12 Bačka/Srem yellow (_2), 05.12 none; FB JKP newest 25.11; РАКОВАЦ — puppy near Čerević (seen); «моје село» — political repost; Sve i svašta — live-sale ad; WebSearch — only old items.",
    "reason": "nothing new; Claude in Chrome worked, own tab closed"
+  },
+  {
+   "key": "https://www.facebook.com/share/p/156z2ntB4Ps/",
+   "site": "rakovac.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "title": "Blood donation in Beočin, Thu 10 Dec 2026, 08:00–11:00, Sportski centar (Crveni krst Beočin; confirmed in ZTK Vojvodine field schedule)",
+   "status": "proposed",
+   "draft": "draft/2026-12-07-beocin-blood-donation",
+   "reason": "health/community event nearby; two sources agree; also via beocinuzivo.rs davanje-krvi-u-cetvrtak-u-sportskom-centru-beocin-2"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/erdelj-u-utorak-bez-struje-od-12-do-13-casova/",
+   "site": "rakovac.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-07",
+   "title": "Power cut Tue 8 Dec 12:00–13:00, Beočin – Potez Erdelj (ED NoviSad Dan_1)",
+   "status": "skipped",
+   "reason": "Beočin municipality but not Rakovac — summary only"
+  },
+  {
+   "key": "beocinuzivo:narandzasti-meteoalarm-srem-2026-12-06",
+   "site": "rakovac.rs",
+   "date": "2026-12-06",
+   "seen": "2026-12-07",
+   "title": "Orange meteoalarm for Srem, freezing rain Sun 6 Dec",
+   "status": "skipped",
+   "reason": "already past at run time; meteoalarm 07–09.12 Srem/Bačka yellow only (issued 07.12 09:13/12:33); RHMZ: ice warning 07–08.12 (yellow)"
+  },
+  {
+   "key": "beocinuzivo:eps-poskupljenje-21-8",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2026-12-03",
+   "seen": "2026-12-07",
+   "title": "EPS asked AERS for +21.8% household electricity price",
+   "status": "skipped",
+   "reason": "national, only a request, no decision yet — watch for AERS decision"
+  },
+  {
+   "key": "beocinuzivo:events-2026-12-08..13",
+   "site": "rakovac.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "title": "Beočin culture/sport events: «Muzej živih ljudi» 8.12, choir at Zimzolend 8.12, exhibition «I ja sam kao drugi» until 11.12, humanitarian basketball 12.12, Goran Vinčić 13.12, «Čarobni kofer» at Spens",
+   "status": "skipped",
+   "reason": "entertainment, not service news — asked Kosta whether to propose such events"
+  },
+  {
+   "key": "run:2026-12-07-2001",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-07",
+   "seen": "2026-12-07",
+   "status": "skipped",
+   "title": "Run 7 Dec 20:01: 1 proposed (blood donation). ED NoviSad Dan_0–3 (07–10.12): only Beočin–Erdelj 08.12 12–13; no Rakovac, no Bač. beocin.rs newest still id 2573, javni pozivi unchanged; bac.rs nothing new (newest grant training 27.11; MZ elections page is 2021). FB: JKP Beočin no new posts (newest 24.11); RAKOVAC — reposts/politics, Alarm za vazduh video (opinion), lost-and-found; «моје село» — reposts; Sve i svašta — ads. RHMZ: Danube Bezdan–NS below low navigation levels until 14.12. WebSearch Vajska/Bač/Provala, Rakovac, NP Fruška Gora, GSP 77/78 — nothing new.",
+   "reason": "Chrome worked; own tabs closed"
   }
  ]
 }
