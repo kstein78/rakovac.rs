@@ -550,9 +550,10 @@
    "date": "2026-12-07",
    "seen": "2026-12-07",
    "title": "Blood donation in Beočin, Thu 10 Dec 2026, 08:00–11:00, Sportski centar (Crveni krst Beočin; confirmed in ZTK Vojvodine field schedule)",
-   "status": "proposed",
+   "status": "published",
    "draft": "draft/2026-12-07-beocin-blood-donation",
-   "reason": "health/community event nearby; two sources agree; also via beocinuzivo.rs davanje-krvi-u-cetvrtak-u-sportskom-centru-beocin-2"
+   "reason": "health/community event nearby; two sources agree; also via beocinuzivo.rs davanje-krvi-u-cetvrtak-u-sportskom-centru-beocin-2; Kosta 7 Dec: «публикуй, не переспрашивай»; donor criteria re-checked on transfuzija.rs/budi-davalac-krvi; published main 566b0ee",
+   "url": "https://rakovac.rs/sr/news/2026-12-07-beocin-blood-donation/"
   },
   {
    "key": "https://beocinuzivo.rs/servisne-informacije/erdelj-u-utorak-bez-struje-od-12-do-13-casova/",
@@ -617,9 +618,10 @@
    "date": "2026-12-05",
    "seen": "2026-12-07",
    "title": "Salt spread in Rakovac (Cara Lazara, to the school) 5 Dec; residents can take salt at JKP Beočin depot with own sacks/buckets (private person, closed group «RAKOVAC 2025», reposted in «Раковац – моје село»)",
-   "status": "proposed",
-   "reason": "Kosta confirmed 7 Dec: he took salt at the depot 6 Dec (workers helped, own containers); neighbour 7 Dec: residents say open 24h, self-service outside JKP hours; depot not in JKP building. Maps link he sent has no pin (view centred near Stari Ledinci) — asked for exact location",
-   "draft": "draft/2026-12-07-jkp-salt-depot"
+   "status": "published",
+   "reason": "Kosta confirmed 7 Dec: he took salt at the depot 6 Dec (workers helped, own containers); neighbour 7 Dec: residents say open 24h, self-service outside JKP hours; depot not in JKP building. Maps link he sent has no pin (view centred near Stari Ledinci) — asked for exact location; location: around the corner from JP Toplana Beočin (Karađorđeva/Desanke Maksimović), per Kosta; published 7 Dec, main 566b0ee, Build and deploy success (build, pages, live)",
+   "draft": "draft/2026-12-07-jkp-salt-depot",
+   "url": "https://rakovac.rs/sr/news/2026-12-07-jkp-beocin-free-salt/"
   },
   {
    "key": "https://beocinuzivo.rs/vesti/beocinska-hronika/tehnicki-direktor-holcima-meraci-rade-dvadeset-cetiri-casa-dnevno-zasto-beocin-jos-ceka-plan-kvaliteta-vazduha/",
