@@ -2,6 +2,7 @@
 title: 'Orange weather alert for Srem tonight: freezing rain and black ice until Wednesday morning'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
+top: true
 cover: monastery-valley-winter
 lead: 'On Tuesday, 8 December, the Republic Hydrometeorological Service of Serbia (RHMZ) warned of black ice across Serbia: this evening and overnight into Wednesday light mixed precipitation is expected, snow and rain that will freeze on the ground in places. On the RHMZ Meteoalarm map Srem, and so Rakovac, is on orange because of local freezing rain or drizzle. Below is what to do before evening.'
 ---

@@ -2,7 +2,6 @@
 title: 'Budžet Beočina za 2027. i lokalne takse: javne rasprave u četvrtak, 10. decembra, primedbe do 11. decembra'
 date: '2026-12-02T14:50:00+01:00'
 feed: local
-top: true
 cover: card-budget-hearing
 lead: 'Opština Beočin je stavila na javnu raspravu nacrt budžeta za 2027. i dve odluke o lokalnim taksama. Na otvorene sednice u četvrtak, 10. decembra, u zgradi opštine može doći svako, a primedbe se mogu poslati i pismeno do petka, 11. decembra, u 15 časova.'
 ---

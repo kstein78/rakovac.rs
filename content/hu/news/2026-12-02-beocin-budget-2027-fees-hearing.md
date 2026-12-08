@@ -2,7 +2,6 @@
 title: 'Beočin 2027-es költségvetése és a helyi illetékek: közmeghallgatás december 10-én, csütörtökön, észrevételek december 11-ig'
 date: '2026-12-02T14:50:00+01:00'
 feed: local
-top: true
 cover: card-budget-hearing
 lead: 'Beočin község közvitára bocsátotta a 2027-es költségvetés tervezetét és két, helyi illetékekről szóló határozattervezetet. A december 10-i, csütörtöki nyílt üléseken a községházán bárki részt vehet, írásban pedig december 11-én, pénteken 15 óráig lehet észrevételt küldeni.'
 ---
