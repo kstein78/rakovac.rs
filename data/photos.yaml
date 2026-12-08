@@ -3225,6 +3225,17 @@ card-blood-donation:
   alt_cyr: "Цртежи капи крви, срца са линијом пулса и сата који показује осам"
   alt_de: "Strichzeichnungen von Bluttropfen, einem Herz mit Pulslinie und einer Uhr, die acht Uhr zeigt"
   alt_hu: "Vonalrajzok: vércseppek, szív pulzusvonallal és nyolc órát mutató óra"
+card-lafarge-plan:
+  src: "img/card-lafarge-plan.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a quill, a sealed document and a clock"
+  temp: false
+  alt_ru: "Рисунки пера, документа с печатью и часов"
+  alt_sr: "Crteži pera, dokumenta sa pečatom i sata"
+  alt_cyr: "Цртежи пера, документа са печатом и сата"
+  alt_de: "Strichzeichnungen einer Schreibfeder, eines gesiegelten Dokuments und einer Uhr"
+  alt_hu: "Vonalrajzok: lúdtoll, pecsétes irat és óra"
 shot-crveni-krst-beocin-2026-12-07:
   src: "img/shot-crveni-krst-beocin-2026-12-07.jpg"
   author: "Crveni krst Beočin"
