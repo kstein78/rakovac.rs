@@ -714,7 +714,43 @@
     "rakovac.rs": "cfb189c",
     "vajska.rs": "46b1eb7",
     "provala.rs": "2abee3d"
-   }
+   },
+   "top": "top: true on all three sites per Kosta 8 Dec (~10:20); top removed from rakovac budget-hearing and provala Bački dvor; mains rakovac 7b44692, vajska ee5520b, provala 83f149f"
+  },
+  {
+   "key": "https://www.dnevnik.rs/vojvodina/srem/beocin-izlaze-na-uvid-izmene-plana-za-kompleks-lafarge-bfc-zainteresovani-mogu-dostaviti-primedbe-do-22-decembra-prezentacija-zakazana-za-petak-2026-12-07",
+   "site": "rakovac.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-08",
+   "status": "published",
+   "title": "Public inspection of draft amendments to PDR 'Lafarge-BFC' Beočin (no. 1285/26, Aug 2026, ANDZOR ENGINEERING): 8–22 Dec, workdays 9–12, OU Beočin Svetosavska 25 room 9; written comments by 22 Dec; presentation Fri 11 Dec 13:00 large hall SO Beočin; Planning Commission Wed 23 Dec 14:00",
+   "reason": "official notice of OU Beočin (Odeljenje za inspekcijske poslove, urbanizam i ZŽS) reproduced in Dnevnik 08.12 07:15 (credited 'Promo') + Beočin Uživo 08.12 09:33; not yet on beocin.rs (urbanizam page checked 08.12 ~10:20). Beočin Uživo also mentions a strategic environmental assessment on display — not in the notice text, left out. Published at Kosta's request in chat 8 Dec (no proposal step). Build and deploy success (build, pages, live), all 6 languages 200, on home pages",
+   "draft": "draft/2026-12-08-lafarge-plan-public-inspection",
+   "url": "https://rakovac.rs/sr/news/2026-12-08-lafarge-plan-public-inspection/",
+   "published": "2026-12-08",
+   "main": "99301aa",
+   "sources": [
+    "https://www.dnevnik.rs/vojvodina/srem/beocin-izlaze-na-uvid-izmene-plana-za-kompleks-lafarge-bfc-zainteresovani-mogu-dostaviti-primedbe-do-22-decembra-prezentacija-zakazana-za-petak-2026-12-07",
+    "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/javni-uvid-u-izmene-plana-lafarge-bfc-do-22-decembra/"
+   ]
+  },
+  {
+   "key": "beocinuzivo:2026-12-08-national-skipped",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-08",
+   "status": "skipped",
+   "title": "Beočin Uživo 08.12: union wants esDnevnik access change withdrawn; tuition refund card request by 16 Dec",
+   "reason": "national topics, no local action/date for residents beyond general news"
+  },
+  {
+   "key": "run:2026-12-08-1008",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-08",
+   "status": "skipped",
+   "title": "Run 8 Dec 10:08: 1 auto-published on 3 sites (orange freezing-rain alert, meteoalarm upgraded at 09:21 after the 09:10 run), 1 published at Kosta's request (Lafarge-BFC plan public inspection). ED NoviSad Dan_0–3 (08–11.12) via Chrome: only Beočin–Erdelj 08.12 12–13 and Vajska 09.12 10–12 (both known); 10–11.12 nothing for Beočin/Bač villages. meteoalarm 09.12 yellow (poledica), 10.12 yellow/green, 11.12 not issued. beocin.rs newest 27.11, javni pozivi unchanged; urbanism page: Javni uvid lists Rakovac PGR draft (old, 21.07–31.08.2026). bac.rs newest 27.11. FB: JKP Beočin newest 25.11; RAKOVAC 2025 — Red Cross repost (seen); РАКОВАЦ — opinion video repost; «моје село» — Red Cross repost, crime/conspiracy reposts; Sve i svašta — ads.",
+   "reason": "Claude in Chrome worked (one tab was replaced mid-run); own tabs closed"
   }
  ]
 }
