@@ -751,6 +751,15 @@
    "status": "skipped",
    "title": "Run 8 Dec 10:08: 1 auto-published on 3 sites (orange freezing-rain alert, meteoalarm upgraded at 09:21 after the 09:10 run), 1 published at Kosta's request (Lafarge-BFC plan public inspection). ED NoviSad Dan_0–3 (08–11.12) via Chrome: only Beočin–Erdelj 08.12 12–13 and Vajska 09.12 10–12 (both known); 10–11.12 nothing for Beočin/Bač villages. meteoalarm 09.12 yellow (poledica), 10.12 yellow/green, 11.12 not issued. beocin.rs newest 27.11, javni pozivi unchanged; urbanism page: Javni uvid lists Rakovac PGR draft (old, 21.07–31.08.2026). bac.rs newest 27.11. FB: JKP Beočin newest 25.11; RAKOVAC 2025 — Red Cross repost (seen); РАКОВАЦ — opinion video repost; «моје село» — Red Cross repost, crime/conspiracy reposts; Sve i svašta — ads.",
    "reason": "Claude in Chrome worked (one tab was replaced mid-run); own tabs closed"
+  },
+  {
+   "key": "run:2026-12-08-1235",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-08",
+   "status": "skipped",
+   "title": "Run 8 Dec 12:35: nothing new. ED NoviSad Dan_0–3 (08–11.12) via Chrome: only Beočin–Erdelj 08.12 12–13 (summary) and Vajska 09.12 10–12 under «Оџаци» (published); 10–11.12 nothing for Beočin/Bač villages. RHMZ re-issued the freezing-rain warning at 11:25 (same text; validity now until 11:29 09.12, was 07:36 09.12); meteoalarm 08.12 still orange for Srem/Bačka (issued 11:49), 09.12 and 10.12 yellow. Dunav Bezdan–Novi Sad below low navigation levels until 14.12 (known). beocinuzivo — nothing new since 10:08 run; beocin.rs newest 27.11; bac.rs newest 27.11. FB: JKP Beočin newest 25.11; RAKOVAC 2025 — Red Cross repost (seen); «моје село» — national/crime reposts; РАКОВАЦ — Lafarge plan repost (published); Sve i svašta — ads + MultiFokus repost of 7 Dec (seen). WebSearch Rakovac/Beočin, Vajska/Bač/Provala/Dunav — only old items (Kurir 31.07.2026 low Danube).",
+   "reason": "Claude in Chrome worked; own tab closed. Published freezing-rain article (rakovac en/ru) still says 'valid until 07:36 Wed' — told Kosta, not edited without his word; top-removal reminder 09.12 07:40 will see yellow for 09.12"
   }
  ]
 }
