@@ -693,6 +693,28 @@
    "status": "skipped",
    "title": "Run 8 Dec 09:10: nothing new to publish. ED NoviSad Dan_0–3 (08–11.12) via Chrome: Beočin–Erdelj 08.12 12–13 (summary), Vajska 09.12 10–12 under «Оџаци» (already published); 10–11.12 nothing for Beočin/Bač. meteoalarm 08–10.12 yellow max, 11.12 not issued yet. beocinuzivo.rs new: 15 mln din budget reserve (skipped), presidential election (politics). beocin.rs newest id 2573, javni pozivi unchanged; bac.rs newest 27.11. FB: JKP Beočin newest 25.11; РАКОВАЦ — politics reposts; «моје село» — reposts, found card; RAKOVAC 2025 — seen items; Sve i svašta — ads. 021.rs homepage — nothing for Beočin/Bač. WebSearch Beočin, Rakovac, Vajska/Bač, Provala, NP Fruška Gora, GSP 77/78 — only old items.",
    "reason": "Claude in Chrome worked; own tab closed"
+  },
+  {
+   "key": "rhmz:meteoalarm-2026-12-08-orange-freezing-rain",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-08",
+   "status": "published",
+   "title": "Orange meteoalarm for Srem and Bačka 8 Dec (Meteoalarm RHMZ, valid from 09:21): local freezing rain/drizzle; RHMZ black-ice warning 07:35 for evening and night 8/9 Dec, until 07:36 9 Dec; yellow on 9 Dec",
+   "reason": "auto-published: official RHMZ (upozorenja + Meteoalarm) + media Beočin Uživo 08.12 09:32 and Euronews/Naslovi 08.12 (black ice tonight, night toward Wednesday). Orange level confirmed only by RHMZ map (media before 09:21 said yellow) — flagged to Kosta. Draft branches draft/2026-12-08-freezing-rain-warning in all 3 repos; Build and deploy success; all languages 200 and on home pages",
+   "url": "https://rakovac.rs/sr/news/2026-12-08-freezing-rain-warning/ | https://vajska.rs/sr/news/2026-12-08-freezing-rain-warning/ | https://provala.rs/sr/news/2026-12-08-freezing-rain-warning/",
+   "sources": [
+    "https://www.hidmet.gov.rs/latin/upozorenja/index.php",
+    "https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2026-12-08",
+    "https://beocinuzivo.rs/servisne-informacije/rhmz-upozorava-na-poledicu-veceras-i-tokom-noci/",
+    "https://naslovi.net/2026-12-08/euronews/novo-upozorenje-rhmz-a-za-srbiju-i-beograd-veceras-stizu-ledena-kisa-i-sneg-poseban-oprez-na-putevima/42710067"
+   ],
+   "published": "2026-12-08",
+   "main": {
+    "rakovac.rs": "cfb189c",
+    "vajska.rs": "46b1eb7",
+    "provala.rs": "2abee3d"
+   }
   }
  ]
 }
