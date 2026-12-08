@@ -31,4 +31,4 @@ lead: 'Община Беочин, к которой относится Рако�
 
 Их отправляют в **запечатанном конверте** с пометкой «INICIJATIVA ZA DODELU SVETOSAVSKE POVELJE ZA 2026. GODINU» по адресу: Skupština opštine Beočin, Svetosavska 25, 21300 Beočin, комиссии по наградам и признаниям (Komisija za dodelu opštinskih nagrada i priznanja).
 
-Источник: [Община Беочин](https://www.beocin.rs/sr/?id=2574) (8 декабря 2026 года).
+Источники: [Община Беочин](https://www.beocin.rs/sr/?id=2574) (8 декабря 2026 года), [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/svetosavske-povelje-u-beocinu-ucenike-mogu-predloziti-i-gradjani-rok-je-15-decembar/).

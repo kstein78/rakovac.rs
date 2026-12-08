@@ -31,4 +31,4 @@ Vorschläge werden **bis spätestens Dienstag, 15. Dezember 2026**, schriftlich 
 
 Sie gehen in einem **verschlossenen Umschlag** mit dem Vermerk „INICIJATIVA ZA DODELU SVETOSAVSKE POVELJE ZA 2026. GODINU“ an: Skupština opštine Beočin, Svetosavska 25, 21300 Beočin, Kommission für Gemeindepreise und Auszeichnungen (Komisija za dodelu opštinskih nagrada i priznanja).
 
-Quelle: [Gemeinde Beočin](https://www.beocin.rs/sr/?id=2574) (8. Dezember 2026).
+Quellen: [Gemeinde Beočin](https://www.beocin.rs/sr/?id=2574) (8. Dezember 2026), [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/svetosavske-povelje-u-beocinu-ucenike-mogu-predloziti-i-gradjani-rok-je-15-decembar/).

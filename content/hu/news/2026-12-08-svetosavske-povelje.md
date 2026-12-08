@@ -31,4 +31,4 @@ A javaslatokat **legkésőbb 2026. december 15-ig, keddig** kell írásban beny�
 
 **Zárt borítékban** kell küldeni, „INICIJATIVA ZA DODELU SVETOSAVSKE POVELJE ZA 2026. GODINU” megjelöléssel, erre a címre: Skupština opštine Beočin, Svetosavska 25, 21300 Beočin, a községi díjak és elismerések bizottságának (Komisija za dodelu opštinskih nagrada i priznanja).
 
-Forrás: [Beočin község](https://www.beocin.rs/sr/?id=2574) (2026. december 8.).
+Források: [Beočin község](https://www.beocin.rs/sr/?id=2574) (2026. december 8.), [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/svetosavske-povelje-u-beocinu-ucenike-mogu-predloziti-i-gradjani-rok-je-15-decembar/).
