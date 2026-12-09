@@ -2,7 +2,6 @@
 title: 'Narancssárga figyelmeztetés Szerémségben ma estére: ónos eső és ónos jég szerda reggelig'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
-top: true
 cover: monastery-valley-winter
 lead: 'A Szerbiai Hidrometeorológiai Intézet (RHMZ) kedden, december 8-án egész Szerbiára ónos jég veszélye miatt adott ki figyelmeztetést: ma este és a szerdára virradó éjszaka gyenge vegyes csapadék várható, hó és eső, amely helyenként a talajra fagy. Az RHMZ Meteoalarm-térképén Szerémség, így Rakovac is, narancssárga fokozaton áll helyi ónos eső vagy ónos szitálás miatt. Alább olvasható, mit érdemes estig megtenni.'
 ---

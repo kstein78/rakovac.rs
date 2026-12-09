@@ -2,7 +2,6 @@
 title: 'Orange Wetterwarnung für Srem heute Abend: Eisregen und Glatteis bis Mittwochmorgen'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
-top: true
 cover: monastery-valley-winter
 lead: 'Der Hydrometeorologische Dienst Serbiens (RHMZ) hat am Dienstag, 8. Dezember, für ganz Serbien vor Glatteis gewarnt: Heute Abend und in der Nacht zum Mittwoch werden schwache Mischniederschläge erwartet, Schnee und Regen, der stellenweise am Boden gefriert. Auf der Meteoalarm-Karte des RHMZ steht Srem, und damit Rakovac, wegen örtlichen Eisregens oder Sprühregens auf Orange. Unten steht, was bis zum Abend zu tun ist.'
 ---

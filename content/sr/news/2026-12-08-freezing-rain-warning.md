@@ -2,7 +2,6 @@
 title: 'Narandžasti meteo-alarm za Srem večeras: ledena kiša i poledica do srede ujutro'
 date: '2026-12-08T10:10:00+01:00'
 feed: local
-top: true
 cover: monastery-valley-winter
 lead: 'Republički hidrometeorološki zavod Srbije (RHMZ) upozorio je u utorak, 8. decembra, na poledicu u celoj Srbiji: večeras i tokom noći ka sredi očekuju se slabe mešovite padavine, sneg i kiša koja će se ponegde lediti na tlu. Na Meteoalarm karti RHMZ-a Srem, a sa njim i Rakovac, je pod narandžastim alarmom zbog lokalne pojave ledene kiše ili rosulje. U nastavku: šta uraditi do večeri.'
 ---

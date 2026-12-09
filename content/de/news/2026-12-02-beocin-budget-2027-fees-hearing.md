@@ -2,6 +2,7 @@
 title: 'Haushalt von Beočin für 2027 und lokale Gebühren: öffentliche Anhörungen am Donnerstag, 10. Dezember, Stellungnahmen bis 11. Dezember'
 date: '2026-12-02T14:50:00+01:00'
 feed: local
+top: true
 cover: card-budget-hearing
 lead: 'Die Gemeinde Beočin hat den Haushaltsentwurf für 2027 und zwei Entwürfe zu lokalen Gebühren zur öffentlichen Diskussion gestellt. Zu den offenen Sitzungen am Donnerstag, 10. Dezember, im Gemeindegebäude kann jeder kommen; schriftliche Stellungnahmen sind bis Freitag, 11. Dezember, 15 Uhr möglich.'
 ---
