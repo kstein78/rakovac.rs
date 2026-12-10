@@ -919,6 +919,15 @@
    "status": "skipped",
    "title": "Run 10 Dec 11:40 Belgrade (scheduled 08:07, fired 11:06): nothing new to publish. ED NoviSad Dan_0–3 (10–13.12) via Chrome, last-modified 09.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (Sombor branch only Sombor town 10.12; Srem rows Ruma, Sr. Mitrovica). Meteoalarm: 10.12 Srem & Bačka green; 11.12 Srem yellow, Bačka green; 12.12 Srem & Bačka green; 13.12 not issued. RHMZ upozorenja 10.12: no meteorological warning; Danube Bezdan–NS low until 14.12. beocinuzivo feed newest 09.12 09:37 UTC (seen); servisne-informacije nothing new. beocin.rs newest id 2574 (2575 empty); bac.rs newest 27.11. FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts, lost documents (private); «моје село» newest 09.12 political repost; RAKOVAC 2025 — KC Beočin local-products promo 12.12 (skipped), ads; Sve i svašta — ads. Skupština APV session 20 today 10:00 (budget first) — no outcome on item 28 (WWTP) yet on 021.rs. WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška Gora, GSP 78 — nothing new (novosti.rs Stari Rakovac sewer article is from 05.02.2025). Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — text now outdated (session started), needs outcome.",
    "reason": "Claude in Chrome worked; own tab closed"
+  },
+  {
+   "key": "run:2026-12-10-1234",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-10",
+   "seen": "2026-12-10",
+   "status": "skipped",
+   "title": "Run 10 Dec 12:34 Belgrade (scheduled 12:07, fired 12:31): nothing new. ED NoviSad Dan_0–3 (10–13.12) via Chrome, last-modified 09.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (only false match «Бачки Петровац» 10.12). Meteoalarm (issued 12:26 10.12): 10.12 Srem & Bačka green; 11.12 Srem & Bačka green (Srem was yellow); 12.12 Srem & Bačka yellow (all Serbia yellow); 13.12 not issued — no orange/red. RHMZ upozorenja 10.12: no meteorological warning; Danube Bezdan–NS low until 14.12 12:33. beocinuzivo feed/home newest 09.12 09:37 UTC (seen). beocin.rs newest id 2574 (2575–2577 empty). bac.rs vesti newest 27.11. FB: JKP Beočin page newest 25.11; then Chrome extension disconnected — groups РАКОВАЦ, «моје село», RAKOVAC 2025, Sve i svašta NOT checked (own tab could not be closed). APV Assembly session 20 (10.12, 10:00) still in progress, RTV: agenda 37 items; no outcome on Fruška gora plan item (WWTP) in media yet. WebSearch Rakovac/Beočin, Vajska/Bač, Provala, NP Fruška Gora, GSP 78 — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — needs outcome of the session.",
+   "reason": "Chrome disconnected mid-run (after JKP page); Facebook groups not checked"
   }
  ]
 }
