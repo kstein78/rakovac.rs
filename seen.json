@@ -928,6 +928,24 @@
    "status": "skipped",
    "title": "Run 10 Dec 12:34 Belgrade (scheduled 12:07, fired 12:31): nothing new. ED NoviSad Dan_0–3 (10–13.12) via Chrome, last-modified 09.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (only false match «Бачки Петровац» 10.12). Meteoalarm (issued 12:26 10.12): 10.12 Srem & Bačka green; 11.12 Srem & Bačka green (Srem was yellow); 12.12 Srem & Bačka yellow (all Serbia yellow); 13.12 not issued — no orange/red. RHMZ upozorenja 10.12: no meteorological warning; Danube Bezdan–NS low until 14.12 12:33. beocinuzivo feed/home newest 09.12 09:37 UTC (seen). beocin.rs newest id 2574 (2575–2577 empty). bac.rs vesti newest 27.11. FB: JKP Beočin page newest 25.11; then Chrome extension disconnected — groups РАКОВАЦ, «моје село», RAKOVAC 2025, Sve i svašta NOT checked (own tab could not be closed). APV Assembly session 20 (10.12, 10:00) still in progress, RTV: agenda 37 items; no outcome on Fruška gora plan item (WWTP) in media yet. WebSearch Rakovac/Beočin, Vajska/Bač, Provala, NP Fruška Gora, GSP 78 — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — needs outcome of the session.",
    "reason": "Chrome disconnected mid-run (after JKP page); Facebook groups not checked"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/beocinska-hronika/lokali-i-oprema-podunavlja-na-prodaju/",
+   "site": "rakovac.rs",
+   "date": "2026-12-10",
+   "seen": "2026-12-10",
+   "status": "skipped",
+   "title": "Bankruptcy trustee sells 8 shops/premises of «Podunavlje» in Beočin, Čerević, Banoštor, Lug, Sviloš (bid openings 15 and 22 Dec 2026, RPK Novi Sad)",
+   "reason": "Rakovac not among the settlements; business/bankruptcy sale, no stated effect on residents (article does not say shops close); single media source, ALSU ads not checked"
+  },
+  {
+   "key": "run:2026-12-10-1824",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-10",
+   "seen": "2026-12-10",
+   "status": "skipped",
+   "title": "Run 10 Dec 18:24 Belgrade (scheduled 17:07, fired 18:17): nothing new to publish. ED NoviSad Dan_0–3 (10–13.12) via WebFetch (stored copy 07:15 UTC 10.12): no rows for Rakovac/Beočin/Bač villages (searched streets column by place names, both alphabets). Meteoalarm (issued 12:26 10.12): 11.12 Srem & Bačka green; 12.12 Srem & Bačka yellow snow/ice (all Serbia yellow); 13.12 page broken (PHP error, 01.01.1970) — unreadable. RHMZ upozorenja 10.12: no meteorological warning; Danube Bezdan–NS below low navigation levels 07.12 12:33–14.12 12:33. beocinuzivo newest 10.12 13:35 Podunavlje sale (skipped); servisne-informacije nothing after 08.12. beocin.rs and bac.rs nothing new. APV Assembly session 10.12: 2027 budget adopted (60,68 bn din, 74:16 — N1/B92/NS Reporter); Fruška gora plan amendment (item 28, Rakovac WWTP) mentioned only as agenda item, outcome not reported yet (N1 17:22: ~30 items still remaining). WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška Gora, JKP Beočin water — nothing new. Claude in Chrome NOT connected — Facebook (JKP Beočin page, РАКОВАЦ, «моје село», RAKOVAC 2025, Sve i svašta) not checked. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — needs outcome of item 28.",
+   "reason": "Claude in Chrome extension not connected; Facebook not checked"
   }
  ]
 }
