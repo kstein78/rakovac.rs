@@ -974,6 +974,15 @@
    "status": "skipped",
    "title": "Run 11 Dec 12:14 Belgrade (scheduled 12:07, fired 12:09): nothing new to publish. ED NoviSad Dan_0–3 (11–14.12) via Chrome, last-modified 10.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (searched all row text, both alphabets; 14.12: Novi Sad, Subotica, Zrenjanin, Ruma, St. Pazova, Inđija). Meteoalarm: 11.12 Srem & Bačka green; 12.12 and 13.12 yellow; 14.12 not issued — no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels, period extended 08:28 11.12–08:28 15.12. beocinuzivo feed: new = Rudo Hrubik 105th blood donation (skipped). beocin.rs newest 08.12 (published); bac.rs newest 27.11. FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts 10.12; «моје село» — political reposts; RAKOVAC 2025 newest 10.12 KC Beočin repost (seen), timber ad, lost dog (seen); Sve i svašta — ads. 021.rs tag Beočin (/tag/643): newest still WWTP 03.12. WebSearch Beočin, Rakovac/Fruška gora, Vajska/Bač/Provala, NP Fruška Gora, GSP 78, APV session 20 / item 28 — nothing new (021 Pavlasov čot plan is from 19.02.2026). rakovac.rs top = budget hearing (comments until 11.12 15:00) — send_later set for 15:05 Belgrade to remove top (trig_01VACt5mtPWjMsnj3hn7yuB8). Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — outcome of item 28 still unknown.",
    "reason": "Claude in Chrome worked; own tab closed"
+  },
+  {
+   "key": "top:2026-12-11-budget-untop",
+   "site": "rakovac.rs",
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "status": "published",
+   "title": "Top removed from the Beočin 2027 budget-hearing news (comments closed 11 Dec 15:00); no other story put on top. Commit bcab10e, Build and deploy success (build, pages, live); live homepage checked 15:1x — newest-first, budget item no longer leading",
+   "url": "https://rakovac.rs/"
   }
  ]
 }
