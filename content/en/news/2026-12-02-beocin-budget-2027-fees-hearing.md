@@ -2,7 +2,6 @@
 title: 'Beočin 2027 budget and local fees: public hearings on Thursday, 10 December, comments until 11 December'
 date: '2026-12-02T14:50:00+01:00'
 feed: local
-top: true
 cover: card-budget-hearing
 lead: 'The municipality of Beočin has put its draft budget for 2027 and two draft decisions on local fees out for public discussion. Anyone can attend the open sessions on Thursday, 10 December, in the municipal building, or send comments in writing until Friday, 11 December, at 15:00.'
 ---
