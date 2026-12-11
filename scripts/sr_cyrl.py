@@ -36,6 +36,7 @@ KEEP_WORDS = {
     'Cusum', 'MGM', 'B92', 'Luftika', 'EXIT', 'Kloster', 'Ledince', 'Karlowitz', 'Peterwardein', 'Neusatz',
 }
 KEEP_PHRASES = [
+    'GRANIT-LIJEŠĆE DOO', 'GRANIT-LIJEŠĆE', 'KOTO doo',
     'Abbas de Dombo', 'castellani de Dombo', 'Ilok und Ruma', 'zu Neusatz', 'Griechisches Kloster Rakovatz',
     'Donau-Ansichten', 'Uj-Futtak', 'O-Futtak', 'Mövenpick Resort & Spa', 'rakovac.rs', 'rakovac_rs', 'BBC News', 'DJ Mag', 'Redlich, Orenstein und Spitzer', 'The Brothers Bloom', 'City Magazine', 'Vojvodina Travel', 'Fruška Walk & Wine', 'Tour de Fruška', 'Termal Vrdnik', 'Plan Plus', 'IMDb', 'Rakovac Capital',
     'Rakovac Common', 'Claude Design', 'Fig Restaurant', 'Imperator & Salaxia', 'Robin Hood', 'Open-Meteo', 'Cloud City', 'Smart City Technologies', 'Android', 'iPhone', 'SIL Open Font License',
