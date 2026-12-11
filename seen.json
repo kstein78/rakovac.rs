@@ -1025,6 +1025,24 @@
    "status": "skipped",
    "title": "Run 11 Dec 17:55–18:10 Belgrade (scheduled 17:07, fired 17:55): 1 auto-published on rakovac.rs (Gradina conservation contractor). ED NoviSad Dan_0–3 (11–14.12) via Chrome, last-modified 11.12 14:37 UTC: no rows for Rakovac/Beočin/Bač villages (searched all row text, both alphabets; Srem rows: Sr. Karlovci, Sr. Mitrovica 11.12; Ruma, St. Pazova, Inđija, Sr. Mitrovica 14.12). Meteoalarm: 11.12 green (11:58 11.12); 12.12 Srem & Bačka yellow (13:05 11.12); 13.12 yellow (12:11 11.12); 14.12 not issued — no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels until 15.12 08:28. beocinuzivo feed: new = Gradina (published), Hajdi workshop (skipped). beocin.rs newest 08.12; bac.rs: 19th assembly session 17.12 (skipped). FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts; «моје село» — political reposts; RAKOVAC 2025 — KC Beočin repost, timber ad, lost dog (seen); Sve i svašta — ads/live streams. WebSearch Beočin/Rakovac, Vajska/Bač/Provala, Gradina — nothing else new.",
    "reason": "Claude in Chrome worked; own tab closed"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/filijala-nestanak-vode-nikole-tesle/",
+   "site": "rakovac.rs",
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Residents of Filijala (Beočin), Ulica Nikole Tesle, report no water since early morning 11 Dec; cause and restoration time not confirmed (Beočin Uživo 11.12 18:28 UTC)",
+   "reason": "Beočin town (Filijala), not Rakovac; residents' reports only, no JKP Beočin statement (JKP FB page newest 25.11) — single unofficial source"
+  },
+  {
+   "key": "run:2026-12-11-2113",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Run 11 Dec 21:10–21:13 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (11–14.12) via Chrome no-store, last-modified 11.12 14:37 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets, incl. «Оџаци»); Srem rows only Sr. Karlovci (Čortanovci), Sr. Mitrovica 11.12; Ruma, St. Pazova 14.12. Meteoalarm: 11.12 green; 12.12 Srem & Bačka yellow (13:05 11.12); 13.12 yellow (12:11 11.12); 14.12 page PHP error — not issued/unreadable; no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels 08:28 11.12–08:28 15.12. beocinuzivo feed: new = Filijala water outage reports (skipped). beocin.rs newest id 2574 (2575–2578 empty); bac.rs newest 11.12 = 19th assembly session 17.12 (already skipped). FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts, clothing-shop share; «моје село» — political reposts; RAKOVAC 2025 — seen items, ads; Sve i svašta — ads, live streams. 021.rs tag Beočin newest still WWTP (463344). WebSearch Beočin, Rakovac, Vajska/Bač, Provala, NP Fruška Gora, Fruška gora plan/WWTP, JKP Beočin water — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — outcome of item 28 still unknown.",
+   "reason": "Claude in Chrome worked; own tab closed"
   }
  ]
 }
