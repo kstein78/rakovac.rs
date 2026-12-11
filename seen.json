@@ -867,12 +867,13 @@
    "seen": "2026-12-09",
    "status": "proposed",
    "title": "Wastewater treatment plant in Rakovac: Assembly of AP Vojvodina, session 20, Thu 10 Dec 2026 10:00, item 28 — decision on drafting amendments to PPPPN 'Fruška gora' (site in undyked Danube floodplain where the plan bans WWTPs; initiative of Opština Beočin; 2 months for data/docs; no environmental assessment; paid by donation of MHM-projekt d.o.o.)",
-   "reason": "official agenda confirms date, time, item 28 title only; the link to the Rakovac WWTP comes from 021.rs (3 Dec, quoting the proposal) and Beočin Uživo (8 Dec 22:57, retelling 021.rs) — one independent media chain; environmental/contested topic; session materials only as ZIP (not downloaded). Proposed, not auto-published. Text is valid until the session starts (10 Dec 10:00); after that it needs the outcome.",
+   "reason": "official agenda confirms date, time, item 28 title only; the link to the Rakovac WWTP comes from 021.rs (3 Dec, quoting the proposal) and Beočin Uživo (8 Dec 22:57, retelling 021.rs) — one independent media chain; environmental/contested topic; session materials only as ZIP (not downloaded). Proposed, not auto-published. Text is valid until the session starts (10 Dec 10:00); after that it needs the outcome. | 11.12 08:2x run: official press release of Skupština APV on session 20 (https://www.skupstinavojvodine.gov.rs/Vesti.aspx?id=9311&s=vesti, 10.12) lists adopted spatial-planning acts — gasovod SGS Ada–SS-1 Velebit, dalekovod Perlez–Žabalj, autoput E-70 Pančevo–Vatin, pruga Beograd–Šid — but NOT item 28 (Fruška gora amendments); no media report of its outcome (B92/Tanjug 10.12 15:58 only lists it as agenda). Outcome unknown — draft text outdated, not published; asked Kosta.",
    "draft": "draft/2026-12-09-rakovac-wwtp-fruska-plan",
    "sources": [
     "https://www.skupstinavojvodine.gov.rs/Strana.aspx?id=235&j=SRL&s=sednice&t=dr",
     "https://www.021.rs/novi-sad/vesti/463344/beocin-planira-izgradnju-precistaca-u-nebranjenom-podrucju-dunava-predlog-pred-poslanicima",
-    "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/precistac-u-rakovcu-beocin-trazi-izmenu-plana/"
+    "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/precistac-u-rakovcu-beocin-trazi-izmenu-plana/",
+    "https://www.skupstinavojvodine.gov.rs/Vesti.aspx?id=9311&s=vesti"
    ]
   },
   {
@@ -946,6 +947,15 @@
    "status": "skipped",
    "title": "Run 10 Dec 18:24 Belgrade (scheduled 17:07, fired 18:17): nothing new to publish. ED NoviSad Dan_0–3 (10–13.12) via WebFetch (stored copy 07:15 UTC 10.12): no rows for Rakovac/Beočin/Bač villages (searched streets column by place names, both alphabets). Meteoalarm (issued 12:26 10.12): 11.12 Srem & Bačka green; 12.12 Srem & Bačka yellow snow/ice (all Serbia yellow); 13.12 page broken (PHP error, 01.01.1970) — unreadable. RHMZ upozorenja 10.12: no meteorological warning; Danube Bezdan–NS below low navigation levels 07.12 12:33–14.12 12:33. beocinuzivo newest 10.12 13:35 Podunavlje sale (skipped); servisne-informacije nothing after 08.12. beocin.rs and bac.rs nothing new. APV Assembly session 10.12: 2027 budget adopted (60,68 bn din, 74:16 — N1/B92/NS Reporter); Fruška gora plan amendment (item 28, Rakovac WWTP) mentioned only as agenda item, outcome not reported yet (N1 17:22: ~30 items still remaining). WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška Gora, JKP Beočin water — nothing new. Claude in Chrome NOT connected — Facebook (JKP Beočin page, РАКОВАЦ, «моје село», RAKOVAC 2025, Sve i svašta) not checked. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — needs outcome of item 28.",
    "reason": "Claude in Chrome extension not connected; Facebook not checked"
+  },
+  {
+   "key": "run:2026-12-11-0825",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Run 11 Dec 08:25 Belgrade (scheduled 08:07, fired 08:10): nothing new to publish. ED NoviSad Dan_0–3 (11–14.12) via Chrome, last-modified 10.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (searched streets by place names, both alphabets; Srem rows only Sr. Karlovci, Sr. Mitrovica, Ruma, St. Pazova, Inđija). Meteoalarm: 11.12 Srem & Bačka green (issued 12:26 10.12); 12.12 Srem & Bačka yellow (12:26 10.12); 13.12 Srem & Bačka yellow (20:22 10.12); 14.12 not issued — no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels until 14.12 12:33. beocinuzivo feed newest 10.12 12:35 UTC (Podunavlje, skipped). beocin.rs newest 08.12 (Svetosavske povelje, published); bac.rs newest 27.11. FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts, lost documents (private, seen); «моје село» — political reposts; RAKOVAC 2025 newest 09.12 (MultiFokus winter duties, seen); Sve i svašta — ads. Skupština APV press release on session 20: item 28 (Fruška gora plan / Rakovac WWTP) not among adopted acts — added to the pending proposal. WebSearch Beočin, Rakovac, Vajska/Bač/Provala, NP Fruška Gora, GSP 78, site:021.rs Beočin — nothing new.",
+   "reason": "Claude in Chrome worked; own tab closed"
   }
  ]
 }
