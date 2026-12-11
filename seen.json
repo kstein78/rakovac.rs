@@ -983,6 +983,48 @@
    "status": "published",
    "title": "Top removed from the Beočin 2027 budget-hearing news (comments closed 11 Dec 15:00); no other story put on top. Commit bcab10e, Build and deploy success (build, pages, live); live homepage checked 15:1x — newest-first, budget item no longer leading",
    "url": "https://rakovac.rs/"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/kultura/gradina-u-rakovcu-izabran-izvodjac-za-obnovu-nalazista/",
+   "site": "rakovac.rs",
+   "date": "2026-12-08",
+   "seen": "2026-12-11",
+   "status": "published",
+   "title": "Gradina (Novi Rakovac): Pokrajinski zavod za zaštitu spomenika kulture awarded conservation/maintenance works on the masonry to GRANIT-LIJEŠĆE DOO (Sremska Mitrovica), 14,553,900 RSD excl. VAT (estimate 14,690,000; 2 bids, KOTO doo 14,605,781), decision 01-25-XIII/30-2026 of Tue 8 Dec 2026; contract and start date not yet published",
+   "url": "https://rakovac.rs/en/news/2026-12-11-gradina-conservation-contractor/",
+   "sources": [
+    "https://jnportal.ujn.gov.rs/tender-eo/400765 (official: Public Procurement Portal, award decision PDF read in full)",
+    "https://beocinuzivo.rs/vesti/kultura/gradina-u-rakovcu-izabran-izvodjac-za-obnovu-nalazista/ (media, cites the decision and nab.rs)"
+   ],
+   "draft": "draft/2026-12-11-gradina-conservation",
+   "note": "Auto-published (official + media). Omitted single-source details from Beočin Uživo/nab.rs (paths 30 m², lawn 320 m², info board, bench, 18 lavender, stairs, 120 days) — tender documentation on the portal needs login. Decision's with-VAT figure 17,646,680.00 ≠ 14,553,900×1.2 = 17,464,680 (bidder's own figure, also in the offer table) — not published. Commit 554307e, Build and deploy success (build, pages, live); live pages en/sr/cyr/ru/de/hu + homepages checked."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/radionice/vise-citas-vise-znas-hajdi-zima-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-10",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Literary workshop «Više čitaš, više znaš» (Heidi, winter) for 1st/3rd graders, library Beočin, held 10 Dec",
+   "reason": "past event (report)"
+  },
+  {
+   "key": "https://www.bac.rs/ (19. sednica SO Bač)",
+   "site": "vajska.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Bač municipal assembly, 19th session, Thu 17 Dec 2026 08:00, Mala sala NB «Vuk Karadžić»",
+   "reason": "routine assembly session notice, agenda not published; earlier sessions were not reported either"
+  },
+  {
+   "key": "run:2026-12-11-1810",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "status": "skipped",
+   "title": "Run 11 Dec 17:55–18:10 Belgrade (scheduled 17:07, fired 17:55): 1 auto-published on rakovac.rs (Gradina conservation contractor). ED NoviSad Dan_0–3 (11–14.12) via Chrome, last-modified 11.12 14:37 UTC: no rows for Rakovac/Beočin/Bač villages (searched all row text, both alphabets; Srem rows: Sr. Karlovci, Sr. Mitrovica 11.12; Ruma, St. Pazova, Inđija, Sr. Mitrovica 14.12). Meteoalarm: 11.12 green (11:58 11.12); 12.12 Srem & Bačka yellow (13:05 11.12); 13.12 yellow (12:11 11.12); 14.12 not issued — no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels until 15.12 08:28. beocinuzivo feed: new = Gradina (published), Hajdi workshop (skipped). beocin.rs newest 08.12; bac.rs: 19th assembly session 17.12 (skipped). FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts; «моје село» — political reposts; RAKOVAC 2025 — KC Beočin repost, timber ad, lost dog (seen); Sve i svašta — ads/live streams. WebSearch Beočin/Rakovac, Vajska/Bač/Provala, Gradina — nothing else new.",
+   "reason": "Claude in Chrome worked; own tab closed"
   }
  ]
 }
