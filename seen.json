@@ -1126,6 +1126,15 @@
    "status": "skipped",
    "title": "Run 12 Dec 17:10–17:20 Belgrade (scheduled 17:07): nothing new to publish. ED NoviSad Dan_0–3 (12–15.12) via Chrome no-store, last-modified 11.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets, incl. «Оџаци»; false hits Bački Petrovac street 14.12, Bačka street Stara Moravica 15.12). Meteoalarm Srem & Bačka: 12.12 green, 13.12 yellow, 14.12 green, 15.12 not issued; no orange/red. RHMZ upozorenja 12.12: no meteorological warning; Danube Bezdan–NS below low navigation levels until 15.12 08:28. beocinuzivo feed/home: newest 12.12 11:59 GMT, all seen. beocin.rs newest id 2575 (used). bac.rs newest still 19th assembly session (skipped). transfuzija.rs: no new action. 021.rs home: Barič items only (national mourning — skipped). FB: JKP Beočin newest 25.11; РАКОВАЦ — Barič repost; «моје село» — unrelated photo repost; Sve i svašta — ads. WebSearch Beočin, Vajska/Bač/Provala, Rakovac — nothing new.",
    "reason": "Claude in Chrome worked; own tab closed. Push access OK (dry-run)."
+  },
+  {
+   "key": "run:2026-12-12-2120",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-12",
+   "seen": "2026-12-12",
+   "status": "skipped",
+   "title": "Run 12 Dec 21:10–21:20 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (12–15.12) via Chrome no-store, last-modified 11.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets, incl. «Оџаци»; false hits Bački Petrovac street 14.12, Stara Moravica 15.12). Meteoalarm Srem & Bačka: 12.12 green, 13.12 yellow, 14.12 green, 15.12 not issued; no orange/red. RHMZ upozorenja 12.12: no meteorological warning; Danube Bezdan–NS below low navigation levels until 15.12 08:28. beocinuzivo feed/home: newest 12.12 11:59, all seen (poledica item is from 08.12). beocin.rs newest id 2575 (used), 2576–2580 empty. bac.rs newest still 19th assembly session 17.12 (skipped). transfuzija.rs: no Beočin/Bač action. 021.rs /tag/643 newest still WWTP 463344; home: Barič/Novi Sad/Subotica/Sombor only. FB: JKP Beočin newest 25.11; РАКОВАЦ — Novi Sad zoohygiene appeal repost; «моје село» — political Barič repost; Sve i svašta — concert ad. WebSearch Beočin, Rakovac, Vajska/Bač, Provala — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — outcome of item 28 still unknown.",
+   "reason": "Claude in Chrome worked; own tab closed. Push access OK (dry-run)."
   }
  ]
 }
