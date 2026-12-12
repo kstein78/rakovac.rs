@@ -19,6 +19,10 @@ A Beočini Vöröskereszt az összegyűlt segítséget **a lehető leghamarabb**
 
 A felhívás **nem** közli az adományok átvételének idejét és a gyűjtés határidejét, ezért indulás előtt érdemes érdeklődni a Beočini Vöröskeresztnél — például a [Facebook-oldalán](https://www.facebook.com/share/p/1FeNy7Vwrj/).
 
+## Vér a sérülteknek: vasárnap, december 13-án Újvidéken
+
+A [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) szerint a **Vajdasági Vérellátó Intézet** arra kéri az embereket, hogy adjanak vért a Baričban megsérülteknek **2026. december 13-án, vasárnap 8 és 14 óra között** az intézetben, **Újvidéken, Hajduk Veljkova 9a** alatt. **Minden vércsoportú** véradót várnak. Szombat délután a felhívás még nem szerepelt az intézet honlapján; hogy ki adhat vért, azt a [véradóknak szóló útmutató](https://www.transfuzija.rs/dobrovoljno-davanje-krvi/budi-davalac-krvi/) ismerteti.
+
 {{< photo key="shot-crveni-krst-beocin-2026-12-12" caption="Képernyőkép: a Beočini Vöröskereszt Facebook-oldala, 2026. december 12." >}}
 
-Források: [Beočini Vöröskereszt](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 2026. december 12.); [Beočin község](https://www.beocin.rs/sr/?id=2575) (2026. december 12.); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/).
+Források: [Beočini Vöröskereszt](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 2026. december 12.); [Beočin község](https://www.beocin.rs/sr/?id=2575) (2026. december 12.); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/); [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) (2026. december 12.).

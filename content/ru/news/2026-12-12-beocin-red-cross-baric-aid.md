@@ -19,6 +19,10 @@ lead: '12 декабря Красный Крест Беочина призвал
 
 Часы приёма и срок сбора в призыве **не указаны**, поэтому перед тем как идти, лучше уточнить у Красного Креста Беочина — например, через его [страницу в Facebook](https://www.facebook.com/share/p/1FeNy7Vwrj/).
 
+## Кровь для пострадавших: воскресенье, 13 декабря, в Нови-Саде
+
+Как пишет [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica), **Институт переливания крови Воеводины** пригласил сдать кровь для пострадавших в Бариче в **воскресенье, 13 декабря 2026 года, с 8:00 до 14:00** в самом Институте: **Нови-Сад, Хайдук Вельковой, 9а**. Нужны доноры **всех групп крови**. В субботу днём этого призыва на сайте Института ещё не было; кто может сдавать кровь, объяснено в его [памятке для доноров](https://www.transfuzija.rs/dobrovoljno-davanje-krvi/budi-davalac-krvi/).
+
 {{< photo key="shot-crveni-krst-beocin-2026-12-12" caption="Скриншот: страница Красного Креста Беочина в Facebook, 12 декабря 2026 года" >}}
 
-Источники: [Красный Крест Беочина](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12 декабря 2026); [община Беочин](https://www.beocin.rs/sr/?id=2575) (12 декабря 2026); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/).
+Источники: [Красный Крест Беочина](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12 декабря 2026); [община Беочин](https://www.beocin.rs/sr/?id=2575) (12 декабря 2026); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/); [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) (12 декабря 2026).

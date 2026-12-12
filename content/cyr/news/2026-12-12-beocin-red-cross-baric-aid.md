@@ -20,6 +20,10 @@ lead: 'Црвени крст Беочин позвао је 12. децембра
 
 У апелу **није** наведено радно време за пријем донација нити до када траје прикупљање, па је најбоље да пре доласка проверите код Црвеног крста Беочин — на пример преко њихове [Facebook странице](https://www.facebook.com/share/p/1FeNy7Vwrj/).
 
+## Крв за повређене: недеља, 13. децембар, у Новом Саду
+
+Како пише [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica), **Завод за трансфузију крви Војводине** позвао је грађане да дају крв за повређене у Баричу у **недељу, 13. децембра 2026, од 8 до 14 часова**, у Заводу у **Новом Саду, Хајдук Вељкова 9a**. Добродошли су даваоци **свих крвних група**. У суботу поподне овог позива још није било на сајту Завода; ко може да да крв, објашњено је у [упутству за даваоце](https://www.transfuzija.rs/dobrovoljno-davanje-krvi/budi-davalac-krvi/).
+
 {{< photo key="shot-crveni-krst-beocin-2026-12-12" caption="Снимак екрана: Facebook страница Црвеног крста Беочин, 12. децембар 2026." >}}
 
-Извори: [Црвени крст Беочин](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12. децембар 2026); [Општина Беочин](https://www.beocin.rs/sr/?id=2575) (12. децембар 2026); [Беочин Уживо](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/).
+Извори: [Црвени крст Беочин](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12. децембар 2026); [Општина Беочин](https://www.beocin.rs/sr/?id=2575) (12. децембар 2026); [Беочин Уживо](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/); [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) (12. децембар 2026).

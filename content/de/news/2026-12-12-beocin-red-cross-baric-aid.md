@@ -19,6 +19,10 @@ Das Rote Kreuz Beočin bringt die gesammelte Hilfe **so schnell wie möglich** g
 
 Öffnungszeiten für die Annahme und ein Enddatum der Sammlung nennt der Aufruf **nicht**; fragen Sie deshalb am besten vorher beim Roten Kreuz Beočin nach — zum Beispiel über seine [Facebook-Seite](https://www.facebook.com/share/p/1FeNy7Vwrj/).
 
+## Blut für die Verletzten: Sonntag, 13. Dezember, in Novi Sad
+
+Wie [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) berichtet, ruft das **Bluttransfusionsinstitut der Vojvodina** dazu auf, für die Verletzten in Barič am **Sonntag, 13. Dezember 2026, von 8 bis 14 Uhr** im Institut in **Novi Sad, Hajduk Veljkova 9a**, Blut zu spenden. Willkommen sind Spender **aller Blutgruppen**. Am Samstagnachmittag stand der Aufruf noch nicht auf der Website des Instituts; wer Blut spenden kann, erklärt der [Leitfaden für Spender](https://www.transfuzija.rs/dobrovoljno-davanje-krvi/budi-davalac-krvi/).
+
 {{< photo key="shot-crveni-krst-beocin-2026-12-12" caption="Screenshot: Facebook-Seite des Roten Kreuzes Beočin, 12. Dezember 2026" >}}
 
-Quellen: [Rotes Kreuz Beočin](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12. Dezember 2026); [Gemeinde Beočin](https://www.beocin.rs/sr/?id=2575) (12. Dezember 2026); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/).
+Quellen: [Rotes Kreuz Beočin](https://www.facebook.com/share/p/1FeNy7Vwrj/) (Facebook, 12. Dezember 2026); [Gemeinde Beočin](https://www.beocin.rs/sr/?id=2575) (12. Dezember 2026); [Beočin Uživo](https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-beocin-prikuplja-pomoc-za-baric/); [021.rs](https://www.021.rs/novi-sad/vesti/464378/zavod-za-transfuziju-krvi-vojvodine-poziva-gradjane-da-daju-krv-za-stanovnike-barica) (12. Dezember 2026).
