@@ -3744,3 +3744,26 @@ rakovac-lane-view-bridges:
   alt_cyr: "Земљани пут уз ограду винограда на падини Раковца, доле Дунав и мостови Новог Сада"
   alt_de: "Ein Feldweg an einem Weinbergzaun am Hang von Rakovac, unten die Donau und die Brücken von Novi Sad"
   alt_hu: "Földút egy szőlő kerítése mentén Rakovac lejtőjén, lent a Duna és Újvidék hídjai"
+card-baric-aid:
+  src: "img/card-baric-aid.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of water drops, a heart with a pulse line and a basket"
+  temp: false
+  alt_ru: "Рисунки капель воды, сердца с линией пульса и корзины"
+  alt_sr: "Crteži kapi vode, srca sa linijom pulsa i korpe"
+  alt_cyr: "Цртежи капи воде, срца са линијом пулса и корпе"
+  alt_de: "Strichzeichnungen von Wassertropfen, einem Herz mit Pulslinie und einem Korb"
+  alt_hu: "Vonalrajzok: vízcseppek, szív pulzusvonallal és kosár"
+shot-crveni-krst-beocin-2026-12-12:
+  src: "img/shot-crveni-krst-beocin-2026-12-12.jpg"
+  author: "Crveni krst Beočin"
+  page: "https://www.facebook.com/share/p/1FeNy7Vwrj/"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Red Cross of Beočin, 12 December: appeal for solidarity with Barič, collecting medical supplies (gauze, bandages) and bottled drinking water, to be delivered with the Red Cross of Obrenovac"
+  temp: false
+  alt_ru: "Пост Красного Креста Беочина в Facebook, 12 декабря: призыв помочь Баричу, сбор перевязочных материалов (марля, бинты) и бутилированной питьевой воды, которые передадут вместе с Красным Крестом Обреноваца"
+  alt_sr: "Objava Crvenog krsta Beočin na Facebook stranici, 12. decembra: apel za solidarnost sa Baričem, prikupljanje sanitetskog materijala (gaze, zavoji) i flaširane vode za piće, koje će biti dostavljene u saradnji sa Crvenim krstom Obrenovac"
+  alt_cyr: "Објава Црвеног крста Беочин на Facebook страници, 12. децембра: апел за солидарност са Баричем, прикупљање санитетског материјала (газе, завоји) и флаширане воде за пиће, које ће бити достављене у сарадњи са Црвеним крстом Обреновац"
+  alt_de: "Facebook-Beitrag des Roten Kreuzes Beočin vom 12. Dezember: Solidaritätsaufruf für Barič, Sammlung von Verbandsmaterial (Mull, Binden) und Trinkwasser in Flaschen, Übergabe gemeinsam mit dem Roten Kreuz Obrenovac"
+  alt_hu: "A Beočini Vöröskereszt december 12-i Facebook-bejegyzése: szolidaritási felhívás Barič számára, egészségügyi anyagok (géz, kötszer) és palackozott ivóvíz gyűjtése, amelyet az Obrenovaci Vöröskereszttel együtt juttatnak el"

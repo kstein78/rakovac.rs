@@ -59,6 +59,7 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'redar': ['lantern', 'quill', 'fountain'],
  'blood-donation': ['drops', 'heart', 'clock'],
  'lafarge-plan': ['quill', 'scroll', 'clock'],
+ 'baric-aid': ['drops', 'heart', 'basket'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):
