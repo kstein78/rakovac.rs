@@ -1043,6 +1043,15 @@
    "status": "skipped",
    "title": "Run 11 Dec 21:10–21:13 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (11–14.12) via Chrome no-store, last-modified 11.12 14:37 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets, incl. «Оџаци»); Srem rows only Sr. Karlovci (Čortanovci), Sr. Mitrovica 11.12; Ruma, St. Pazova 14.12. Meteoalarm: 11.12 green; 12.12 Srem & Bačka yellow (13:05 11.12); 13.12 yellow (12:11 11.12); 14.12 page PHP error — not issued/unreadable; no orange/red. RHMZ upozorenja 11.12: no meteorological warning; Danube Bezdan–NS below low navigation levels 08:28 11.12–08:28 15.12. beocinuzivo feed: new = Filijala water outage reports (skipped). beocin.rs newest id 2574 (2575–2578 empty); bac.rs newest 11.12 = 19th assembly session 17.12 (already skipped). FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts, clothing-shop share; «моје село» — political reposts; RAKOVAC 2025 — seen items, ads; Sve i svašta — ads, live streams. 021.rs tag Beočin newest still WWTP (463344). WebSearch Beočin, Rakovac, Vajska/Bač, Provala, NP Fruška Gora, Fruška gora plan/WWTP, JKP Beočin water — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — outcome of item 28 still unknown.",
    "reason": "Claude in Chrome worked; own tab closed"
+  },
+  {
+   "key": "run:2026-12-12-0849",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-12",
+   "seen": "2026-12-12",
+   "status": "skipped",
+   "title": "Run 12 Dec 08:46–08:49 Belgrade (scheduled 08:07, fired 08:45): nothing new to publish. ED NoviSad Dan_0–3 (12–15.12) via Chrome no-store, last-modified 11.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (place names both alphabets, incl. «Оџаци»); Srem rows only Ruma, St. Pazova, Inđija, Sr. Mitrovica 14.12; Sr. Karlovci (Čortanovci) 10–11, Irig (Krstašice) 15.12. Meteoalarm (issued 05:43 12.12): 12.12 and 13.12 Srem & Bačka yellow; 14.12 Srem & Bačka green; 15.12 page PHP error — not issued; no orange/red. RHMZ upozorenja 12.12: no meteorological warning; Danube Bezdan–NS below low navigation levels 08:28 11.12–08:28 15.12. beocinuzivo feed/servisne: new = weekend weather (routine), musicians' engagement rules for caterers, road toll without ramps, Barič explosions, NIS licence (all national/routine, skipped). beocin.rs newest id 2574 (2575–2580 empty); bac.rs newest 11.12 = 19th assembly session 17.12 (already skipped). 021.rs /tag/643 newest still WWTP (463344). FB: JKP Beočin newest 25.11; РАКОВАЦ — political reposts, music, lost-dog share from OGLASI BEOČIN; «моје село» — Barič repost, ad, political video; RAKOVAC 2025 — timber ads, KC Beočin repost (seen); Sve i svašta — ads, music. WebSearch Beočin, Rakovac, Vajska/Bač, Provala, NP Fruška Gora, Vojvodina Assembly Fruška gora plan — nothing new. Pending: WWTP proposal draft/2026-12-09-rakovac-wwtp-fruska-plan — outcome of item 28 still unknown.",
+   "reason": "Claude in Chrome worked (first tab group vanished mid-run, re-created once); own tab closed"
   }
  ]
 }
