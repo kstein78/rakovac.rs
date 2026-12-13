@@ -1212,12 +1212,12 @@
    "reason": "past event report; Dom kulture collection mentioned in one line (no names) in the published Barič update; cake sale only in one media source, amount not announced"
   },
   {
-   "key": "run:2026-12-13-1735",
+   "key": "run:2026-12-13-1720",
    "site": "rakovac.rs, vajska.rs, provala.rs",
    "date": "2026-12-13",
    "seen": "2026-12-13",
    "status": "skipped",
-   "title": "Run 13 Dec 17:09–17:35 Belgrade (scheduled 17:07): 1 auto-published on rakovac.rs (Barič aid delivered / Red Cross asks to pause collections / account / days of mourning 13–15.12). ED NoviSad Dan_0–3 (13–16.12) via Chrome no-store, last-modified 13.12 08:00 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets incl. «Оџаци»; false hit Bački Petrovac 14.12; 16.12 empty). Meteoalarm Srem (sr) & Bačka (bc): 13.12 green, 14.12 green, 15.12 yellow, 16.12 not issued; no orange/red. beocinuzivo feed: 2 new (13.12 13:11 Red Cross delivery — published; 12:22 Rakovac collection — skipped). beocin.rs: 13.12 mourning notice (used). bac.rs newest 19th assembly session (skipped earlier). transfuzija.rs: no Beočin/Bač mention. redcross.org.rs: Barič account page (used). FB: Crveni krst Beočin 14:06 post (used); JKP Beočin newest 25.11; РАКОВАЦ — political reposts; «моје село» — Dom kulture item (expired) + Dnevnik repost; Sve i svašta — ads. WebSearch Beočin/Rakovac, Vajska/Bač/Provala — nothing new. Pending: draft/2026-12-09-rakovac-wwtp-fruska-plan.",
+   "title": "Run 13 Dec 17:09–17:21 Belgrade (scheduled 17:07): 1 auto-published on rakovac.rs (Barič aid delivered / Red Cross asks to pause collections / account / days of mourning 13–15.12). ED NoviSad Dan_0–3 (13–16.12) via Chrome no-store, last-modified 13.12 08:00 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (place names both alphabets incl. «Оџаци»; false hit Bački Petrovac 14.12; 16.12 empty). Meteoalarm Srem (sr) & Bačka (bc): 13.12 green, 14.12 green, 15.12 yellow, 16.12 not issued; no orange/red. beocinuzivo feed: 2 new (13.12 13:11 Red Cross delivery — published; 12:22 Rakovac collection — skipped). beocin.rs: 13.12 mourning notice (used). bac.rs newest 19th assembly session (skipped earlier). transfuzija.rs: no Beočin/Bač mention. redcross.org.rs: Barič account page (used). FB: Crveni krst Beočin 14:06 post (used); JKP Beočin newest 25.11; РАКОВАЦ — political reposts; «моје село» — Dom kulture item (expired) + Dnevnik repost; Sve i svašta — ads. WebSearch Beočin/Rakovac, Vajska/Bač/Provala — nothing new. Pending: draft/2026-12-09-rakovac-wwtp-fruska-plan.",
    "reason": "Claude in Chrome worked; own tabs closed. Push access OK (dry-run). rakovac.rs not reachable from shell (proxy 403) — live check done via Chrome."
   }
  ]
