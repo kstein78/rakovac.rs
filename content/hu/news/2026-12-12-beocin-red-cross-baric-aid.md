@@ -6,6 +6,8 @@ cover: card-baric-aid
 lead: 'December 12-én a Beočini Vöröskereszt arra kérte a lakosokat, hogy segítsenek az Obrenovac melletti Barič lakóinak a robbanás után: irodájában (Svetosavska 2, Beočin) kötszert és palackozott ivóvizet gyűjt. A segítséget az Obrenovaci Vöröskereszttel együtt juttatják el.'
 ---
 
+**Frissítés, december 13.:** a segítség megérkezett Obrenovacra, és a Beočini Vöröskereszt arra kér, hogy egyelőre ne gyűjtsenek több vizet és élelmet — [részletek]({{< relref "news/2026-12-13-baric-aid-pause-mourning" >}}).
+
 **2026. december 12-én**, szombaton a **Beočini Vöröskereszt** szolidaritási felhívást tett közzé a Facebook-oldalán; ugyanezt a felhívást Beočin község is közzétette a honlapján. A **Baričban** történt szerencsétlenség után (Obrenovac mellett, ahol robbanás érte a települést) mindenkit, akinek módjában áll, arra kérnek, hogy adományozza azt, amire a károsultaknak most a legnagyobb szükségük van.
 
 **Mit gyűjtenek:**

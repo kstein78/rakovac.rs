@@ -6,6 +6,8 @@ cover: card-baric-aid
 lead: 'Am 12. Dezember hat das Rote Kreuz Beočin die Einwohner aufgerufen, den Menschen in Barič bei Obrenovac nach der Explosion zu helfen: In seinen Räumen, Svetosavska 2, Beočin, sammelt es Verbandsmaterial und Trinkwasser in Flaschen. Die Hilfe wird gemeinsam mit dem Roten Kreuz Obrenovac übergeben.'
 ---
 
+**Nachtrag, 13. Dezember:** Die Hilfe ist in Obrenovac angekommen, und das Rote Kreuz Beočin bittet, vorerst kein weiteres Wasser und keine Lebensmittel zu sammeln — [mehr dazu]({{< relref "news/2026-12-13-baric-aid-pause-mourning" >}}).
+
 Am Samstag, **12. Dezember 2026**, hat das **Rote Kreuz Beočin** auf seiner Facebook-Seite einen Solidaritätsaufruf veröffentlicht; denselben Aufruf hat auch die Gemeinde Beočin auf ihrer Website gebracht. Nach dem Unglück in **Barič** (bei Obrenovac, wo eine Explosion den Ort getroffen hat) werden alle, die dazu in der Lage sind, gebeten zu spenden, was die Betroffenen am dringendsten brauchen.
 
 **Was gesammelt wird:**

@@ -6,6 +6,8 @@ cover: card-baric-aid
 lead: 'On 12 December the Red Cross of Beočin called on residents to help the people of Barič near Obrenovac after the explosion there: it is collecting medical supplies and bottled drinking water at its office, Svetosavska 2, Beočin. The aid will be delivered together with the Red Cross of Obrenovac.'
 ---
 
+**Update, 13 December:** the aid has been delivered to Obrenovac, and the Red Cross of Beočin asks people not to collect more water and food for now — [details]({{< relref "news/2026-12-13-baric-aid-pause-mourning" >}}).
+
 On Saturday, **12 December 2026**, the **Red Cross of Beočin** published an appeal for solidarity on its Facebook page; the Municipality of Beočin posted the same appeal on its website. After the accident in **Barič** (near Obrenovac, where an explosion hit the settlement), everyone who can is invited to donate what the affected people need most.
 
 **What is collected:**

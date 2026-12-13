@@ -6,6 +6,8 @@ cover: card-baric-aid
 lead: 'Crveni krst Beočin pozvao je 12. decembra građane da pomognu stanovnicima Bariča kod Obrenovca posle eksplozije: u svojim prostorijama, Svetosavska 2, Beočin, prikuplja sanitetski materijal i flaširanu vodu za piće. Pomoć će biti dostavljena u saradnji sa Crvenim krstom Obrenovac.'
 ---
 
+**Dopuna, 13. decembar:** pomoć je dopremljena u Obrenovac, a Crveni krst Beočin moli građane da za sada ne prikupljaju dodatnu vodu i hranu — [detaljnije]({{< relref "news/2026-12-13-baric-aid-pause-mourning" >}}).
+
 U subotu, **12. decembra 2026**, **Crveni krst Beočin** objavio je na svojoj Facebook stranici apel za solidarnost; isti apel objavila je i Opština Beočin na svom sajtu. Posle nesreće u **Bariču** (kod Obrenovca, gde je naselje pogodila eksplozija) pozivaju se svi koji su u mogućnosti da doniraju ono što je ugroženom stanovništvu najpotrebnije.
 
 **Šta se prikuplja:**
