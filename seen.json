@@ -1141,9 +1141,9 @@
    "site": "rakovac.rs",
    "date": "2026-12-13",
    "seen": "2026-12-13",
-   "status": "proposed",
+   "status": "expired",
    "title": "Dom kulture in Rakovac open Sun 13 Dec 2026 9:00–14:00 for donations (water, medical supplies) for Barič, handed over to the Red Cross of Beočin (public group РАКОВАЦ, repost ~08:28; confirmed by admin post of RAKOVAC 2025 shared in closed group «Раковац – моје село» ~10:45, which also mentions a cake stall of Udruženje žena «Gorska ruža» — single source, left out of the draft)",
-   "reason": "only social media, no official source, organiser not named; proposed as a new section of the 12 Dec Red Cross article; draft also replaces «not yet on the Institute's website» with the official ZTK Vojvodine appeal link (transfuzija.rs, 12 Dec)",
+   "reason": "only social media, no official source, organiser not named; proposed as a new section of the 12 Dec Red Cross article; draft also replaces «not yet on the Institute's website» with the official ZTK Vojvodine appeal link (transfuzija.rs, 12 Dec); Kosta 13.12 16:30: too late (event ended 14:00), not published; draft branch kept. New rule: a confirmation by the organising/participating organisation on its own page counts as official — publish at once with a link to it (SOURCES.md, lessons)",
    "branch": "draft/2026-12-13-rakovac-dom-kulture-baric",
    "commit": "191ece6"
   },
