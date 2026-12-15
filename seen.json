@@ -1398,6 +1398,73 @@
    "status": "skipped",
    "title": "Run 15 Dec 12:09–12:18 Belgrade (scheduled 12:07): nothing new to publish. ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12, 16.12, 17.12 green (16–17.12 issued 12:11 15.12); 18.12 not issued; no orange/red. RHMZ upozorenja: none (meteo, hydro). beocinuzivo feed: 3 new 15.12 (skipped). beocin.rs newest id=2576 (2577–2583 empty). bac.rs newest 19th assembly session 17.12. transfuzija.rs home: no Beočin/Bač. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads; Crveni krst Beočin 15.12 08:33 thanks post (Barič account total). WebSearch Beočin/Rakovac, Vajska/Bač, Provala/Danube, NP Fruška gora, JGSP fares — nothing else new.",
    "reason": "Claude in Chrome worked; own tabs closed. 021.rs assembly-agenda article 464606 not opened (text not readable). Push access OK (dry-run)."
+  },
+  {
+   "key": "https://jkptvrdjavabac.rs/vazno-obavestenje/",
+   "site": "vajska.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "published",
+   "title": "Ban on drinking water: pumping stations in Bođani and Plavna and the clinic (ambulanta) building in Vajska; Provincial Secretariat for Health, notice of JKP Tvrđava Bač 7 Dec; in force until an authorised institution confirms the water is safe",
+   "url": "https://vajska.rs/ru/news/2026-12-15-water-ban-bodjani-plavna-clinic/",
+   "draft": "draft/2026-12-15-water-ban-bodjani-plavna",
+   "sources": [
+    "https://jkptvrdjavabac.rs/vazno-obavestenje/",
+    "https://bacvesti.com/2026/12/07/zabranjena-upotreba-pijace-vode-u-bodanima-plavni-i-ambulanti-u-vajskoj/"
+   ],
+   "note": "Missed by all runs 7–15 Dec: jkptvrdjavabac.rs and bacvesti.com were not in SOURCES.md (added now). Auto-published (official + media). Tanker notice of 8 Dec (from 9 Dec at the mesne zajednice of Plavna and Bođani) only on the JKP site — not stated as a fact, only linked. Arsenic/nitrite claims of the citizens' group «Moj Bač» and the complaint against the JKP director left out (contested). WATCH for the lifting of the ban. Commit 5b8389e, deploy success, live sr/cyr/hr/en/ru checked"
+  },
+  {
+   "key": "https://www.facebook.com/profile.php?id=100069832733610#2026-12-15-1256",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "published",
+   "title": "People from Barič temporarily staying in Beočin municipality should register with the Red Cross of Beočin (certificate, right to humanitarian aid)",
+   "url": "https://rakovac.rs/ru/news/2026-12-15-baric-evacuees-register/",
+   "draft": "draft/2026-12-15-baric-evacuees-register",
+   "sources": [
+    "https://www.facebook.com/profile.php?id=100069832733610",
+    "https://www.redcross.org.rs/sr/vesti/obave%C5%A1tenje-crvenog-krsta-srbije-za-porodice-iz-bari%C4%8Da-u-privatnom-sme%C5%A1taju/",
+    "https://www.kurir.rs/vesti/drustvo/10192696/prijava-za-humanitarnu-pomoc-evakuisanih-gradjana-barica"
+   ],
+   "note": "Auto-published (Red Cross of Beočin + Red Cross of Serbia + Kurir). End of the FB post not read (collapsed). First push 6b7fe54 had date 17:30, later than the build — Hugo skipped the page; fixed in 34573a2. Build and deploy 49589819006: build and live success, live en/sr/cyr/ru/de/hu + homepages checked; job pages (GitHub Pages preview copy) failed twice at deploy-pages — preview copy lacks this news until the next successful deploy"
+  },
+  {
+   "key": "https://www.beocin.rs/sr/?id=2578",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "65th session of the Beočin municipal council, 14 Dec: drafts of the 2027 budget, local communal taxes, administrative fees",
+   "reason": "drafts on the agenda only, no amounts or decisions published; watch for the municipal assembly session"
+  },
+  {
+   "key": "https://www.bac.rs/ (ugovori o stipendijama 2026/27)",
+   "site": "vajska.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Municipality of Bač: scholarship holders can sign contracts in office 9",
+   "reason": "concerns only those already awarded; single source, no deadline"
+  },
+  {
+   "key": "https://www.hidmet.gov.rs/latin/prognoza/prognoza_voda.php#2026-12-15",
+   "site": "vajska.rs, provala.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Danube rising for four days (RHMZ): Bogojevo −37 cm on 15 Dec, forecast 20 cm on 19 Dec; Bačka Palanka −19 → 80 cm",
+   "reason": "still in the low range for the season, far below regular flood defence (Bogojevo 600, Bačka Palanka 530 cm); no RHMZ warning"
+  },
+  {
+   "key": "run:2026-12-15-1735",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Run 15 Dec 17:09–17:35 Belgrade (scheduled 17:07): 2 auto-published (vajska.rs drinking-water ban; rakovac.rs registration of people from Barič). ED NoviSad Dan_0–3 (15–18.12) via Chrome: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»); 18.12 Bačka Palanka 11–13 only. Meteoalarm 15.12: Srem and Bačka green (map seen); pages for 16 and 17.12 opened but colours not read this run (issued 12:11, same issue the 12:18 run read as green). RHMZ upozorenja: none. beocin.rs newest 15.12 (siren test, published). bac.rs newest 15.12 (scholarship contracts). FB: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — ads, politics, Red Cross repost. transfuzija.rs, npfruskagora.co.rs: nothing new. Nothing for provala.rs.",
+   "reason": "Claude in Chrome worked; own tab closed. Push access OK. Not opened: backapalankavesti.com articles (permission prompt not answered in time; tag page robots_disallowed)."
   }
  ]
 }
