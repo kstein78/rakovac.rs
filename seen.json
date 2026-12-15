@@ -1282,6 +1282,86 @@
    "status": "skipped",
    "title": "Run 14 Dec 18:31–18:36 Belgrade (scheduled 17:09, fired 18:31): nothing new to publish. No run records for 14 Dec 08:07/12:07 found — checked everything since 13 Dec 21:14. ED NoviSad Dan_0–3 (14–17.12) via Chrome no-store, last-modified 14.12 14:45 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits Futog/«Бачки Петровац» 14.12, Stara Moravica «Бачка» 15.12, Novi Sad «Бачка» 16.12, Bačka Topola 17.12). Meteoalarm Srem (sr) & Bačka (bc): 14.12 green, 15.12 yellow, 16.12 green, 17.12 not issued; no orange/red. beocinuzivo feed newest 13.12 13:11 (seen). beocin.rs newest id=2576 (seen); Oglasna tabla / Javni pozivi nothing new. bac.rs newest 19th assembly session 17.12 (skipped earlier). transfuzija.rs akcije: no Beočin/Bač villages. 021.rs /tag/643 newest still 463344. npfruskagora.co.rs newest 24.11. FB: JKP Beočin newest 25.11; Crveni krst Beočin 14.12 account reminder (skipped); РАКОВАЦ — accommodation offer, Novi Sad NY repost, political reposts (skipped); «моје село» — Novi Sad NY repost, Kurir repost; Sve i svašta — ads, private cake sale (skipped). WebSearch Beočin/Rakovac, Vajska/Bač, Provala, Dunav — nothing new. No top flags on any site. No pending proposals.",
    "reason": "Claude in Chrome worked; own tab closed. Push access OK (dry-run)."
+  },
+  {
+   "key": "https://novisad.rs/provera-sistema-za-javno-uzbunjivanje-na-teritoriji-juzhnobachkog-upravnog-okruga",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "published",
+   "title": "Public warning siren test, Wed 16 Dec 2026 12:00, South Bačka District (incl. Beočin and Bač), one steady tone 60 s; notice of Uprava za vanredne situacije u Novom Sadu published by the City of Novi Sad 14 Dec",
+   "reason": "official (novisad.rs; district municipalities list juznobacki.okrug.gov.rs/opstine/) + media (RTV, Beočin Uživo, NS Reporter, Radio Planeta, Novosadska TV, Kurir) agree; siren locations not named in the notice — said so in the text. Commits rakovac a7cdd63, vajska 04f52c8; Build and deploy success, all languages + homepages checked live. Not put on provala.rs (no village there, locations unknown).",
+   "url": "https://rakovac.rs/en/news/2026-12-15-siren-test-16-dec/ , https://vajska.rs/en/news/2026-12-15-siren-test-16-dec/",
+   "sources": [
+    "https://novisad.rs/provera-sistema-za-javno-uzbunjivanje-na-teritoriji-juzhnobachkog-upravnog-okruga",
+    "https://juznobacki.okrug.gov.rs/opstine/",
+    "https://www.rtv.rs/sr_lat/vojvodina/novi-sad/provera-sistema-za-javno-uzbunjivanje-na-teritoriji-juznobackog-upravnog-okruga_1766369.html",
+    "https://beocinuzivo.rs/servisne-informacije/provera-sirena-juznobacki-okrug-16-decembar-2026/"
+   ],
+   "branch": "draft/2026-12-15-siren-test"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/drzavni-namenski-racun-za-pomoc-gradjanima-barica/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "State dedicated account for Barič opened 14 Dec (Uprava za trezor)",
+   "reason": "national news, about money; account number read only in Beočin Uživo, not checked at mfin.gov.rs; mentioned to Kosta in the run summary as a possible addition to the Barič article"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/prevoz-iz-luga-dodatni-polasci-budzet-beocina-2027/",
+   "site": "rakovac.rs",
+   "date": "2026-12-14",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Draft 2027 budget has no money for extra bus departures from Lug (report on the public hearing)",
+   "reason": "concerns Lug, not Rakovac; draft budget, no decision; private person named"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/hladno-jutro-u-beocinu-rhmz-upozorava-na-poledicu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Cold morning in Beočin, possible black ice 15 Dec",
+   "reason": "already past; meteoalarm re-issued 09:21 15.12: Srem green; RHMZ upozorenja: no warning"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/mestani-luga-prikupili-pomoc-za-baric/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Lug residents collected aid for Barič",
+   "reason": "past event / national news"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/vlada-odlucila-da-trazi-medjunarodnu-pomoc-za-baric/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Government to ask for international aid for Barič",
+   "reason": "past event / national news"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/spens-danas-zatvoren-zbog-radova-na-trafostanici/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "SPENS (Novi Sad) closed on 15 Dec",
+   "reason": "Novi Sad, one day only"
+  },
+  {
+   "key": "run:2026-12-15-1135",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Run 15 Dec 10:56–11:35 Belgrade (scheduled 08:07, fired 10:56): 1 auto-published on rakovac.rs + vajska.rs (siren test 16 Dec). ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» in Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12 green (09:21 15.12), 16.12 green, 17.12 green; no orange/red. RHMZ upozorenja (lat + cyr): no meteorological and no hydrological warning. beocinuzivo feed: 10 new items 14–15.12 (1 used, rest skipped). beocin.rs newest id=2576 (2577–2582 empty). bac.rs newest 19th assembly session 17.12 (skipped earlier). transfuzija.rs home: no Beočin/Bač. 021.rs /tag/643 newest still 463344. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads, private posts; Crveni krst Beočin — page loaded only one short comment, posts not read. WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora — nothing else new.",
+   "reason": "Claude in Chrome worked; own tabs closed. Push access OK (dry-run)."
   }
  ]
 }
