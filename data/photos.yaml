@@ -3779,3 +3779,14 @@ shot-crveni-krst-beocin-2026-12-13:
   alt_cyr: "Објава Црвеног крста Беочин на Facebook страници, 13. децембра: помоћ допремљена у Обреновац, залиха за сада има довољно, молба да се не прикупљају додатна вода и храна док колеге из Обреновца не јаве да је нова помоћ потребна"
   alt_de: "Facebook-Beitrag des Roten Kreuzes Beočin vom 13. Dezember: Hilfe nach Obrenovac gebracht, vorerst genug Vorräte, bitte kein weiteres Wasser und keine Lebensmittel sammeln, bis die Kollegen in Obrenovac neuen Bedarf melden"
   alt_hu: "A Beočini Vöröskereszt december 13-i Facebook-bejegyzése: a segítség megérkezett Obrenovacra, egyelőre elegendő a készlet, kérik, hogy ne gyűjtsenek több vizet és élelmet, amíg az obrenovaci kollégák nem jelzik, hogy új segítségre van szükség"
+card-siren-test:
+  src: "img/card-siren-test.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a clock showing noon, a warning siren on a mast and a tree"
+  temp: false
+  alt_ru: "Рисунки часов, показывающих полдень, сирены оповещения на мачте и дерева"
+  alt_sr: "Crteži sata koji pokazuje podne, sirene za uzbunjivanje na stubu i drveta"
+  alt_cyr: "Цртежи сата који показује подне, сирене за узбуњивање на стубу и дрвета"
+  alt_de: "Strichzeichnungen einer Uhr, die zwölf Uhr mittags zeigt, einer Warnsirene auf einem Mast und eines Baums"
+  alt_hu: "Vonalrajzok: delet mutató óra, riasztósziréna oszlopon és egy fa"

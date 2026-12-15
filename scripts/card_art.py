@@ -43,6 +43,9 @@ EXTRA = {
  'heart': ["M32 54 C20 44 8 36 8 24 C8 15 15 10 22 10 C27 10 30 13 32 17 C34 13 37 10 42 10 C49 10 56 15 56 24 C56 36 44 44 32 54Z",
            "M14 30 H24 L28 22 L34 38 L38 30 H50"],
  'clock': [("c", 32, 32, 24), "M32 18 V32 L22 38", "M32 10 V13 M32 51 V54 M10 32 H13 M51 32 H54", ("c", 32, 32, 2, 1)],
+ 'siren': ["M32 58 V31", "M23 58 H41", ("c", 32, 25, 6), "M26 22 L12 13 V37 L26 28", "M38 22 L52 13 V37 L38 28",
+           "M32 19 V13 M28 13 H36", "M7 18 C4 22 4 28 7 32", "M57 18 C60 22 60 28 57 32", "M26 44 H38"],
+ 'noon': [("c", 32, 32, 24), "M32 14 V32", "M29 20 L32 14 L35 20", "M32 51 V54 M10 32 H13 M51 32 H54", ("c", 32, 32, 2, 1)],
  'crosier': ["M32 14 V60", "M32 14 C32 6 22 4 18 10 C16 14 20 18 24 16", "M32 14 C32 6 42 4 46 10 C48 14 44 18 40 16",
              "M26 24 H38"],
 }
@@ -60,6 +63,7 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'blood-donation': ['drops', 'heart', 'clock'],
  'lafarge-plan': ['quill', 'scroll', 'clock'],
  'baric-aid': ['drops', 'heart', 'basket'],
+ 'siren-test': ['noon', 'siren', 'tree'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):
