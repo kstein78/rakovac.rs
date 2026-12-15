@@ -3790,3 +3790,15 @@ card-siren-test:
   alt_cyr: "Цртежи сата који показује подне, сирене за узбуњивање на стубу и дрвета"
   alt_de: "Strichzeichnungen einer Uhr, die zwölf Uhr mittags zeigt, einer Warnsirene auf einem Mast und eines Baums"
   alt_hu: "Vonalrajzok: delet mutató óra, riasztósziréna oszlopon és egy fa"
+shot-crveni-krst-beocin-2026-12-15:
+  src: "img/shot-crveni-krst-beocin-2026-12-15.jpg"
+  author: "Crveni krst Beočin"
+  page: "https://www.facebook.com/profile.php?id=100069832733610"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Red Cross of Beočin, 15 December: people from Barič temporarily staying in the municipality of Beočin are asked to register to receive humanitarian aid; everyone registered gets a certificate"
+  temp: false
+  alt_ru: "Пост Красного Креста Беочина в Facebook, 15 декабря: жителей Барича, временно размещённых в общине Беочин, просят встать на учёт, чтобы получить гуманитарную помощь; всем выдают справку"
+  alt_sr: "Objava Crvenog krsta Beočin na Facebook stranici, 15. decembra: građani Bariča privremeno smešteni u opštini Beočin pozivaju se da se evidentiraju radi humanitarne pomoći; svi prijavljeni dobijaju potvrdu"
+  alt_cyr: "Објава Црвеног крста Беочин на Facebook страници, 15. децембра: грађани Барича привремено смештени у општини Беочин позивају се да се евидентирају ради хуманитарне помоћи; сви пријављени добијају потврду"
+  alt_de: "Facebook-Beitrag des Roten Kreuzes Beočin vom 15. Dezember: Menschen aus Barič, die vorübergehend in der Gemeinde Beočin untergebracht sind, sollen sich für humanitäre Hilfe registrieren lassen; alle Registrierten erhalten eine Bescheinigung"
+  alt_hu: "A Beočini Vöröskereszt december 15-i Facebook-bejegyzése: a Beočin községben ideiglenesen elszállásolt bariči lakosokat nyilvántartásba vételre kérik a humanitárius segélyhez; minden nyilvántartott személy igazolást kap"
