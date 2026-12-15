@@ -1355,12 +1355,12 @@
    "reason": "Novi Sad, one day only"
   },
   {
-   "key": "run:2026-12-15-1135",
+   "key": "run:2026-12-15-1105",
    "site": "rakovac.rs, vajska.rs, provala.rs",
    "date": "2026-12-15",
    "seen": "2026-12-15",
    "status": "skipped",
-   "title": "Run 15 Dec 10:56–11:35 Belgrade (scheduled 08:07, fired 10:56): 1 auto-published on rakovac.rs + vajska.rs (siren test 16 Dec). ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» in Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12 green (09:21 15.12), 16.12 green, 17.12 green; no orange/red. RHMZ upozorenja (lat + cyr): no meteorological and no hydrological warning. beocinuzivo feed: 10 new items 14–15.12 (1 used, rest skipped). beocin.rs newest id=2576 (2577–2582 empty). bac.rs newest 19th assembly session 17.12 (skipped earlier). transfuzija.rs home: no Beočin/Bač. 021.rs /tag/643 newest still 463344. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads, private posts; Crveni krst Beočin — page loaded only one short comment, posts not read. WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora — nothing else new.",
+   "title": "Run 15 Dec 10:56–11:05 Belgrade (scheduled 08:07, fired 10:56): 1 auto-published on rakovac.rs + vajska.rs (siren test 16 Dec). ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» in Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12 green (09:21 15.12), 16.12 green, 17.12 green; no orange/red. RHMZ upozorenja (lat + cyr): no meteorological and no hydrological warning. beocinuzivo feed: 10 new items 14–15.12 (1 used, rest skipped). beocin.rs newest id=2576 (2577–2582 empty). bac.rs newest 19th assembly session 17.12 (skipped earlier). transfuzija.rs home: no Beočin/Bač. 021.rs /tag/643 newest still 463344. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads, private posts; Crveni krst Beočin — page loaded only one short comment, posts not read. WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora — nothing else new.",
    "reason": "Claude in Chrome worked; own tabs closed. Push access OK (dry-run)."
   }
  ]
