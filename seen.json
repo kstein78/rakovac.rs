@@ -1362,6 +1362,42 @@
    "status": "skipped",
    "title": "Run 15 Dec 10:56–11:05 Belgrade (scheduled 08:07, fired 10:56): 1 auto-published on rakovac.rs + vajska.rs (siren test 16 Dec). ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» in Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12 green (09:21 15.12), 16.12 green, 17.12 green; no orange/red. RHMZ upozorenja (lat + cyr): no meteorological and no hydrological warning. beocinuzivo feed: 10 new items 14–15.12 (1 used, rest skipped). beocin.rs newest id=2576 (2577–2582 empty). bac.rs newest 19th assembly session 17.12 (skipped earlier). transfuzija.rs home: no Beočin/Bač. 021.rs /tag/643 newest still 463344. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads, private posts; Crveni krst Beočin — page loaded only one short comment, posts not read. WebSearch Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora — nothing else new.",
    "reason": "Claude in Chrome worked; own tabs closed. Push access OK (dry-run)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/delovi-beocina-bez-vode-zbog-zamene-ventila/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "JKP Beočin: valve replacement 15 Dec — no water in Desanke Maksimović, Karađorđeva, Kolonije, Novogradnja (Beočin town), supply expected back by 13:00; start not stated",
+   "reason": "Beočin town, not Rakovac; ends 13:00 the same day, found ~12:15 — would be stale when live; only Beočin Uživo retelling JKP (JKP FB page shows newest 25.11)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/jgsp-novi-sad-planira-u-proseku-25-novih-autobusa-godisnje/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "JGSP Novi Sad long-term plan 2027–2036 (avg 25 new buses a year; City Assembly Fri 18 Dec 10:00)",
+   "reason": "draft plan, nothing on lines 77/78 or Rakovac/Beočin; 021.rs 464652: no significant fare changes planned for now, a new zone-tariff system mentioned without date — watch after 18 Dec"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/traze-zabranu-petardi-i-vatrometa-u-novom-sadu-i-beogradu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Initiative to ban firecrackers and fireworks in Novi Sad and Belgrade",
+   "reason": "Novi Sad/Belgrade initiative, no decision, not Beočin municipality"
+  },
+  {
+   "key": "run:2026-12-15-1218",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Run 15 Dec 12:09–12:18 Belgrade (scheduled 12:07): nothing new to publish. ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 14.12 23:30 UTC (unchanged): no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»; false hits street «Бачка» Stara Moravica 15.12 and Novi Sad 16.12, Bačka Topola 17.12). Meteoalarm Srem & Bačka: 15.12, 16.12, 17.12 green (16–17.12 issued 12:11 15.12); 18.12 not issued; no orange/red. RHMZ upozorenja: none (meteo, hydro). beocinuzivo feed: 3 new 15.12 (skipped). beocin.rs newest id=2576 (2577–2583 empty). bac.rs newest 19th assembly session 17.12. transfuzija.rs home: no Beočin/Bač. npfruskagora.co.rs home: nothing new. FB: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — political reposts, ads; Crveni krst Beočin 15.12 08:33 thanks post (Barič account total). WebSearch Beočin/Rakovac, Vajska/Bač, Provala/Danube, NP Fruška gora, JGSP fares — nothing else new.",
+   "reason": "Claude in Chrome worked; own tabs closed. 021.rs assembly-agenda article 464606 not opened (text not readable). Push access OK (dry-run)."
   }
  ]
 }
