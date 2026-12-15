@@ -1,6 +1,6 @@
 ---
 title: 'A Rakovacon és Beočin község más településein elszállásolt bariči lakosok jelentkezzenek a Beočini Vöröskeresztnél'
-date: '2026-12-15T17:30:00+01:00'
+date: '2026-12-15T17:20:00+01:00'
 feed: local
 cover: card-baric-aid
 lead: 'A Beočini Vöröskereszt 2026. december 15-én arra kérte a Beočin községben ideiglenesen elszállásolt bariči lakosokat, hogy jelentkezzenek nyilvántartásba vételre. Ez szükséges a humanitárius segélyre való jogosultsághoz, és minden nyilvántartott személy igazolást kap. Ugyanezt a felhívást a Szerbiai Vöröskereszt is közzétette.'

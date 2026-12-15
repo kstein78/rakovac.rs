@@ -1,6 +1,6 @@
 ---
 title: 'Građani Bariča smešteni u Rakovcu i drugde u opštini Beočin treba da se prijave Crvenom krstu Beočin'
-date: '2026-12-15T17:30:00+01:00'
+date: '2026-12-15T17:20:00+01:00'
 feed: local
 cover: card-baric-aid
 lead: 'Crveni krst Beočin pozvao je 15. decembra 2026. građane Bariča koji su privremeno smešteni u opštini Beočin da se jave radi evidentiranja. Evidencija je potrebna za ostvarivanje prava na humanitarnu pomoć, a svi prijavljeni dobijaju potvrdu. Isti poziv objavio je i Crveni krst Srbije.'

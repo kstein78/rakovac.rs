@@ -1,6 +1,6 @@
 ---
 title: 'People from Barič staying in Rakovac or elsewhere in Beočin municipality should register with the Red Cross of Beočin'
-date: '2026-12-15T17:30:00+01:00'
+date: '2026-12-15T17:20:00+01:00'
 feed: local
 cover: card-baric-aid
 lead: 'On 15 December 2026 the Red Cross of Beočin asked people from Barič who are temporarily staying in the municipality of Beočin to register with it. Registration is needed to receive humanitarian aid, and everyone registered gets a certificate. The same call was published by the Red Cross of Serbia.'

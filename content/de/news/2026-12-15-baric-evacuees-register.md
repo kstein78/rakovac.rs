@@ -1,6 +1,6 @@
 ---
 title: 'Menschen aus Barič, die in Rakovac oder anderswo in der Gemeinde Beočin wohnen, sollen sich beim Roten Kreuz Beočin melden'
-date: '2026-12-15T17:30:00+01:00'
+date: '2026-12-15T17:20:00+01:00'
 feed: local
 cover: card-baric-aid
 lead: 'Das Rote Kreuz Beočin hat am 15. Dezember 2026 Menschen aus Barič, die vorübergehend in der Gemeinde Beočin untergebracht sind, gebeten, sich registrieren zu lassen. Die Registrierung ist nötig, um humanitäre Hilfe zu erhalten; alle Registrierten bekommen eine Bescheinigung. Denselben Aufruf hat das Rote Kreuz Serbiens veröffentlicht.'
