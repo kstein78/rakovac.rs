@@ -1465,6 +1465,42 @@
    "status": "skipped",
    "title": "Run 15 Dec 17:09–17:35 Belgrade (scheduled 17:07): 2 auto-published (vajska.rs drinking-water ban; rakovac.rs registration of people from Barič). ED NoviSad Dan_0–3 (15–18.12) via Chrome: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»); 18.12 Bačka Palanka 11–13 only. Meteoalarm 15.12: Srem and Bačka green (map seen); pages for 16 and 17.12 opened but colours not read this run (issued 12:11, same issue the 12:18 run read as green). RHMZ upozorenja: none. beocin.rs newest 15.12 (siren test, published). bac.rs newest 15.12 (scholarship contracts). FB: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — ads, politics, Red Cross repost. transfuzija.rs, npfruskagora.co.rs: nothing new. Nothing for provala.rs.",
    "reason": "Claude in Chrome worked; own tab closed. Push access OK. Not opened: backapalankavesti.com articles (permission prompt not answered in time; tag page robots_disallowed)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/holcim-pomoc-za-baric-milion-evra/",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Holcim Srbija (Beočin) announces aid for Barič worth 1 million euro (300,000 cash + 700,000 materials)",
+   "reason": "company PR, no effect on residents of Rakovac; amounts only from the company's Instagram post as retold by Beočin Uživo, not checked"
+  },
+  {
+   "key": "https://www.021.rs/info/srbija/464735/",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Srbijavoz may suspend passenger trains if the state does not pay 383 million dinars for November (letter of 10 Dec, seen by Danas)",
+   "reason": "national, no decision, no train service in Rakovac or Vajska named; watch for an actual suspension (Novi Sad–Belgrade)"
+  },
+  {
+   "key": "https://www.rtv.rs/sr_lat/vojvodina/srem/iskljucenje-vode-u-ledincima_1766256.html",
+   "site": "rakovac.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Ledinci: no water until 14:00 in Liparije 1 and 2",
+   "reason": "Ledinci (Novi Sad), not Rakovac; already past"
+  },
+  {
+   "key": "run:2026-12-15-2115",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "status": "skipped",
+   "title": "Run 15 Dec 21:09–21:15 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 15.12 13:22 UTC: no rows for Rakovac/Beočin/Bač villages (full text, both alphabets incl. «Оџаци»; false hits street «Бачка», Bačka Topola, Bačka Palanka 18.12 11–13). Meteoalarm maps seen: Srem & Bačka green 16.12, 17.12 (issued 12:11 15.12) and 18.12 (issued 19:38 15.12). RHMZ upozorenja: none (meteo, hydro). beocin.rs: 2580 siren test (Beočin emergency staff confirms 16 Dec 12:00, 60 s, steady tone — matches the published news); 2579 is the assembly session of 27 Nov (past); 2581–2584 empty. bac.rs newest 15.12 scholarships (skipped earlier). jkptvrdjavabac.rs: newest 8 Dec, drinking-water ban NOT lifted. bacvesti.com newest 14.12 (found missing person). beocinuzivo feed: 1 new (Holcim, skipped). EPS +21.8%: no AERS decision found (021.rs, aers.rs home, WebSearch) — keep watching. transfuzija.rs, npfruskagora.co.rs, enaplata, sremskenovine, rtv.rs/vojvodina, 021.rs, nsuzivo, bpinfo, backapalankavesti: nothing new. FB: JKP Beočin newest visible 25.11; Crveni krst Beočin nothing after the 12:56 post; РАКОВАЦ, «моје село», Sve i svašta — politics, ads. WebSearch Provala: nothing.",
+   "reason": "not opened: gspns.co.rs. Not checked: Telegram/Viber groups (private). Lesson: on Facebook read posts with javascript_tool text only, no screenshots — an open Messenger chat window gets into the picture."
   }
  ]
 }
