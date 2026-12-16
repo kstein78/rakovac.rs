@@ -3825,3 +3825,14 @@ shot-kc-beocin-2026-12-15:
   alt_cyr: "Објава Културног центра општине Беочин на Facebook страници, 15. децембра: изложба слика са радионица пројекта Бљесак у оку жене у петак, 18. децембра, у 19 часова; испод је видео са празним изложбеним паноом"
   alt_de: "Facebook-Beitrag des Kulturzentrums der Gemeinde Beočin vom 15. Dezember: Ausstellung von Bildern aus den Workshops des Projekts Bljesak u oku žene am Freitag, 18. Dezember, um 19 Uhr; darunter ein Video mit einer leeren Ausstellungswand"
   alt_hu: "Beočin község Művelődési Központjának december 15-i Facebook-bejegyzése: kiállítás a Bljesak u oku žene projekt műhelyeinek képeiből december 18-án, pénteken 19 órakor; alatta videó egy üres kiállítási paravánnal"
+card-road-limit-30:
+  src: "img/card-road-limit-30.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a traffic cone, a round 30 km/h speed limit sign and a cable-stayed bridge over water"
+  temp: false
+  alt_ru: "Рисунки дорожного конуса, круглого знака ограничения 30 км/ч и вантового моста над водой"
+  alt_sr: "Crteži saobraćajnog čunja, okruglog znaka ograničenja 30 km/h i mosta sa kosim zategama nad vodom"
+  alt_cyr: "Цртежи саобраћајног чуња, округлог знака ограничења 30 km/h и моста са косим затегама над водом"
+  alt_de: "Strichzeichnungen eines Leitkegels, eines runden Tempo-30-Schildes und einer Schrägseilbrücke über Wasser"
+  alt_hu: "Vonalrajzok: terelőkúp, kerek 30 km/h-s sebességkorlátozó tábla és ferdekábeles híd a víz fölött"

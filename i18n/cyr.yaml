@@ -274,7 +274,7 @@ weather_consent: "Прогноза се учитава са Windy.com. Клик�
 weather_open: "Отвори прогнозу на windy.com"
 wx_now: "Време у Раковцу сада"
 wx_wind: "ветар"
-wx_kmh: "км/х"
+wx_kmh: "km/h"
 wx_source: "Open-Meteo"
 wx_clear: "ведро"
 wx_mostly_clear: "претежно ведро"
