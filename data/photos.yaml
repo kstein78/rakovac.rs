@@ -3802,3 +3802,26 @@ shot-crveni-krst-beocin-2026-12-15:
   alt_cyr: "Објава Црвеног крста Беочин на Facebook страници, 15. децембра: грађани Барича привремено смештени у општини Беочин позивају се да се евидентирају ради хуманитарне помоћи; сви пријављени добијају потврду"
   alt_de: "Facebook-Beitrag des Roten Kreuzes Beočin vom 15. Dezember: Menschen aus Barič, die vorübergehend in der Gemeinde Beočin untergebracht sind, sollen sich für humanitäre Hilfe registrieren lassen; alle Registrierten erhalten eine Bescheinigung"
   alt_hu: "A Beočini Vöröskereszt december 15-i Facebook-bejegyzése: a Beočin községben ideiglenesen elszállásolt bariči lakosokat nyilvántartásba vételre kérik a humanitárius segélyhez; minden nyilvántartott személy igazolást kap"
+card-art-sale:
+  src: "img/card-art-sale.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a painter's palette, a painting on an easel and a heart with a pulse line"
+  temp: false
+  alt_ru: "Рисунки палитры, картины на мольберте и сердца с линией пульса"
+  alt_sr: "Crteži slikarske palete, slike na štafelaju i srca sa linijom pulsa"
+  alt_cyr: "Цртежи сликарске палете, слике на штафелају и срца са линијом пулса"
+  alt_de: "Strichzeichnungen einer Malerpalette, eines Bildes auf einer Staffelei und eines Herzens mit Pulslinie"
+  alt_hu: "Vonalrajzok: festőpaletta, festmény állványon és szív pulzusvonallal"
+shot-kc-beocin-2026-12-15:
+  src: "img/shot-kc-beocin-2026-12-15.jpg"
+  author: "Kulturni centar opštine Beočin"
+  page: "https://www.facebook.com/reel/1758801969168654/"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Cultural Centre of the Municipality of Beočin, 15 December: exhibition of paintings from the workshops of the project Bljesak u oku žene on Friday, 18 December, at 19:00; below it a video with an empty exhibition panel"
+  temp: false
+  alt_ru: "Пост Культурного центра общины Беочин в Facebook, 15 декабря: выставка картин с мастер-классов проекта Bljesak u oku žene в пятницу, 18 декабря, в 19 часов; ниже видео с пустым выставочным стендом"
+  alt_sr: "Objava Kulturnog centra opštine Beočin na Facebook stranici, 15. decembra: izložba slika sa radionica projekta Bljesak u oku žene u petak, 18. decembra, u 19 časova; ispod je video sa praznim izložbenim panoom"
+  alt_cyr: "Објава Културног центра општине Беочин на Facebook страници, 15. децембра: изложба слика са радионица пројекта Бљесак у оку жене у петак, 18. децембра, у 19 часова; испод је видео са празним изложбеним паноом"
+  alt_de: "Facebook-Beitrag des Kulturzentrums der Gemeinde Beočin vom 15. Dezember: Ausstellung von Bildern aus den Workshops des Projekts Bljesak u oku žene am Freitag, 18. Dezember, um 19 Uhr; darunter ein Video mit einer leeren Ausstellungswand"
+  alt_hu: "Beočin község Művelődési Központjának december 15-i Facebook-bejegyzése: kiállítás a Bljesak u oku žene projekt műhelyeinek képeiből december 18-án, pénteken 19 órakor; alatta videó egy üres kiállítási paravánnal"
