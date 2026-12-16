@@ -1537,6 +1537,47 @@
    "status": "skipped",
    "title": "Run 16 Dec 08:58–09:15 Belgrade (scheduled 08:09, fired 08:57): nothing new to publish. ED NoviSad Dan_0–3 (16–19.12) read in full via Chrome: no rows for Rakovac/Beočin/Bač villages; 18.12 Bačka Palanka 11–13; 19.12 still empty. Meteoalarm maps seen: Srem & Bačka green 16, 17, 18.12. RHMZ upozorenja: none (meteo, hydro). Danube forecast page still of 15.12 (Bogojevo 20 cm on 19.12, far below 600). beocin.rs newest = siren test; bac.rs newest 15.12 scholarships; Bač assembly 17.12 08:00 (seen). jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted. beocinuzivo feed newest 15.12 17:33 (Holcim, seen). transfuzija.rs schedule 15–21.12: no places in Beočin/Bač municipalities. EPS +21.8%: no AERS decision found. Rakovac WWTP / PPPPN Fruška gora (item 28, 10.12): outcome still not published (paragraf.rs list ends at Sl. list APV 66/2026 of 2.12). rtv.rs/vojvodina, 021.rs, nsuzivo, sremskenovine, npfruskagora, enaplata: nothing new. FB: JKP Beočin, Crveni krst Beočin, РАКОВАЦ, «моје село», Sve i svašta — nothing new for residents; 15.12 12:56 Red Cross post is still online. WebSearch Provala: nothing.",
    "reason": "not opened: gspns.co.rs; backapalankavesti.com (robots); bacvesti.com only as a stored copy of 15.12 16:10 UTC. beocin.rs ids 2582–2585 not probed (auto mode refused a mixed-site browser batch), news list read instead. Tip: javascript_tool output with key=value text is blocked as query-string data, and browser batches must not cross sites before javascript_tool — use get_page_text or separate calls. Telegram/Viber groups not checked (private)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/izlozba/bljesak-u-oku-zene-u-beocinu-za-pomoc-baricu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-16",
+   "status": "published",
+   "title": "Sale exhibition «Bljesak u oku žene», Cultural Centre of the Municipality of Beočin, Fri 18 Dec 2026 19:00; all proceeds to the people of Barič",
+   "url": "https://rakovac.rs/ru/news/2026-12-16-bljesak-art-sale-baric/",
+   "draft": "draft/2026-12-16-bljesak-art-sale-baric",
+   "sources": [
+    "https://www.facebook.com/reel/1758801969168654/ (Kulturni centar opštine Beočin, 15.12 11:15, official organiser)",
+    "https://beocinuzivo.rs/desavanja/izlozba/bljesak-u-oku-zene-u-beocinu-za-pomoc-baricu/"
+   ],
+   "note": "Auto-published, commit 04fadbc, deploy success, 6 languages + home pages checked live. Phone left out: kcobeocin.rs shows 021/870-230 in the contacts and 021/2970-230 in the footer. NS Reporter article «u 20 sati» (4-5 Dec) is about an earlier exhibition, not this one."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/predstave-beocin/goran-vincic-u-beocinu-26-decembra-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-26",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Goran Vinčić stand-up in Beočin moved from 13 Dec to Sat 26 Dec 20:00; tickets stay valid, refunds via kontakt@tickets.rs",
+   "reason": "commercial paid show (advertising); mentioned to Kosta in the run summary"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pomoc-baricu-crveni-krst-vise-od-1-4-milijarde-dinara/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "More than 1.4 billion dinars paid to the Red Cross account for Barič",
+   "reason": "national total, no effect on residents (same as the FB item of 08:47)"
+  },
+  {
+   "key": "run:2026-12-16-1220",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Run 16 Dec 12:10–12:20 Belgrade (scheduled 12:07): 1 auto-published on rakovac.rs (art sale for Barič, 18 Dec). ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 15.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (place names both alphabets incl. «Оџаци»; false hits street «Бачка», Bačka Topola, Bačka Palanka 18.12 11–13); 19.12 empty. Meteoalarm maps seen: Bačka green 16–18.12; Srem green 16–17.12, YELLOW 18.12 (issued 10:40 16.12) — no orange/red. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test; bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted. beocinuzivo feed: 3 new (1 published, 2 skipped). 021.rs, rtv.rs/vojvodina, nsuzivo, sremskenovine (headlines), npfruskagora, transfuzija.rs home, bacvesti, bpinfo: nothing new for the villages. FB: Kulturni centar Beočin (new source), JKP Beočin newest 15.12 10:45 (valve, past), Crveni krst Beočin newest 08:47 (seen), РАКОВАЦ, «моје село», Sve i svašta — ads, politics. WebSearch Provala: nothing new. Not checked: gspns.co.rs, backapalankavesti.com, Telegram/Viber (private)."
   }
  ]
 }
