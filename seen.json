@@ -1501,6 +1501,42 @@
    "status": "skipped",
    "title": "Run 15 Dec 21:09–21:15 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (15–18.12) via Chrome no-store, last-modified 15.12 13:22 UTC: no rows for Rakovac/Beočin/Bač villages (full text, both alphabets incl. «Оџаци»; false hits street «Бачка», Bačka Topola, Bačka Palanka 18.12 11–13). Meteoalarm maps seen: Srem & Bačka green 16.12, 17.12 (issued 12:11 15.12) and 18.12 (issued 19:38 15.12). RHMZ upozorenja: none (meteo, hydro). beocin.rs: 2580 siren test (Beočin emergency staff confirms 16 Dec 12:00, 60 s, steady tone — matches the published news); 2579 is the assembly session of 27 Nov (past); 2581–2584 empty. bac.rs newest 15.12 scholarships (skipped earlier). jkptvrdjavabac.rs: newest 8 Dec, drinking-water ban NOT lifted. bacvesti.com newest 14.12 (found missing person). beocinuzivo feed: 1 new (Holcim, skipped). EPS +21.8%: no AERS decision found (021.rs, aers.rs home, WebSearch) — keep watching. transfuzija.rs, npfruskagora.co.rs, enaplata, sremskenovine, rtv.rs/vojvodina, 021.rs, nsuzivo, bpinfo, backapalankavesti: nothing new. FB: JKP Beočin newest visible 25.11; Crveni krst Beočin nothing after the 12:56 post; РАКОВАЦ, «моје село», Sve i svašta — politics, ads. WebSearch Provala: nothing.",
    "reason": "not opened: gspns.co.rs. Not checked: Telegram/Viber groups (private). Lesson: on Facebook read posts with javascript_tool text only, no screenshots — an open Messenger chat window gets into the picture."
+  },
+  {
+   "key": "https://www.mojnovisad.com/navigator/winter-trail-race/",
+   "site": "rakovac.rs",
+   "date": "2026-12-26",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "7th Winter Trail Race, Iriški venac (restaurant Arena), start 11:00, 10 and 17 km",
+   "reason": "sources disagree on the date: 26 Dec (mojnovisad.com, trkesrbija.rs header) vs 27 Dec (trkesrbija.rs text, novisad.travel); Iriški venac, no mention of Rakovac or road closures; paid commercial race"
+  },
+  {
+   "key": "https://www.facebook.com/profile.php?id=100069832733610#2026-12-16-0847",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Crveni krst Beočin 16.12 08:47: image of the Red Cross of Serbia — 1,415,103,529.24 dinars paid to the Barič account by 16 Dec 8:00",
+   "reason": "national total, no effect on residents; single social-media source for a money figure"
+  },
+  {
+   "key": "https://www.021.rs/novi-sad/servisne-informacije/464479/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Novi Sad traffic 16 Dec: Beška interchange bridge 8–16 h, Most slobode left lane towards the city, truck ban near Puckaroš (landslide), JGSP reroutes until 31 Dec",
+   "reason": "Novi Sad and motorway only; rerouted lines 12, 60–64, 69, 71VMČ and 1 — not 77/78; one media source"
+  },
+  {
+   "key": "run:2026-12-16-0915",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Run 16 Dec 08:58–09:15 Belgrade (scheduled 08:09, fired 08:57): nothing new to publish. ED NoviSad Dan_0–3 (16–19.12) read in full via Chrome: no rows for Rakovac/Beočin/Bač villages; 18.12 Bačka Palanka 11–13; 19.12 still empty. Meteoalarm maps seen: Srem & Bačka green 16, 17, 18.12. RHMZ upozorenja: none (meteo, hydro). Danube forecast page still of 15.12 (Bogojevo 20 cm on 19.12, far below 600). beocin.rs newest = siren test; bac.rs newest 15.12 scholarships; Bač assembly 17.12 08:00 (seen). jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted. beocinuzivo feed newest 15.12 17:33 (Holcim, seen). transfuzija.rs schedule 15–21.12: no places in Beočin/Bač municipalities. EPS +21.8%: no AERS decision found. Rakovac WWTP / PPPPN Fruška gora (item 28, 10.12): outcome still not published (paragraf.rs list ends at Sl. list APV 66/2026 of 2.12). rtv.rs/vojvodina, 021.rs, nsuzivo, sremskenovine, npfruskagora, enaplata: nothing new. FB: JKP Beočin, Crveni krst Beočin, РАКОВАЦ, «моје село», Sve i svašta — nothing new for residents; 15.12 12:56 Red Cross post is still online. WebSearch Provala: nothing.",
+   "reason": "not opened: gspns.co.rs; backapalankavesti.com (robots); bacvesti.com only as a stored copy of 15.12 16:10 UTC. beocin.rs ids 2582–2585 not probed (auto mode refused a mixed-site browser batch), news list read instead. Tip: javascript_tool output with key=value text is blocked as query-string data, and browser batches must not cross sites before javascript_tool — use get_page_text or separate calls. Telegram/Viber groups not checked (private)."
   }
  ]
 }
