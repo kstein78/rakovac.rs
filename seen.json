@@ -1578,6 +1578,57 @@
    "seen": "2026-12-16",
    "status": "skipped",
    "title": "Run 16 Dec 12:10–12:20 Belgrade (scheduled 12:07): 1 auto-published on rakovac.rs (art sale for Barič, 18 Dec). ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 15.12 23:30 UTC: no rows for Rakovac/Beočin/Bač villages (place names both alphabets incl. «Оџаци»; false hits street «Бачка», Bačka Topola, Bačka Palanka 18.12 11–13); 19.12 empty. Meteoalarm maps seen: Bačka green 16–18.12; Srem green 16–17.12, YELLOW 18.12 (issued 10:40 16.12) — no orange/red. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test; bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted. beocinuzivo feed: 3 new (1 published, 2 skipped). 021.rs, rtv.rs/vojvodina, nsuzivo, sremskenovine (headlines), npfruskagora, transfuzija.rs home, bacvesti, bpinfo: nothing new for the villages. FB: Kulturni centar Beočin (new source), JKP Beočin newest 15.12 10:45 (valve, past), Crveni krst Beočin newest 08:47 (seen), РАКОВАЦ, «моје село», Sve i svašta — ads, politics. WebSearch Provala: nothing new. Not checked: gspns.co.rs, backapalankavesti.com, Telegram/Viber (private)."
+  },
+  {
+   "key": "https://www.putevi-srbije.rs/ (stanje na drzavnim putevima 2026-12-16, IIA 119 Rakovac – Sremska Kamenica)",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "published",
+   "title": "State road IIA 119, junction of Ledinački put and Paragovski put (km 36+169–36+580): 30 km/h at the entrance to the Novi Sad bypass building site, until 1 Nov 2027",
+   "url": "https://rakovac.rs/ru/news/2026-12-16-road-119-speed-limit-30/",
+   "draft": "draft/2026-12-16-road-119-speed-limit",
+   "sources": [
+    "https://www.putevi-srbije.rs/index.php/%D1%81%D1%82%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8%D0%BC-%D0%BF%D1%83%D1%82%D0%B5%D0%B2%D0%B8%D0%BC%D0%B0-1",
+    "https://www.021.rs/novi-sad/servisne-informacije/464837/",
+    "https://beocinuzivo.rs/servisne-informacije/ogranicenje-od-30-km-h-rakovac-sremska-kamenica/"
+   ],
+   "note": "Auto-published, commit 80e2985, deploy success, 6 languages + home pages checked live. Start date of the change not stated in the notice. sr_cyrl.py now keeps km/h in Latin."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/donacije-za-baric-bez-provizije-nbs/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "NBS: donations to the state and Red Cross accounts for Barič are free of bank fees (decision of 15 Dec, in force 16 Dec)",
+   "reason": "national, about money; read only in Beočin Uživo, not checked at nbs.rs; mentioned to Kosta as a possible addition to the Barič article"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/studenti-biraju-kandidata-za-premijera-do-22-decembra/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Students choose a candidate for prime minister; REM bans Pink news programme for three days",
+   "reason": "politics"
+  },
+  {
+   "key": "https://beocinuzivo.rs/magazin/ledena-suma-novi-sad-besplatno-klizanje-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Novi Sad: Ledena šuma skating, charity bazaar for Barič, parking control",
+   "reason": "Novi Sad only"
+  },
+  {
+   "key": "run:2026-12-16-1826",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Run 16 Dec 18:12–18:26 Belgrade (scheduled 17:09, fired 18:12): 1 auto-published on rakovac.rs (30 km/h, road 119). ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 16.12 13:50 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»); 19.12 empty. Meteoalarm maps seen (issued 10:40 16.12): Srem & Bačka green 17.12; 18.12 Srem YELLOW, Bačka green; 19.12 not issued. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test; bac.rs newest scholarships; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com newest 10.12. 021.rs tag Beočin, npfruskagora.co.rs, transfuzija.rs home: nothing new. FB read as text: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts; Red Cross and Cultural Centre — nothing new. gspns.co.rs did not open. Nothing for provala.rs."
   }
  ]
 }
