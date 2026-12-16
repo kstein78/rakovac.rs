@@ -1629,6 +1629,15 @@
    "seen": "2026-12-16",
    "status": "skipped",
    "title": "Run 16 Dec 18:12–18:26 Belgrade (scheduled 17:09, fired 18:12): 1 auto-published on rakovac.rs (30 km/h, road 119). ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 16.12 13:50 UTC: no rows for Rakovac/Beočin/Bač villages (both alphabets incl. «Оџаци»); 19.12 empty. Meteoalarm maps seen (issued 10:40 16.12): Srem & Bačka green 17.12; 18.12 Srem YELLOW, Bačka green; 19.12 not issued. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test; bac.rs newest scholarships; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com newest 10.12. 021.rs tag Beočin, npfruskagora.co.rs, transfuzija.rs home: nothing new. FB read as text: JKP Beočin newest visible 25.11; РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts; Red Cross and Cultural Centre — nothing new. gspns.co.rs did not open. Nothing for provala.rs."
+  },
+  {
+   "key": "run:2026-12-16-2110",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-16",
+   "status": "skipped",
+   "title": "Run 16 Dec 21:10–21:20 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 16.12 13:50 UTC (unchanged since the 18:26 run): no Rakovac/Beočin/Vajska/Bođani/Plavna/Selenča/Odžaci, both alphabets; 19.12 empty. Meteoalarm maps seen (issued 10:40 16.12): Srem & Bačka green 17.12; 18.12 Srem YELLOW (fog), Bačka green; 19.12 not issued. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test (15.12); bac.rs newest scholarships (15.12); jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com newest 14.12. beocinuzivo feed newest 16.12 14:46 (all seen). putevi-srbije.rs: only IIA 119 (published). 021.rs tag Rakovac, rtv.rs sve vesti (21:18): nothing for the villages. EPS +21.8%: no AERS decision found by search. FB read as text: JKP Beočin newest visible 25.11 (the 15.12 valve post seen at 12:20 run is not shown on the timeline); РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts; Red Cross newest 08:47, Cultural Centre newest 10:00 (both seen). Provala: nothing.",
+   "reason": "Claude in Chrome worked; own tabs closed. Push access OK. 021.rs section pages: one empty, one 404 (wrong address); gspns.co.rs, npfruskagora.co.rs, transfuzija.rs not re-read in this run. bujanovacke.co.rs «Rakovac» is another village (Bujanovac) — ignore."
   }
  ]
 }
