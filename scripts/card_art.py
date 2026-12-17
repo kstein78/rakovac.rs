@@ -75,6 +75,7 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'siren-test': ['noon', 'siren', 'tree'],
  'art-sale': ['palette', 'easel', 'heart'],
  'road-limit-30': ['cone', 'limit30', 'bridge'],
+ 'buy-local': ['bread', 'basket', 'heart'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):

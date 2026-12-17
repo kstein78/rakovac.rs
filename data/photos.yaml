@@ -3836,3 +3836,26 @@ card-road-limit-30:
   alt_cyr: "Цртежи саобраћајног чуња, округлог знака ограничења 30 km/h и моста са косим затегама над водом"
   alt_de: "Strichzeichnungen eines Leitkegels, eines runden Tempo-30-Schildes und einer Schrägseilbrücke über Wasser"
   alt_hu: "Vonalrajzok: terelőkúp, kerek 30 km/h-s sebességkorlátozó tábla és ferdekábeles híd a víz fölött"
+card-buy-local:
+  src: "img/card-buy-local.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a loaf of bread, a shopping basket and a heart with a pulse line"
+  temp: false
+  alt_ru: "Рисунки буханки хлеба, корзины и сердца с линией пульса"
+  alt_sr: "Crteži vekne hleba, korpe i srca sa linijom pulsa"
+  alt_cyr: "Цртежи векне хлеба, корпе и срца са линијом пулса"
+  alt_de: "Strichzeichnungen eines Brotlaibs, eines Korbs und eines Herzens mit Pulslinie"
+  alt_hu: "Vonalrajzok: vekni kenyér, kosár és szív pulzusvonallal"
+shot-kc-beocin-2026-12-17:
+  src: "img/shot-kc-beocin-2026-12-17.jpg"
+  author: "Kulturni centar opštine Beočin"
+  page: "https://www.facebook.com/kcbeocin/posts/pfbid0fcG2rXMKJaDA6nFzdovuoqczpojNktA8ry8KTHvGq5BuY17NLm61JvsMtHVyRsWwl"
+  license: "screenshot of a public post"
+  alt: "Facebook post by the Cultural Centre of the Municipality of Beočin, 17 December: new date, poster of Kupuj s praga, kupuj domaće, 28 December at 12:00 in the Cultural Centre, all sales for the people of Barič"
+  temp: false
+  alt_ru: "Пост Культурного центра общины Беочин в Facebook, 17 декабря: новая дата, афиша Kupuj s praga, kupuj domaće, 28 декабря в 12 часов в Культурном центре, вся выручка для жителей Барича"
+  alt_sr: "Objava Kulturnog centra opštine Beočin na Facebook stranici, 17. decembra: novi datum, plakat Kupuj s praga, kupuj domaće, 28. decembra u 12 časova u Kulturnom centru, sva prodaja za građane Bariča"
+  alt_cyr: "Објава Културног центра општине Беочин на Facebook страници, 17. децембра: нови датум, плакат Купуј с прага, купуј домаће, 28. децембра у 12 часова у Културном центру, сва продаја за грађане Барича"
+  alt_de: "Facebook-Beitrag des Kulturzentrums der Gemeinde Beočin vom 17. Dezember: neuer Termin, Plakat Kupuj s praga, kupuj domaće, 28. Dezember um 12 Uhr im Kulturzentrum, der gesamte Verkauf für die Einwohner von Barič"
+  alt_hu: "Beočin község Művelődési Központjának december 17-i Facebook-bejegyzése: új időpont, a Kupuj s praga, kupuj domaće plakátja, december 28-án 12 órakor a Művelődési Központban, a teljes árusítás Barič lakóinak javára"
