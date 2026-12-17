@@ -1665,6 +1665,51 @@
    "status": "skipped",
    "title": "Run 17 Dec 08:10–08:22 Belgrade (scheduled 08:07): nothing new to publish. ED NoviSad Dan_0–3 (17–20.12) via Chrome no-store, last-modified 16.12 23:30 UTC: no Rakovac/Beočin/Vajska/Bođani/Plavna/Selenča/Odžaci; 19.12 and 20.12 still empty. Meteoalarm maps (issued 05:23 17.12): Srem green 17.12, YELLOW 18.12, green 19.12; Bačka green 17–19.12; 20.12 not issued. RHMZ upozorenja: none. Danube page still shows Bogojevo 33 cm, highest forecast 120 (regular defence 600). beocin.rs newest siren test (15.12); bac.rs newest scholarships; jkptvrdjavabac.rs: no December notice about lifting the drinking-water ban; bacvesti.com newest 14.12. beocinuzivo feed: 1 new (16.12 22:24, budget — skipped). putevi-srbije.rs: only IIA 119 for the area. transfuzija.rs calendar 15–21.12: no actions in Beočin/Bač villages. npfruskagora.co.rs: no new notice. EPS +21.8%: no AERS approval found by search. FB read as text: JKP Beočin newest visible 24.11; Red Cross 16.12 08:47, Cultural Centre (Bljesak, seen); РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts. Provala: nothing.",
    "reason": "Claude in Chrome worked; own tabs closed. Push access OK. Did not open: gspns.co.rs, backapalankavesti.com (robots.txt)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/biracka-mesta-u-beocinu-svih-16-adresa-za-27-decembar/",
+   "site": "rakovac.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "proposed",
+   "title": "Polling stations in Beočin municipality for the presidential election on Sun 27 Dec 2026: 16 stations, two in Rakovac (No 9 Dom kulture, Mite Belića 6; No 10 «Pećina», Manastirska 124), split by street and house number",
+   "reason": "Elections = proposal only. Official source (decision of the municipal election commission of 4 Dec, PDF on rik.parlament.gov.rs) NOT opened: WebFetch permission request not answered in time. Addresses read only in Beočin Uživo, so no draft branch made: verify against the PDF with Kosta present, then write. beocin.rs and bac.rs election pages carry no polling-station list; nothing found for Vajska."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/vatrogasne-sirene-u-14-casova-u-cast-vladimira-garica/",
+   "site": "rakovac.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Fire-engine sirens on Thu 17 Dec 14:00, one minute, in memory of firefighter Vladimir Garić (Barič)",
+   "reason": "same-day, over by 14:01 — stale almost as soon as live; participation of the Beočin unit not confirmed (Beočin Uživo); mentioned in the run summary"
+  },
+  {
+   "key": "https://www.021.rs/info/vojvodina/464953/",
+   "site": "vajska.rs, provala.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Danube: navigation warning at Bezdan withdrawn after almost half a year",
+   "reason": "concerns shipping at Bezdan, upstream; no effect on residents of Vajska; one media source"
+  },
+  {
+   "key": "https://www.021.rs/info/biznis-i-ekonomija/464864/",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Overview of coming price rises (tolls +4%, EPS request +21.8%, possible from 1 Feb)",
+   "reason": "commentary; AERS decision on electricity still not found — keep watching"
+  },
+  {
+   "key": "run:2026-12-17-1235",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Run 17 Dec 12:10–12:35 Belgrade (scheduled 12:07): nothing published, 1 proposed (polling stations, 27 Dec). ED NoviSad Dan_0–3 (17–20.12) via Chrome no-store, last-modified 16.12 23:30 UTC (unchanged): no Rakovac/Beočin/Vajska/Bođani/Plavna/Selenča/Odžaci, both alphabets; 19.12 and 20.12 empty. Meteoalarm map 18.12 (issued 05:23 17.12): Srem YELLOW, Bačka green; 17 and 19.12 not re-read. RHMZ upozorenja: none. Danube 17.12: Bogojevo 53 cm, forecast 135 on 21.12 (regular defence 600). beocin.rs newest siren test (15.12), javni pozivi unchanged; bac.rs newest scholarships (15.12), outcome of the 17.12 assembly not published; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com nothing new. beocinuzivo feed: 6 new (1 proposed, rest Barič/crime/train/school). putevi-srbije.rs: IIA 119 still listed (published), nothing new for the villages. 021.rs, rtv.rs/vojvodina, nsuzivo, npfruskagora.co.rs: nothing for the villages. FB read as text: JKP Beočin newest visible 25.11, Red Cross, Cultural Centre, РАКОВАЦ, «моје село», Sve i svašta — nothing new. Provala: nothing.",
+   "reason": "Claude in Chrome worked; own tabs closed. Push access OK. Did not open: gspns.co.rs, RIK PDF (permission not answered). transfuzija.rs only home page read. sremskenovine.co.rs and backapalankavesti.com not opened."
   }
  ]
 }
