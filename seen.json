@@ -1638,6 +1638,33 @@
    "status": "skipped",
    "title": "Run 16 Dec 21:10–21:20 Belgrade (scheduled 21:07): nothing new to publish. ED NoviSad Dan_0–3 (16–19.12) via Chrome no-store, last-modified 16.12 13:50 UTC (unchanged since the 18:26 run): no Rakovac/Beočin/Vajska/Bođani/Plavna/Selenča/Odžaci, both alphabets; 19.12 empty. Meteoalarm maps seen (issued 10:40 16.12): Srem & Bačka green 17.12; 18.12 Srem YELLOW (fog), Bačka green; 19.12 not issued. RHMZ upozorenja: none. Danube 16.12: Bogojevo 33 cm, forecast 120 on 20.12 (regular defence 600). beocin.rs newest siren test (15.12); bac.rs newest scholarships (15.12); jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com newest 14.12. beocinuzivo feed newest 16.12 14:46 (all seen). putevi-srbije.rs: only IIA 119 (published). 021.rs tag Rakovac, rtv.rs sve vesti (21:18): nothing for the villages. EPS +21.8%: no AERS decision found by search. FB read as text: JKP Beočin newest visible 25.11 (the 15.12 valve post seen at 12:20 run is not shown on the timeline); РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts; Red Cross newest 08:47, Cultural Centre newest 10:00 (both seen). Provala: nothing.",
    "reason": "Claude in Chrome worked; own tabs closed. Push access OK. 021.rs section pages: one empty, one 404 (wrong address); gspns.co.rs, npfruskagora.co.rs, transfuzija.rs not re-read in this run. bujanovacke.co.rs «Rakovac» is another village (Bujanovac) — ignore."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/budzet-beocina-pred-vecem-promene-u-skupstini-i-ustanovama/",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Beočin 2027 draft budget (965 million dinars) before the municipal council; deputy assembly president, school and cultural-centre boards, draft vehicle-registration and administrative fees",
+   "reason": "politics/appointments; budget and fees are still drafts (hearing already covered 2 Dec) — watch for the Assembly vote: adopted 2027 fees (cars, administrative) would be news, figures to be checked in Službeni list"
+  },
+  {
+   "key": "https://www.021.rs/ + https://www.rtv.rs/sr_lat/vojvodina (Beočin, park beating, arrest)",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Beočin: man arrested on suspicion of a beating in a park, others sought",
+   "reason": "crime chronicle; read only as headlines"
+  },
+  {
+   "key": "run:2026-12-17-0822",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-17",
+   "status": "skipped",
+   "title": "Run 17 Dec 08:10–08:22 Belgrade (scheduled 08:07): nothing new to publish. ED NoviSad Dan_0–3 (17–20.12) via Chrome no-store, last-modified 16.12 23:30 UTC: no Rakovac/Beočin/Vajska/Bođani/Plavna/Selenča/Odžaci; 19.12 and 20.12 still empty. Meteoalarm maps (issued 05:23 17.12): Srem green 17.12, YELLOW 18.12, green 19.12; Bačka green 17–19.12; 20.12 not issued. RHMZ upozorenja: none. Danube page still shows Bogojevo 33 cm, highest forecast 120 (regular defence 600). beocin.rs newest siren test (15.12); bac.rs newest scholarships; jkptvrdjavabac.rs: no December notice about lifting the drinking-water ban; bacvesti.com newest 14.12. beocinuzivo feed: 1 new (16.12 22:24, budget — skipped). putevi-srbije.rs: only IIA 119 for the area. transfuzija.rs calendar 15–21.12: no actions in Beočin/Bač villages. npfruskagora.co.rs: no new notice. EPS +21.8%: no AERS approval found by search. FB read as text: JKP Beočin newest visible 24.11; Red Cross 16.12 08:47, Cultural Centre (Bljesak, seen); РАКОВАЦ, «моје село», Sve i svašta — politics, ads, reposts. Provala: nothing.",
+   "reason": "Claude in Chrome worked; own tabs closed. Push access OK. Did not open: gspns.co.rs, backapalankavesti.com (robots.txt)."
   }
  ]
 }
