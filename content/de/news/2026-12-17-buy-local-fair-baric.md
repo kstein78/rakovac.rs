@@ -1,6 +1,6 @@
 ---
 title: 'Beočin, Montag, 28. Dezember, 12 Uhr: Verkauf regionaler Produkte zugunsten von Barič'
-date: '2026-12-17T17:14:00+01:00'
+date: '2026-12-17T20:15:00+01:00'
 feed: local
 cover: card-buy-local
 lead: 'Am Montag, 28. Dezember 2026, um 12 Uhr findet im Kulturzentrum in Beočin „Kupuj s praga, kupuj domaće“ („Kauf ab Hof, kauf Heimisches“) statt, ein Verkauf heimischer Erzeuger, der vom 12. Dezember verschoben wurde. Laut Plakat geht der gesamte Verkaufserlös an die Einwohner von Barič.'

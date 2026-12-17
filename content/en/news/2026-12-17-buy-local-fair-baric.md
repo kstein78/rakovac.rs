@@ -1,6 +1,6 @@
 ---
 title: 'Beočin, Monday 28 December, 12:00: sale of local products in aid of Barič'
-date: '2026-12-17T17:14:00+01:00'
+date: '2026-12-17T20:15:00+01:00'
 feed: local
 cover: card-buy-local
 lead: 'On Monday, 28 December 2026, at 12:00 the Cultural Centre in Beočin hosts «Kupuj s praga, kupuj domaće» (“Buy from the doorstep, buy local”), a sale by local producers that was postponed from 12 December. According to the poster, everything raised will go to the people of Barič.'

@@ -1,6 +1,6 @@
 ---
 title: 'Beočin, december 28., hétfő 12 óra: helyi termékek vására Barič megsegítésére'
-date: '2026-12-17T17:14:00+01:00'
+date: '2026-12-17T20:15:00+01:00'
 feed: local
 cover: card-buy-local
 lead: '2026. december 28-án, hétfőn 12 órakor a beočini Művelődési Központban tartják a „Kupuj s praga, kupuj domaće” („Vásárolj a küszöbről, vásárolj hazait”) vásárt, amelyet december 12-ről halasztottak el. A plakát szerint a teljes bevétel Barič lakóié lesz.'

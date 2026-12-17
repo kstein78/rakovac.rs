@@ -1,6 +1,6 @@
 ---
 title: 'Beočin, ponedeljak 28. decembar u 12 časova: prodaja domaćih proizvoda za pomoć Bariču'
-date: '2026-12-17T17:14:00+01:00'
+date: '2026-12-17T20:15:00+01:00'
 feed: local
 cover: card-buy-local
 lead: 'U ponedeljak, 28. decembra 2026, u 12 časova u Kulturnom centru u Beočinu održava se „Kupuj s praga, kupuj domaće“, prodaja domaćih proizvoda odložena sa 12. decembra. Kako piše na plakatu, sva prodaja ide u humanitarne svrhe, za građane Bariča.'
