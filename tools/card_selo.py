@@ -22,5 +22,18 @@ sys.path.insert(0, os.path.join(rak, 'scripts'))
 src = load(os.path.join(rak, 'scripts', 'card_art.py'), 'rak_card_art')
 for k, v in src.EXTRA.items():
     eng.EXTRA.setdefault(k, v)
+# Glyphs that live only here (64x64 grid, stroked paths)
+LOCAL = {
+ 'firtree': ["M32 10 L22 24 H27 L17 37 H24 L12 51 H52 L40 37 H47 L37 24 H42 Z", "M28 51 V59 H36 V51",
+             "M32 3 L33.4 6.4 L37 6.6 L34.2 8.9 L35.2 12.4 L32 10.4 L28.8 12.4 L29.8 8.9 L27 6.6 L30.6 6.4Z",
+             ("c", 32, 22, 1.6, 1), ("c", 27, 32, 1.6, 1), ("c", 37, 33, 1.6, 1), ("c", 22, 46, 1.6, 1), ("c", 33, 44, 1.6, 1), ("c", 43, 46, 1.6, 1)],
+ 'gingerbread': [("c", 32, 15, 10), "M24 23 C18 25 12 24 8 24 C4 25 4 32 9 33 C15 34 20 33 23 33 C23 40 18 47 16 52 C15 58 23 61 26 56 L32 45 L38 56 C41 61 49 58 48 52 C46 47 41 40 41 33 C44 33 49 34 55 33 C60 32 60 25 56 24 C52 24 46 25 40 23",
+                 ("c", 28, 13, 1.4, 1), ("c", 36, 13, 1.4, 1), "M27 18 C29 21 35 21 37 18", ("c", 32, 30, 1.6, 1), ("c", 32, 37, 1.6, 1)],
+ 'mug': ["M14 26 H44 V48 C44 53 41 56 36 56 H22 C17 56 14 53 14 48Z", "M44 31 H49 C56 31 56 46 49 46 H44",
+         "M22 20 C19 16 25 13 22 8", "M30 20 C27 16 33 13 30 8", "M38 20 C35 16 41 13 38 8",
+         "M29 34 V48 M23 37.5 L35 44.5 M35 37.5 L23 44.5"],
+}
+for k, v in LOCAL.items():
+    eng.EXTRA.setdefault(k, v)
 eng.CARDS[name] = glyphs
 asyncio.run(eng.render([name], os.path.join(os.getcwd(), 'static', 'img'), bg=bg, ink=ink))
