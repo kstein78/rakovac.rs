@@ -1731,14 +1731,15 @@
    "site": "rakovac.rs",
    "date": "2026-12-28",
    "seen": "2026-12-17",
-   "status": "proposed",
+   "status": "published",
    "title": "«Kupuj s praga, kupuj domaće», Cultural Centre Beočin, Mon 28 Dec 2026 12:00 (moved from 12 Dec); all sales for the people of Barič",
    "draft": "draft/2026-12-17-kupuj-s-praga",
    "sources": [
     "https://www.facebook.com/kcbeocin/posts/pfbid0fcG2rXMKJaDA6nFzdovuoqczpojNktA8ry8KTHvGq5BuY17NLm61JvsMtHVyRsWwl (Cultural Centre, venue, 17.12 10:33)",
     "https://www.facebook.com/permalink.php?story_fbid=pfbid02mXBKPgKUxBCLXsNiX6ekzTzbQHtRygtkUQiiX6ciiweNMpApeLDudkD6ds3oJjdhl&id=100069504801529 (LAG Fruška gora – Dunav, organiser, 15.12 14:41)"
    ],
-   "reason": "Two organisers' own pages agree, all checks passed (6 languages, 0 errors), but the push to main was blocked by the auto-mode permission check; draft branch only. Publish on Kosta's yes, before 28 Dec; set a fresh date."
+   "reason": "Approved by Kosta in chat 17 Dec (push to main had been blocked by the auto-mode permission check). Commit bc640a4, Build and deploy success (build, pages, live).",
+   "url": "https://rakovac.rs/ru/news/2026-12-17-buy-local-fair-baric/"
   },
   {
    "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/holcim-planira-solarnu-elektranu-na-filijali-u-beocinu/",
