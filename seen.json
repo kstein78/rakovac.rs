@@ -1790,6 +1790,64 @@
    "seen": "2026-12-17",
    "status": "skipped",
    "title": "Run 17 Dec 21:10 Belgrade (scheduled 21:07): nothing published, 1 proposed (rakovac.rs, regulation plan). ED NoviSad Dan_0–3 (17–20.12) via Chrome no-store, last-modified 17.12 13:26 UTC (unchanged): no rows for our villages, both alphabets; 19.12 empty. Meteoalarm maps: 18.12 (issued 12:23) Srem YELLOW (fog), Bačka green; 19.12 (12:41) and 20.12 (19:51) both green. RHMZ upozorenja: none. Danube 17.12: Bogojevo 53 cm, forecast 135 on 21.12 (regular defence 600). bac.rs newest scholarships, outcome of the 17.12 session not published; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted; bacvesti.com top item = New Year event (published). beocinuzivo feed: nothing new after 14:58. putevi-srbije.rs home: no links naming the area, road-status texts not re-read. npfruskagora.co.rs, transfuzija.rs home, 021.rs tag Beočin: nothing new. EPS: no AERS decision found (WebSearch). FB read: JKP Beočin newest = valve replacement (past), KC, Red Cross, TO Bač, РАКОВАЦ, «моје село», Sve i svašta — nothing useful; LAG page not opened. Provala: WebSearch, nothing."
+  },
+  {
+   "key": "https://bacvesti.com/2026/12/18/humanitarni-novogodisnji-bazar-u-bodanima/",
+   "site": "vajska.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-18",
+   "status": "proposed",
+   "title": "New Year charity bazaar in Bođani, Tue 22 Dec 2026, 16:00; Deda Mraz, gifts for the youngest; children from neighbouring villages welcome (Bač vesti)",
+   "draft": "draft/2026-12-18-bodjani-new-year-bazaar",
+   "sources": [
+    "https://www.facebook.com/reel/1661583455717854/",
+    "https://bacvesti.com/2026/12/18/humanitarni-novogodisnji-bazar-u-bodanima/"
+   ],
+   "reason": "Date/time match in two sources, but no official one: «Бођани» is a village community page (admin unknown), not an institution or association. Venue and beneficiary not stated. Left out (single source, Bač vesti only): packets from LD «Fazan» for all village children up to 4th grade, payment via a named kindergarten teacher — asked Kosta. Commit 875bf42."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/sednica-skupstine-beocina-o-budzetu-holcimu-i-rakovcu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-18",
+   "status": "skipped",
+   "title": "Beočin Uživo 17 Dec 22:46: report on the 20th assembly session (budget, Holcim land swap, PGR Rakovac as item 12); 17 of 23 councillors present",
+   "reason": "no outcome: municipality published only that the agenda was adopted, no voting results or adopted texts — PGR Rakovac stays 'waiting'"
+  },
+  {
+   "key": "https://bacvesti.com/2026/12/18/u-bacu-prvi-festival-kratkog-filma/",
+   "site": "vajska.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-18",
+   "status": "skipped",
+   "title": "First short-film festival «U kadru baštine», library Bač, Fri 18 Dec 9:30–afternoon",
+   "reason": "same-day, already over at the time of the run"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/apel-vozacima-pred-svetog-nikolu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-18",
+   "status": "skipped",
+   "title": "Appeal to drivers before St Nicholas day (who drives home?)",
+   "reason": "general appeal, no local measure"
+  },
+  {
+   "key": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima#2026-10-22",
+   "site": "rakovac.rs",
+   "date": "2026-10-22",
+   "seen": "2026-12-18",
+   "status": "skipped",
+   "title": "Fruškogorski koridor: junction of state roads 21 and 313 (Irig – Rakovac) at Irig still closed; traffic on Irig–Ruma via service roads since 23 Oct",
+   "reason": "two months old, ongoing; no new change announced — publish if the junction reopens or the regime changes"
+  },
+  {
+   "key": "run:2026-12-18-1912",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-18",
+   "status": "skipped",
+   "title": "Run 18 Dec 19:12–19:35 Belgrade (scheduled 17:07, fired 19:12): nothing published, 1 proposed (vajska.rs, Bođani bazaar 22 Dec). ED NoviSad Dan_0–3 (18–21.12) via Chrome no-store, last-modified 18.12 13:47 UTC: no rows for our villages (both alphabets; 21.12 «Оџаци» = Srpski Miletić only). Meteoalarm 18–21.12: no orange/red anywhere (max level yellow). RHMZ upozorenja 18.12: none (meteo, hydro). beocin.rs newest ?id=2581 (17 Dec), Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome still unknown (Beočin Uživo 17 Dec 22:46 confirms no results). bac.rs newest scholarships; jkptvrdjavabac.rs newest 8.12: drinking-water ban NOT lifted. bacvesti feed: Bođani bazaar (proposed), film festival (past), SNS resignations (politics). putevi-srbije: only old 22.10 item for road 313. transfuzija.rs home: nothing. FB: JKP Beočin newest = valve replacement (3 days, past); KC Beočin «Нови датум!»/«НОВИ ТЕРМИН» (seen 17.12); TO Bač newest = New Year warm-up (published); РАКОВАЦ: Barič appeal; «моје село»: share; Sve i svašta: nothing; LAG page: no posts loaded. Provala, 021.rs, NP Fruška gora: not re-checked this run (WebSearch gave nothing relevant)."
   }
  ]
 }
