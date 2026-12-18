@@ -1764,7 +1764,7 @@
    "site": "rakovac.rs",
    "date": "2026-12-17",
    "seen": "2026-12-17",
-   "status": "proposed",
+   "status": "waiting",
    "title": "New general regulation plan (PGR) of Rakovac on the agenda of the 20th session of the Beočin municipal assembly, Thu 17 Dec 2026 10:00; July draft: building area 336.75 ha (about 313.5 ha now by our calculation)",
    "draft": "draft/2026-12-17-rakovac-regulation-plan",
    "sources": [
@@ -1772,7 +1772,7 @@
     "https://www.beocin.rs/sr/?p=left/javniUvidRakovac",
     "https://www.beocin.rs/sr/?m=d4&p=left/SluzbeniList"
    ],
-   "reason": "Session reported by one official source only; municipality says the AGENDA was adopted, no voting results; gazette newest is No 17 of 4 Dec; nothing in Beočin Uživo yet. Figures read from the SPU text PDF inside the draft ZIP (Table 5; sum of zones checked = 336.75). Official notice gives the Commission session as 10.09.2025 (obvious typo, left out). Publish when the outcome is confirmed (gazette No 18+ or media) or on Kosta's yes."
+   "reason": "Session reported by one official source only; municipality says the AGENDA was adopted, no voting results; gazette newest is No 17 of 4 Dec; nothing in Beočin Uživo yet. Figures read from the SPU text PDF inside the draft ZIP (Table 5; sum of zones checked = 336.75). Official notice gives the Commission session as 10.09.2025 (obvious typo, left out). Publish when the outcome is confirmed (gazette No 18+ or media) or on Kosta's yes. | Kosta, 18 Dec 2026 ~14:20: «ждать итогов». WHEN Službeni list No 18+ or media confirm the PGR Rakovac was adopted (or rejected): rewrite draft branch to the outcome (title/lead: plan adopted, date of the decision, gazette number), re-check figures against the adopted text if available, and PUBLISH at once without asking again. 18 Dec 13:10 check: beocin.rs news newest still ?id=2581 (17 Dec), no outcome; gazette and Beočin Uživo not read (Chrome offline, WebFetch permission unanswered)."
   },
   {
    "key": "https://www.beocin.rs/sr/?id=2581#budget-fees",
