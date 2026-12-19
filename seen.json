@@ -1856,6 +1856,50 @@
    "seen": "2026-12-18",
    "status": "skipped",
    "title": "Run 18 Dec 22:13–22:25 Belgrade (scheduled 21:09, fired 22:12): nothing new to publish. ED NoviSad Dan_0–3 (18–21.12) via Chrome no-store, last-modified 18.12 13:47 UTC (unchanged): no rows for our villages (both alphabets, «Улице» column). Meteoalarm 18–21.12: max level yellow (_2), no orange/red. beocin.rs newest still ?id=2581 (17 Dec); Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome still unknown. beocinuzivo feed newest 18.12 10:48 (nothing new for residents). bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12 — drinking-water ban NOT lifted. bacvesti feed newest 18.12 11:56 (all seen). putevi-srbije: only old 22.10 item for road 313. FB: JKP Beočin, KC Beočin, TO Bač — nothing new; РАКОВАЦ: Barič appeal + political post; «моје село»: political shares; Sve i svašta: ads. LAG page and transfuzija.rs not re-checked. WebSearch (Beočin/Rakovac, Vajska/Bač/Provala, RHMZ): nothing new."
+  },
+  {
+   "key": "https://www.beocin.rs/sr/?id=2580",
+   "site": "rakovac.rs",
+   "date": "2026-12-16",
+   "seen": "2026-12-19",
+   "status": "skipped",
+   "title": "Beočin: test of public-warning sirens Wed 16 Dec 12:00, 60 s (municipal emergency HQ)",
+   "reason": "Already past when seen (posted 15 Dec)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/plan-razvoja-jgsp-a-do-2036-dobio-saglasnost-odbornika/",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-19",
+   "status": "skipped",
+   "title": "Novi Sad assembly approved JGSP development plans 2027–2036",
+   "reason": "No concrete change for lines 77/78 or fares; Beočin passengers still waiting for more departures."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/paketici-za-prvake-i-decu-u-opstini-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-19",
+   "status": "skipped",
+   "title": "Holcim New Year packets and show for first-graders of OŠ «Jovan Grčić Milenko» Beočin; 50 packets to Red Cross Beočin",
+   "reason": "Past event (18 Dec), company PR."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/predstave-beocin/na-spensu-je-ulaznica-paketic-za-decu-iz-barica/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-19",
+   "status": "skipped",
+   "title": "Gimnazija «Smart» play at Spens, Novi Sad, Tue 22 Dec 16:00; entry = a packet for children of Barič",
+   "reason": "Event in Novi Sad, not local; also shared in «Раковац – моје село» group."
+  },
+  {
+   "key": "run:2026-12-19-1747",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-19",
+   "seen": "2026-12-19",
+   "status": "skipped",
+   "title": "Run 19 Dec 17:47–17:55 Belgrade (scheduled 17:07, fired 17:47): nothing new to publish. ED NoviSad Dan_0–3 (19–22.12) via Chrome no-store, last-modified 19.12 08:00 UTC: no rows for our villages (both alphabets, «Улице» column; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town). Meteoalarm 19–21.12: Bačka yellow (_2), Srem green; no orange/red. beocin.rs newest ?id=2581 (17 Dec; ?id=2580 siren test 16 Dec — past); Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome still unknown. beocinuzivo feed newest 19.12 08:12 (packets for first-graders — past; JGSP plan — no change for 77/78; Spens play — Novi Sad; weather/roads for St Nicholas — nothing new). bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12 — drinking-water ban NOT lifted; bacvesti feed newest 18.12 11:56 (all seen). putevi-srbije.rs: page froze the browser tab twice — NOT read. transfuzija.rs home: nothing for Beočin/Bač. FB: JKP Beočin newest = valve replacement (seen); KC Beočin = report on 18.12 exhibition; TO Bač = New Year warm-up (published); LAG = Barič donation; РАКОВАЦ: political posts + Barič appeal; «моје село»: Spens play (Novi Sad); Sve i svašta: nothing. WebSearch (Beočin, Vajska/Bač/Bođani, Rakovac, Provala, Bođani bazaar official source): nothing new. Pending: Bođani bazaar 22 Dec (proposed 18.12, no answer), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
   }
  ]
 }
