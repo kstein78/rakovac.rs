@@ -1900,6 +1900,32 @@
    "seen": "2026-12-19",
    "status": "skipped",
    "title": "Run 19 Dec 17:47–17:55 Belgrade (scheduled 17:07, fired 17:47): nothing new to publish. ED NoviSad Dan_0–3 (19–22.12) via Chrome no-store, last-modified 19.12 08:00 UTC: no rows for our villages (both alphabets, «Улице» column; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town). Meteoalarm 19–21.12: Bačka yellow (_2), Srem green; no orange/red. beocin.rs newest ?id=2581 (17 Dec; ?id=2580 siren test 16 Dec — past); Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome still unknown. beocinuzivo feed newest 19.12 08:12 (packets for first-graders — past; JGSP plan — no change for 77/78; Spens play — Novi Sad; weather/roads for St Nicholas — nothing new). bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12 — drinking-water ban NOT lifted; bacvesti feed newest 18.12 11:56 (all seen). putevi-srbije.rs: page froze the browser tab twice — NOT read. transfuzija.rs home: nothing for Beočin/Bač. FB: JKP Beočin newest = valve replacement (seen); KC Beočin = report on 18.12 exhibition; TO Bač = New Year warm-up (published); LAG = Barič donation; РАКОВАЦ: political posts + Barič appeal; «моје село»: Spens play (Novi Sad); Sve i svašta: nothing. WebSearch (Beočin, Vajska/Bač/Bođani, Rakovac, Provala, Bođani bazaar official source): nothing new. Pending: Bođani bazaar 22 Dec (proposed 18.12, no answer), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
+  },
+  {
+   "key": "https://npfruskagora.co.rs/#2026-12-18-vozila",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-20",
+   "status": "skipped",
+   "title": "NP Fruška gora: sale of used motor vehicles by written bids (decision of 18 Dec 2026)",
+   "reason": "Not resident news (sale of park's own vehicles)."
+  },
+  {
+   "key": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima#2026-12-17-A1-sirig",
+   "site": "vajska.rs",
+   "date": "2026-12-17",
+   "seen": "2026-12-20",
+   "status": "skipped",
+   "title": "Works on state road IA 1 (motorway), Sirig – Novi Sad sever interchanges, from 18 Dec",
+   "reason": "Motorway section north of Novi Sad, not on routes from Vajska/Bač or Rakovac."
+  },
+  {
+   "key": "run:2026-12-20-1317",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-20",
+   "seen": "2026-12-20",
+   "status": "skipped",
+   "title": "Run 20 Dec 13:17–13:25 Belgrade (scheduled 12:07, fired 13:17): nothing new to publish. No run records for 19 Dec 21:07 and 20 Dec 08:07 in this branch (did not fire or did not push). ED NoviSad Dan_0–3 (20–23.12) via Chrome no-store, last-modified 19.12 23:30 UTC: no rows for our villages (both alphabets, all columns; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town, 22.12 Novi Sad incl. Sremska Kamenica and Ledinci, no Beočin rows at all). Meteoalarm 20–21.12: Bačka yellow (_2), Srem green; 22.12 both green; no orange/red. beocin.rs newest still ?id=2581 (17 Dec); Službeni list newest still No 17 of 4 Dec — PGR Rakovac outcome unknown. beocinuzivo home/feed newest 19.12 08:12 (all reviewed last run). bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12 — drinking-water ban in Bođani/Plavna NOT lifted; bacvesti feed newest 18.12 11:56 (all seen). putevi-srbije.rs read via fetch (textContent): entries 16–20.12, nothing for roads 119/313/Bačka except A1 Sirig–NS sever (skipped). 021.rs home/Novi Sad/Vojvodina: nothing for our villages. transfuzija.rs home: nothing for Beočin/Bač. npfruskagora: vehicle sale only. FB: JKP Beočin newest = valve replacement (5 days, seen); KC Beočin newest 19.12 report on the exhibition; TO Bač newest 17.12 New Year warm-up (published); LAG newest 15.12; РАКОВАЦ: political posts, a found dog (private), Barič appeal; «моје село»: political + Spens play (Novi Sad, seen); Sve i svašta: ads. WebSearch (Beočin, Rakovac, Vajska/Bač/Bođani, Provala, RHMZ, Bođani bazaar official source): nothing new. Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, no answer, expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
   }
  ]
 }
