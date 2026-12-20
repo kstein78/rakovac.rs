@@ -1926,6 +1926,23 @@
    "seen": "2026-12-20",
    "status": "skipped",
    "title": "Run 20 Dec 13:17–13:25 Belgrade (scheduled 12:07, fired 13:17): nothing new to publish. No run records for 19 Dec 21:07 and 20 Dec 08:07 in this branch (did not fire or did not push). ED NoviSad Dan_0–3 (20–23.12) via Chrome no-store, last-modified 19.12 23:30 UTC: no rows for our villages (both alphabets, all columns; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town, 22.12 Novi Sad incl. Sremska Kamenica and Ledinci, no Beočin rows at all). Meteoalarm 20–21.12: Bačka yellow (_2), Srem green; 22.12 both green; no orange/red. beocin.rs newest still ?id=2581 (17 Dec); Službeni list newest still No 17 of 4 Dec — PGR Rakovac outcome unknown. beocinuzivo home/feed newest 19.12 08:12 (all reviewed last run). bac.rs newest 15.12 scholarships; jkptvrdjavabac.rs newest 8.12 — drinking-water ban in Bođani/Plavna NOT lifted; bacvesti feed newest 18.12 11:56 (all seen). putevi-srbije.rs read via fetch (textContent): entries 16–20.12, nothing for roads 119/313/Bačka except A1 Sirig–NS sever (skipped). 021.rs home/Novi Sad/Vojvodina: nothing for our villages. transfuzija.rs home: nothing for Beočin/Bač. npfruskagora: vehicle sale only. FB: JKP Beočin newest = valve replacement (5 days, seen); KC Beočin newest 19.12 report on the exhibition; TO Bač newest 17.12 New Year warm-up (published); LAG newest 15.12; РАКОВАЦ: political posts, a found dog (private), Barič appeal; «моје село»: political + Spens play (Novi Sad, seen); Sve i svašta: ads. WebSearch (Beočin, Rakovac, Vajska/Bač/Bođani, Provala, RHMZ, Bođani bazaar official source): nothing new. Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, no answer, expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
+  },
+  {
+   "key": "https://bacvesti.com/2026/12/20/baclije-ugasile-fenjer/",
+   "site": "vajska.rs",
+   "date": "2026-12-19",
+   "seen": "2026-12-20",
+   "status": "skipped",
+   "title": "Volleyball, Prva liga: OK Partizan Bač – OK Jagodina 3:0",
+   "reason": "sports result, no effect on residents"
+  },
+  {
+   "key": "run:2026-12-20-1712",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-20",
+   "seen": "2026-12-20",
+   "status": "skipped",
+   "title": "Run 20 Dec 17:10–17:25 Belgrade (scheduled 17:07): nothing new to publish. ED NoviSad Dan_0–3 (20–23.12) via Chrome no-store, last-modified 19.12 23:30 UTC: no rows for our villages (both alphabets, «Улице» column; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town, 22.12 Novi Sad = Sremska Kamenica 09–10 and Ledinci 12:30–13, no Beočin/Bač rows; 23.12 empty). Meteoalarm 20–21.12: Bačka yellow (_2), Srem green; 22.12 both green; 23.12 not published yet; no orange/red. beocin.rs newest still ?id=2581 (17 Dec); Službeni list newest still No 17 of 4 Dec — PGR Rakovac outcome unknown. beocinuzivo WP feed newest 19.12 09:12 (all seen). bac.rs newest 15.12; jkptvrdjavabac.rs newest 8.12 — Bođani/Plavna water ban NOT lifted; bacvesti newest 20.12 volleyball (skipped). putevi-srbije: entries to 20.12, nothing for roads 119/313/Bačka. transfuzija.rs: no Beočin/Bač actions. npfruskagora: vehicle sale only. 021.rs home: nothing for our villages. FB: JKP Beočin newest valve replacement (5 days, seen); KC Beočin 19.12 exhibition report; TO Bač 17.12 (published); LAG 12.12; РАКОВАЦ: political posts only; «моје село»: political, a dog hurt with firecrackers (Kraljevo, not local), flat ad; Sve i svašta: ads. WebSearch (Beočin, Rakovac, Vajska/Bač/Bođani, Provala, RHMZ, Danube, GSP 78): nothing new. Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, no answer, expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
   }
  ]
 }
