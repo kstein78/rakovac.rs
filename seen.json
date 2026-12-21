@@ -2036,6 +2036,41 @@
    "seen": "2026-12-21",
    "status": "done",
    "title": "Run 21 Dec 12:42 Belgrade (scheduled 12:07): 1 published (rakovac.rs), 1 proposed (vajska.rs). ED NoviSad Dan_0–3 (21–24.12) via Chrome no-store, last-modified 20.12 23:30 UTC: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty). Meteoalarm: 21–22.12 Srem & Bačka green, 23.12 both yellow; no orange/red; RHMZ upozorenja 21.12: none (meteo, hydro). beocin.rs newest ?id=2581; Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome unknown. bac.rs newest 15.12; jkptvrdjavabac.rs newest 21.12 (proposed), water ban NOT lifted; bacvesti newest 20.12 (seen). putevi-srbije 21.12: nothing for roads 119/313/Bačka. npfruskagora, transfuzija.rs, 021.rs home: nothing for our villages. FB read: JKP Beočin (Banoštor), KC Beočin, Red Cross Beočin, LAG, TO Bač, «Бођани», РАКОВАЦ, «моје село», Sve i svašta — nothing else. WebSearch Provala: nothing. backapalankavesti.com not open (robots). Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, still no organiser's own page; expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
+  },
+  {
+   "key": "https://bac.rs/sr/javni-poziv-za-davanje-stana-u-javnoj-svojini-opstine-bac-u-neprofitni-zakup-kao-vid-stambene-podrske",
+   "site": "vajska.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "waiting",
+   "title": "Municipality of Bač: public call for non-profit lease of a municipally owned apartment (housing support)",
+   "reason": "First in the list on bac.rs/sr/javni-pozivi, but that list has no dates; the call page itself could not be opened (WebFetch permission, Chrome offline), so publication date, deadline and conditions are unknown. The PDF «Javni poziv - stanovi» found by search is the OLD call of 13.06.2025 (deadline 14.07.2025). Next run: open in Chrome; propose only if still open."
+  },
+  {
+   "key": "https://bac.rs/sr/javni-poziv-za-podnosenje-godisnjih-programa-rada-sportskih-organizacija-sa-teritorije-opstine-bac-za-2027-godinu",
+   "site": "vajska.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "waiting",
+   "title": "Municipality of Bač: public call for annual programmes of sports organisations for 2027",
+   "reason": "Listed on bac.rs/sr/javni-pozivi without a date; page could not be opened, deadline unknown. Next run: open in Chrome; propose if still open (sports clubs of Vajska)."
+  },
+  {
+   "key": "meteoalarm:2026-12-23:fog:Srem+Backa",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "Yellow fog warning for Srem and Bačka, Wed 23 Dec 00:00–23:59, visibility under 200 m (RHMZ data via vojvodinameteo.rs)",
+   "reason": "yellow level only; mentioned in the run summary"
+  },
+  {
+   "key": "run:2026-12-21-1920",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "done",
+   "title": "Run 21 Dec 19:20–19:35 Belgrade (scheduled 17:09, fired 19:20): nothing new to publish. Push dry-run OK. CHROME NOT CONNECTED (tried twice, computer itself online) — Facebook NOT read at all. ED NoviSad Dan_0–3 (21–24.12) read via WebFetch as STORED COPIES of 21.12 08:11–09:42 Belgrade, not live: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty). RHMZ upozorenja: none (copy of 21.12 07:41; index1 page dated 21.12 also none). Meteoalarm pages not opened; via vojvodinameteo.rs (19:25): 22.12 none, 23.12 yellow fog for Srem and Bačka. Danube (RHMZ, 20.12): Bogojevo 120, Bačka Palanka 122 cm, falling; regular defence 600/530. beocin.rs newest ?id=2581 (17 Dec), calls page: nothing new; Službeni list NOT opened — PGR Rakovac still waiting. bac.rs home newest 15.12 (copy of 21.12 morning); two undated calls logged as waiting. jkptvrdjavabac.rs newest 21.12 (published), water ban NOT lifted. bacvesti newest 20.12 (seen). beocinuzivo newest 21.12 12:41 (all seen). 021.rs service info: Novi Sad only (22.12 Sremska Kamenica/Ledinci power, part of Kamenica + Veternik water). transfuzija.rs field actions 21–30.12: none in Beočin/Bač. NOT opened: putevi-srbije.rs, gspns.co.rs, npfruskagora news, kcobeocin.rs, turizambac.rs, nsuzivo.rs, sremskenovine, backapalankavesti (robots). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala, RHMZ, GSP holidays): nothing new. Pending: polling stations 27 Dec (proposed 17.12), PGR Rakovac."
   }
  ]
 }
