@@ -3859,3 +3859,14 @@ shot-kc-beocin-2026-12-17:
   alt_cyr: "Објава Културног центра општине Беочин на Facebook страници, 17. децембра: нови датум, плакат Купуј с прага, купуј домаће, 28. децембра у 12 часова у Културном центру, сва продаја за грађане Барича"
   alt_de: "Facebook-Beitrag des Kulturzentrums der Gemeinde Beočin vom 17. Dezember: neuer Termin, Plakat Kupuj s praga, kupuj domaće, 28. Dezember um 12 Uhr im Kulturzentrum, der gesamte Verkauf für die Einwohner von Barič"
   alt_hu: "Beočin község Művelődési Központjának december 17-i Facebook-bejegyzése: új időpont, a Kupuj s praga, kupuj domaće plakátja, december 28-án 12 órakor a Művelődési Központban, a teljes árusítás Barič lakóinak javára"
+card-art-sale-result:
+  src: "img/card-art-sale-result.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a painter's palette, a painting on an easel and stacks of coins"
+  temp: false
+  alt_ru: "Рисунки палитры, картины на мольберте и стопок монет"
+  alt_sr: "Crteži slikarske palete, slike na štafelaju i naslaganih novčića"
+  alt_cyr: "Цртежи сликарске палете, слике на штафелају и наслаганих новчића"
+  alt_de: "Strichzeichnungen einer Malerpalette, eines Bildes auf einer Staffelei und gestapelter Münzen"
+  alt_hu: "Vonalrajzok: festőpaletta, festmény állványon és egymásra rakott érmék"
