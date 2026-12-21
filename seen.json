@@ -2071,6 +2071,32 @@
    "seen": "2026-12-21",
    "status": "done",
    "title": "Run 21 Dec 19:20–19:35 Belgrade (scheduled 17:09, fired 19:20): nothing new to publish. Push dry-run OK. CHROME NOT CONNECTED (tried twice, computer itself online) — Facebook NOT read at all. ED NoviSad Dan_0–3 (21–24.12) read via WebFetch as STORED COPIES of 21.12 08:11–09:42 Belgrade, not live: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty). RHMZ upozorenja: none (copy of 21.12 07:41; index1 page dated 21.12 also none). Meteoalarm pages not opened; via vojvodinameteo.rs (19:25): 22.12 none, 23.12 yellow fog for Srem and Bačka. Danube (RHMZ, 20.12): Bogojevo 120, Bačka Palanka 122 cm, falling; regular defence 600/530. beocin.rs newest ?id=2581 (17 Dec), calls page: nothing new; Službeni list NOT opened — PGR Rakovac still waiting. bac.rs home newest 15.12 (copy of 21.12 morning); two undated calls logged as waiting. jkptvrdjavabac.rs newest 21.12 (published), water ban NOT lifted. bacvesti newest 20.12 (seen). beocinuzivo newest 21.12 12:41 (all seen). 021.rs service info: Novi Sad only (22.12 Sremska Kamenica/Ledinci power, part of Kamenica + Veternik water). transfuzija.rs field actions 21–30.12: none in Beočin/Bač. NOT opened: putevi-srbije.rs, gspns.co.rs, npfruskagora news, kcobeocin.rs, turizambac.rs, nsuzivo.rs, sremskenovine, backapalankavesti (robots). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala, RHMZ, GSP holidays): nothing new. Pending: polling stations 27 Dec (proposed 17.12), PGR Rakovac."
+  },
+  {
+   "key": "https://www.021.rs/novi-sad/servisne-informacije/465382/delovi-sremske-kamenice-i-ceo-veternik-u-utorak-bez-vode",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "22 Dec: no water in Paragovo and Popovica (Sremska Kamenica) 9–10 and all of Veternik 7–17; power cuts in Sremska Kamenica 9–10 and Ledinci 12:30–13",
+   "reason": "City of Novi Sad only, nothing for Rakovac or Beočin municipality; mentioned in earlier summary"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/dnevnik-privremeno-obustavlja-stampanje/",
+   "site": "rakovac.rs",
+   "date": "2026-12-03",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "Novi Sad daily «Dnevnik» suspends printing from 4 Dec 2026",
+   "reason": "old (3 Dec), one media source, no direct effect on village services"
+  },
+  {
+   "key": "run:2026-12-21-2136",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "done",
+   "title": "Run 21 Dec 21:36–21:50 Belgrade (scheduled 21:09, fired 21:36): nothing new to publish. Push dry-run OK. CHROME NOT CONNECTED (checked three times) — Facebook NOT read, second run in a row. ED NoviSad Dan_0–3 (21–24.12) via WebFetch are STORED COPIES of 21.12 08:11–09:42 Belgrade, not live: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty in the copies) — RE-READ LIVE FIRST in the next run. RHMZ: announcement of 21.12 19:10 light rain in places in Bačka and Srem, no level; vojvodinameteo (19:25): 22.12 none, 23.12 yellow fog Srem and Bačka; no orange/red. beocin.rs home (live) newest ?id=2581; Službeni list not opened — PGR Rakovac still waiting. bac.rs home newest 15.12 (morning copy); javni-pozivi copy 19:29: two undated calls, detail pages not opened (permission), still waiting; texts are docx: bac.rs/sites/default/files/aktuelnosti/oglasi/javni-poziv-stanovi.docx and …/Javni-poziv-za-podnosenje-godisnjih-programa-rada-sportskih-organizacija2027.docx. jkptvrdjavabac.rs (copy 19:28) newest 21.12 (published); water ban NOT lifted. bacvesti newest 20.12 (seen), Bođani bazaar 22.12 16:00 unchanged. beocinuzivo newest 21.12 (all seen). 021.rs / nsuzivo: 22.12 Novi Sad, Sremska Kamenica, Ledinci only. NOT opened: Meteoalarm day maps, putevi-srbije.rs, gspns.co.rs, npfruskagora, kcobeocin.rs, turizambac.rs, Danube levels. WebSearch (Rakovac/Beočin, Vajska/Bač, Provala, bus holidays): nothing new. Pending: polling stations 27 Dec (proposed 17.12), PGR Rakovac, two calls of Bač."
   }
  ]
 }
