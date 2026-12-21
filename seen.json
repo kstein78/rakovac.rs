@@ -1796,14 +1796,16 @@
    "site": "vajska.rs",
    "date": "2026-12-22",
    "seen": "2026-12-18",
-   "status": "proposed",
+   "status": "published",
    "title": "New Year charity bazaar in Bođani, Tue 22 Dec 2026, 16:00; Deda Mraz, gifts for the youngest; children from neighbouring villages welcome (Bač vesti)",
    "draft": "draft/2026-12-18-bodjani-new-year-bazaar",
    "sources": [
     "https://www.facebook.com/reel/1661583455717854/",
     "https://bacvesti.com/2026/12/18/humanitarni-novogodisnji-bazar-u-bodanima/"
    ],
-   "reason": "Date/time match in two sources, but no official one: «Бођани» is a village community page (admin unknown), not an institution or association. Venue and beneficiary not stated. Left out (single source, Bač vesti only): packets from LD «Fazan» for all village children up to 4th grade, payment via a named kindergarten teacher — asked Kosta. Commit 875bf42."
+   "reason": "Date/time match in two sources, but no official one: «Бођани» is a village community page (admin unknown), not an institution or association. Venue and beneficiary not stated. Left out (single source, Bač vesti only): packets from LD «Fazan» for all village children up to 4th grade, payment via a named kindergarten teacher — asked Kosta. Commit 875bf42.",
+   "url": "https://vajska.rs/ru/news/2026-12-18-bodjani-new-year-bazaar-22-dec/",
+   "note": "Approved by Konstantin in chat 21 Dec 2026. Commit 3275dc3, deploy success."
   },
   {
    "key": "https://beocinuzivo.rs/vesti/politika/sednica-skupstine-beocina-o-budzetu-holcimu-i-rakovcu/",
@@ -1981,13 +1983,15 @@
    "site": "vajska.rs",
    "date": "2026-12-21",
    "seen": "2026-12-21",
-   "status": "proposed",
+   "status": "published",
    "title": "JKP «Tvrđava» Bač: settle overdue bills, irregular payers may be cut off from the water supply (notice of 21 Dec 2026)",
    "draft": "draft/2026-12-21-jkp-tvrdjava-arrears",
    "sources": [
     "https://jkptvrdjavabac.rs/placanje-racuna-2/"
    ],
-   "reason": "One source (official JKP site), money topic. Discrepancy: cash desk 7–13:30 in the notice, 07:00–14:30 in the site header. Bank account numbers not copied into the text, only linked. Commit 0f3556d."
+   "reason": "One source (official JKP site), money topic. Discrepancy: cash desk 7–13:30 in the notice, 07:00–14:30 in the site header. Bank account numbers not copied into the text, only linked. Commit 0f3556d.",
+   "url": "https://vajska.rs/ru/news/2026-12-21-jkp-tvrdjava-overdue-bills/",
+   "note": "Approved by Konstantin in chat 21 Dec 2026. Commit 3275dc3, deploy success."
   },
   {
    "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/bozicni-bazar-u-lugu-za-pomoc-drugima-i-bolju-ucionicu/",
