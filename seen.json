@@ -1960,6 +1960,78 @@
    "seen": "2026-12-20",
    "status": "skipped",
    "title": "Run 20 Dec 21:10–21:15 Belgrade (scheduled 21:07): nothing new to publish. Push dry-run OK. ED NoviSad Dan_0–3 (20–23.12) via Chrome no-store, last-modified 19.12 23:30 UTC (unchanged): no rows for our villages (both alphabets; 21.12 «Оџаци» = Srpski Miletić, 22.12 «Оџаци» = Odžaci town; 23.12 empty). Meteoalarm 20–21.12: Bačka yellow (_2), Srem green; 22–23.12 both green; no orange/red. beocin.rs newest still ?id=2581; Službeni list newest still No 17 of 4 Dec — PGR Rakovac outcome unknown. beocinuzivo WP feed newest 19.12 09:12 (all seen). bac.rs newest 15.12; jkptvrdjavabac.rs newest 8.12 — Bođani/Plavna water ban NOT lifted; bacvesti newest 20.12 volleyball (seen). putevi-srbije: entries to 20.12, nothing for roads 119/313/Bačka. 021.rs home: blood schedule (no Beočin/Bač, skipped), «Delovi Novog Sada u ponedeljak bez struje» (Novi Sad only). npfruskagora: nothing new. FB: JKP Beočin newest valve replacement (seen); KC Beočin 19.12 exhibition report; TO Bač 17.12 (published); LAG 15.12; РАКОВАЦ: private complaint (no buses at 22h, private names), political, dog (seen); «моје село» and Sve i svašta: ads (bakery, massage). WebSearch (Beočin, Rakovac, Vajska/Bač/Bođani, Provala, RHMZ): nothing new. Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, no answer, expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/izlozba/u-beocinu-prodajom-slika-za-baric-prikupljeno-73870-dinara/",
+   "site": "rakovac.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "published",
+   "title": "Painting sale of 18 Dec at the Cultural Centre of Beočin raised 73,870 RSD for Barič; unsold paintings still on sale",
+   "url": "https://rakovac.rs/ru/news/2026-12-21-art-sale-baric-result/",
+   "draft": "draft/2026-12-21-art-sale-baric-result",
+   "sources": [
+    "https://kcobeocin.rs/vesti/239/izlozba-radionice-bljesak-u-oku-zene",
+    "https://beocinuzivo.rs/desavanja/izlozba/u-beocinu-prodajom-slika-za-baric-prikupljeno-73870-dinara/"
+   ],
+   "note": "Auto-published (official: KC website, sum 73.870 stated there; media: Beočin Uživo). Commit 6217803, deploy success, live sr/cyr/ru/en/de/hu + home pages checked"
+  },
+  {
+   "key": "https://jkptvrdjavabac.rs/placanje-racuna-2/",
+   "site": "vajska.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "proposed",
+   "title": "JKP «Tvrđava» Bač: settle overdue bills, irregular payers may be cut off from the water supply (notice of 21 Dec 2026)",
+   "draft": "draft/2026-12-21-jkp-tvrdjava-arrears",
+   "sources": [
+    "https://jkptvrdjavabac.rs/placanje-racuna-2/"
+   ],
+   "reason": "One source (official JKP site), money topic. Discrepancy: cash desk 7–13:30 in the notice, 07:00–14:30 in the site header. Bank account numbers not copied into the text, only linked. Commit 0f3556d."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/bozicni-bazar-u-lugu-za-pomoc-drugima-i-bolju-ucionicu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-20",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "Christmas bazaar in Lug (pupils of OŠ «Jovan Popović»), Sun 20 Dec",
+   "reason": "already past, no call to action"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/primedbe-na-plan-lafarge-bfc-do-22-decembra/",
+   "site": "rakovac.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "Reminder: comments on the Lafarge-BFC plan until 22 Dec, Planning Commission 23 Dec 14:00",
+   "reason": "already on the site with the same dates (2026-12-08-lafarge-plan-public-inspection); new details (third terminal, areas) only from Beočin Uživo, not checked against the plan"
+  },
+  {
+   "key": "https://www.facebook.com/profile.php?id=100095155881008#2026-12-21-banostor",
+   "site": "rakovac.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "JKP Beočin: Banoštor partly without water on 21 Dec until 15:00 (works on well B4)",
+   "reason": "other village, same day only — summary"
+  },
+  {
+   "key": "https://bujanovacke.co.rs/2026/12/21/rakovacki-daci-i-ucitelji-u-humanitarnoj-akciji-za-decu-barica-foto/",
+   "site": "rakovac.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "skipped",
+   "title": "Pupils of Rakovac help children of Barič",
+   "reason": "Rakovac near Bujanovac, not ours"
+  },
+  {
+   "key": "run:2026-12-21-1242",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-21",
+   "seen": "2026-12-21",
+   "status": "done",
+   "title": "Run 21 Dec 12:42 Belgrade (scheduled 12:07): 1 published (rakovac.rs), 1 proposed (vajska.rs). ED NoviSad Dan_0–3 (21–24.12) via Chrome no-store, last-modified 20.12 23:30 UTC: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty). Meteoalarm: 21–22.12 Srem & Bačka green, 23.12 both yellow; no orange/red; RHMZ upozorenja 21.12: none (meteo, hydro). beocin.rs newest ?id=2581; Službeni list newest No 17 of 4 Dec — PGR Rakovac outcome unknown. bac.rs newest 15.12; jkptvrdjavabac.rs newest 21.12 (proposed), water ban NOT lifted; bacvesti newest 20.12 (seen). putevi-srbije 21.12: nothing for roads 119/313/Bačka. npfruskagora, transfuzija.rs, 021.rs home: nothing for our villages. FB read: JKP Beočin (Banoštor), KC Beočin, Red Cross Beočin, LAG, TO Bač, «Бођани», РАКОВАЦ, «моје село», Sve i svašta — nothing else. WebSearch Provala: nothing. backapalankavesti.com not open (robots). Pending: Bođani bazaar Tue 22 Dec 16:00 (proposed 18.12, still no organiser's own page; expires 22.12), polling stations 27 Dec (proposed 17.12), PGR Rakovac (waiting)."
   }
  ]
 }
