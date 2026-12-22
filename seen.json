@@ -2041,19 +2041,24 @@
    "key": "https://bac.rs/sr/javni-poziv-za-davanje-stana-u-javnoj-svojini-opstine-bac-u-neprofitni-zakup-kao-vid-stambene-podrske",
    "site": "vajska.rs",
    "date": "2026-12-21",
-   "seen": "2026-12-21",
-   "status": "waiting",
-   "title": "Municipality of Bač: public call for non-profit lease of a municipally owned apartment (housing support)",
-   "reason": "First in the list on bac.rs/sr/javni-pozivi, but that list has no dates; the call page itself could not be opened (WebFetch permission, Chrome offline), so publication date, deadline and conditions are unknown. The PDF «Javni poziv - stanovi» found by search is the OLD call of 13.06.2025 (deadline 14.07.2025). Next run: open in Chrome; propose only if still open."
+   "seen": "2026-12-22",
+   "status": "proposed",
+   "title": "Municipality of Bač: public call (housing commission, dated 11 Dec 2026) to let three one-room municipal flats in Bač at non-profit rent: Oskara Daviča 1V flats 2 and 10 (31.12 m², 1–2 people), Maršala Tita 12D (50.44 m², 1–3 people); 2 years residence in Bač municipality; apply by post or at the registry office, Trg dr Zorana Đinđića 2, working days 7–15; deadline 30 days from publication on the website",
+   "reason": "Read the .docx in full via Chrome (22.12). One official source only (bac.rs), no media coverage; publication date not shown: from 11.12 the deadline is 10.01.2027, the .docx Last-Modified is 15.12.2026 09:14 UTC (then 14.01.2027). Proposed 22.12 12:50 UTC.",
+   "draft": "draft/2026-12-22-bac-municipal-flats-call",
+   "sources": [
+    "https://www.bac.rs/sr/javni-poziv-za-davanje-stana-u-javnoj-svojini-opstine-bac-u-neprofitni-zakup-kao-vid-stambene-podrske",
+    "https://www.bac.rs/sites/default/files/aktuelnosti/oglasi/javni-poziv-stanovi.docx"
+   ]
   },
   {
    "key": "https://bac.rs/sr/javni-poziv-za-podnosenje-godisnjih-programa-rada-sportskih-organizacija-sa-teritorije-opstine-bac-za-2027-godinu",
    "site": "vajska.rs",
    "date": "2026-12-21",
-   "seen": "2026-12-21",
-   "status": "waiting",
+   "seen": "2026-12-22",
+   "status": "skipped",
    "title": "Municipality of Bač: public call for annual programmes of sports organisations for 2027",
-   "reason": "Listed on bac.rs/sr/javni-pozivi without a date; page could not be opened, deadline unknown. Next run: open in Chrome; propose if still open (sports clubs of Vajska)."
+   "reason": "Call for sports organisations (clubs), not for residents; skipped 22.12"
   },
   {
    "key": "meteoalarm:2026-12-23:fog:Srem+Backa",
@@ -2097,6 +2102,59 @@
    "seen": "2026-12-21",
    "status": "done",
    "title": "Run 21 Dec 21:36–21:45 Belgrade (scheduled 21:09, fired 21:36): nothing new to publish. Push dry-run OK. CHROME NOT CONNECTED (checked three times) — Facebook NOT read, second run in a row. ED NoviSad Dan_0–3 (21–24.12) via WebFetch are STORED COPIES of 21.12 08:11–09:42 Belgrade, not live: no rows for our villages (both alphabets; «Оџаци» = Srpski Miletić 21.12, Odžaci town 22.12; 23–24.12 empty in the copies) — RE-READ LIVE FIRST in the next run. RHMZ: announcement of 21.12 19:10 light rain in places in Bačka and Srem, no level; vojvodinameteo (19:25): 22.12 none, 23.12 yellow fog Srem and Bačka; no orange/red. beocin.rs home (live) newest ?id=2581; Službeni list not opened — PGR Rakovac still waiting. bac.rs home newest 15.12 (morning copy); javni-pozivi copy 19:29: two undated calls, detail pages not opened (permission), still waiting; texts are docx: bac.rs/sites/default/files/aktuelnosti/oglasi/javni-poziv-stanovi.docx and …/Javni-poziv-za-podnosenje-godisnjih-programa-rada-sportskih-organizacija2027.docx. jkptvrdjavabac.rs (copy 19:28) newest 21.12 (published); water ban NOT lifted. bacvesti newest 20.12 (seen), Bođani bazaar 22.12 16:00 unchanged. beocinuzivo newest 21.12 (all seen). 021.rs / nsuzivo: 22.12 Novi Sad, Sremska Kamenica, Ledinci only. NOT opened: Meteoalarm day maps, putevi-srbije.rs, gspns.co.rs, npfruskagora, kcobeocin.rs, turizambac.rs, Danube levels. WebSearch (Rakovac/Beočin, Vajska/Bač, Provala, bus holidays): nothing new. Pending: polling stations 27 Dec (proposed 17.12), PGR Rakovac, two calls of Bač."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/jgsp-privremeno-ukida-djacke-polaske-od-24-decembra/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "skipped",
+   "title": "JGSP Novi Sad suspends departures marked «đački» (school runs) 24 Dec 2026 – 8 Jan 2027; line 6A not running, 3B normal",
+   "reason": "Official gspns.rs/aktuelno (21.12) and Beočin Uživo agree, but the timetable of lines 77 and 78 valid from 01.10.2026 (bus-raw branch, same validity date as live gspns.rs today) has no departures marked «đački»: nothing changes for Rakovac"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/srbijavoz-menja-red-voznje-izmedju-novog-sada-i-beograda/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "skipped",
+   "title": "Srbijavoz: morning Regio Ekspres 741 from Novi Sad 5:11 now continues to Beograd Centar; train 740 leaves Zemun at 6:50",
+   "reason": "Novi Sad – Belgrade trains, not local to Rakovac"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/beocinska-hronika/prodaja-imovine-podunavlja-danas-otvaranje-ponuda/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "skipped",
+   "title": "Sale of four shops of «Podunavlje» (Beočin, Banoštor, Lug, Sviloš): bids opened 22 Dec in Novi Sad",
+   "reason": "Business/asset sale, no Rakovac object, no direct effect on residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/novogodisnji-bazar-u-beocinu-djaci-prodavali-svoje-radove/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "skipped",
+   "title": "New Year bazaar in Beočin, pupils sold their works; «Veruj u čuda» messages with packets",
+   "reason": "Report on a past event"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/crveni-krst-srbije-prikupio-1-92-milijarde-dinara-za-baric/",
+   "site": "rakovac.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "skipped",
+   "title": "Red Cross of Serbia collected 1.92 billion RSD for Barič",
+   "reason": "National figure, not local; amount not checked against the Red Cross"
+  },
+  {
+   "key": "run:2026-12-22-1329",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "status": "done",
+   "title": "Run 22 Dec 13:29–13:55 Belgrade (scheduled 12:07, fired 13:29): nothing published, 1 proposed (vajska.rs, Bač municipal flats call). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (22–25.12) live via Chrome no-store, last-modified 22.12 06:45 UTC: no rows for our villages (both alphabets; «Оџаци» = Odžaci town 22.12, Ratkovo 23.12; 24.12 Novi Sad/Pančevo/Apatin/Irig/S. Mitrovica; 25.12 empty). Meteoalarm: 22.12 Srem & Bačka green, 23.12 both yellow (fog), 24.12 green, 25.12 not issued; no orange/red. beocin.rs newest ?id=2581; Službeni list newest No 17 of 4 Dec — PGR Rakovac still waiting. bac.rs newest 15.12; javni pozivi: flats call proposed, sports call skipped. jkptvrdjavabac.rs newest 21.12 — water ban in Bođani/Plavna/Vajska clinic NOT lifted. bacvesti newest 20.12 (seen). beocinuzivo 22.12: JGSP school runs (no effect on 77/78), Srbijavoz, Podunavlje, bazaar — skipped. gspns.rs: only the school-runs notice. putevi-srbije 22–23.12: nothing for our roads. npfruskagora: nothing new. FB read (text only): JKP Beočin (newest 21.12 Banoštor), KC Beočin, TO Bač, LAG, РАКОВАЦ, «моје село», Sve i svašta — nothing for the sites. NOT opened: Red Cross Beočin FB, «Бођани» group, kcobeocin.rs, turizambac.rs, transfuzija.rs, Danube levels (RHMZ hydro). WebSearch (Vajska/Bač, Provala, Rakovac/Beočin): nothing new. Pending: polling stations 27 Dec (proposed 17.12, no answer), PGR Rakovac."
   }
  ]
 }
