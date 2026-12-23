@@ -1671,9 +1671,10 @@
    "site": "rakovac.rs",
    "date": "2026-12-17",
    "seen": "2026-12-17",
-   "status": "proposed",
+   "status": "declined",
    "title": "Polling stations in Beočin municipality for the presidential election on Sun 27 Dec 2026: 16 stations, two in Rakovac (No 9 Dom kulture, Mite Belića 6; No 10 «Pećina», Manastirska 124), split by street and house number",
-   "reason": "Elections = proposal only. Official source (decision of the municipal election commission of 4 Dec, PDF on rik.parlament.gov.rs) NOT opened: WebFetch permission request not answered in time. Addresses read only in Beočin Uživo, so no draft branch made: verify against the PDF with Kosta present, then write. beocin.rs and bac.rs election pages carry no polling-station list; nothing found for Vajska."
+   "reason": "Kosta, 23.12.2026: «не публикуем про участки»",
+   "declined": "2026-12-23"
   },
   {
    "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/vatrogasne-sirene-u-14-casova-u-cast-vladimira-garica/",
@@ -2042,14 +2043,15 @@
    "site": "vajska.rs",
    "date": "2026-12-21",
    "seen": "2026-12-22",
-   "status": "proposed",
+   "status": "declined",
    "title": "Municipality of Bač: public call (housing commission, dated 11 Dec 2026) to let three one-room municipal flats in Bač at non-profit rent: Oskara Daviča 1V flats 2 and 10 (31.12 m², 1–2 people), Maršala Tita 12D (50.44 m², 1–3 people); 2 years residence in Bač municipality; apply by post or at the registry office, Trg dr Zorana Đinđića 2, working days 7–15; deadline 30 days from publication on the website",
-   "reason": "Read the .docx in full via Chrome (22.12). One official source only (bac.rs), no media coverage; publication date not shown: from 11.12 the deadline is 10.01.2027, the .docx Last-Modified is 15.12.2026 09:14 UTC (then 14.01.2027). Proposed 22.12 12:50 UTC.",
+   "reason": "Kosta, 23.12.2026: конкурс на квартиры в Баче «для Вайски не очень актуально»; draft branch kept",
    "draft": "draft/2026-12-22-bac-municipal-flats-call",
    "sources": [
     "https://www.bac.rs/sr/javni-poziv-za-davanje-stana-u-javnoj-svojini-opstine-bac-u-neprofitni-zakup-kao-vid-stambene-podrske",
     "https://www.bac.rs/sites/default/files/aktuelnosti/oglasi/javni-poziv-stanovi.docx"
-   ]
+   ],
+   "declined": "2026-12-23"
   },
   {
    "key": "https://bac.rs/sr/javni-poziv-za-podnosenje-godisnjih-programa-rada-sportskih-organizacija-sa-teritorije-opstine-bac-za-2027-godinu",
