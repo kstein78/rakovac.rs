@@ -2306,6 +2306,50 @@
    "seen": "2026-12-23",
    "status": "done",
    "title": "Run 23 Dec 17:10–17:35 Belgrade (scheduled 17:07): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (23–26.12) live via Chrome no-store, last-modified 23.12 12:47 UTC: no rows for our villages (both alphabets, all columns; «Оџаци» = Ratkovo 23.12; 24.12 Irig = Vrdnik only; 25–26.12 Novi Sad/Šid only). Meteoalarm (live): 23.12 Srem & Bačka green; 24.12 all green; 25.12 Srem & Bačka green (yellow only south/east); 26.12 not issued; no orange/red. RHMZ upozorenja 23.12: none (meteo, hydro, agro). beocin.rs newest ?id=2581. beocinuzivo 23.12: school gift packages (skipped), Toplana statement (skipped). bac.rs newest 15.12. jkptvrdjavabac.rs newest 21.12 — water ban not lifted. bacvesti 23.12: Bođani bazaar report (skipped). putevi-srbije 23–24.12: nothing new for roads 119/313 (only old 22.10 item). 021.rs home, transfuzija.rs, npfruskagora: nothing. FB (text only): JKP Beočin (newest 21.12 Banoštor), РАКОВАЦ (lost-dog, election/political posts), «моје село» (political), Sve i svašta (ads), KC Beočin (18.12 exhibition), TO Bač (17.12 post only — no second source for the Bač charity update), LAG (Barič donation) — nothing for the sites. WebSearch Beočin/Rakovac, Vajska/Bač/Provala, «Folkloraši srcem»: nothing new (old novosti/021 hits checked: 2025 and 9 Jan 2026). Not re-read: gspns, kcobeocin.rs, turizambac.rs, nsuzivo, RHMZ Danube levels; not opened: Red Cross Beočin FB, «Бођани» group. Pending: Bač charity update (proposed 23.12 12:10, no answer yet; event 29–30 Dec), PGR Rakovac."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/bazar-u-banostoru-za-pomoc-porodicama-iz-barica/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "New Year bazaar in Banoštor school (23 Dec) for families hit by the Barič explosion",
+   "reason": "report on a past event in Banoštor, amount not given"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/novogodisnji-bazar-u-suseku-za-nove-djacke-radove/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "New Year bazaar of OŠ «Jovan Popović» in Sušek",
+   "reason": "report on a past school event in Sušek"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/najsladji-karavan-djaci-iz-beocina-darivali-decu-sa-kim/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "«Najslađi karavan»: pupils from Beočin sent gifts to children in Kosovo and Metohija",
+   "reason": "report on a past school event, no action for Rakovac residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/maloletnik-neovlascen-pristup-esdnevniku-novi-sad/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "Minor from Novi Sad suspected of unauthorised access to esDnevnik (MUP, 23 Dec)",
+   "reason": "crime chronicle; MUP release mentions no Beočin schools"
+  },
+  {
+   "key": "run:2026-12-23-2110",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "done",
+   "title": "Run 23 Dec 21:10–21:30 Belgrade (scheduled 21:07): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (23–26.12) live via Chrome no-store, last-modified still 23.12 12:47 UTC: no rows for our villages (both alphabets; «Оџаци» = Ratkovo 23.12; 24.12 Irig = Vrdnik, Sremska Kamenica Karađorđeva 09–14 = Novi Sad city; 25–26.12 nothing). Meteoalarm (live, issued 23.12 11:02): 24.12 all green; 25.12 Srem & Bačka green; 26.12 not issued; no orange/red. RHMZ upozorenja 23.12: none (meteo, hydro, agro). beocin.rs newest ?id=2581. beocinuzivo 23.12 19:35–19:37: Banoštor & Sušek bazaars, Najslađi karavan, esDnevnik suspect (all skipped). bac.rs newest 15.12. jkptvrdjavabac.rs newest 21.12 — water ban not lifted. bacvesti: nothing after the three 23.12 items. putevi-srbije: nothing new for roads 119/313. 021.rs home, transfuzija.rs: nothing. FB (text only): JKP Beočin (newest 21.12 Banoštor), РАКОВАЦ & «моје село» (political, Sremput ditch cleaning Zmajevac–Vrdnička kula — routine), Sve i svašta (ads), KC Beočin (exhibition), TO Bač (17.12 post only), LAG (Barič donation). WebSearch Beočin, Bač/Vajska, Provala, Rakovac, blood donations: nothing new. Pending: Bač charity update (proposed 23.12 12:10, no answer; event 29–30 Dec), PGR Rakovac."
   }
  ]
 }
