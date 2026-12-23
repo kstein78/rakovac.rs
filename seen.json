@@ -2217,6 +2217,60 @@
    "seen": "2026-12-23",
    "status": "done",
    "title": "Run 23 Dec 09:17–09:25 Belgrade (scheduled 08:09, fired 09:17): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (23–26.12) live via Chrome no-store, last-modified 22.12 23:30 UTC: no rows for our villages (both alphabets, all columns; «Оџаци» = Ratkovo 23.12; no Beočin/Bač rows; 26.12 empty). Meteoalarm (live): 23.12 Bačka yellow, Srem green; 24.12 all green; 25.12 Srem & Bačka green (yellow only south/east); 26.12 not issued; no orange/red. RHMZ upozorenja 23.12: none (meteo, hydro, agro). beocin.rs newest ?id=2581; Službeni list newest No 17 of 4 Dec (PGR Rakovac outcome still not published). bac.rs newest 15.12. jkptvrdjavabac.rs newest 21.12 — water ban Bođani/Plavna/Vajska clinic not lifted. bacvesti: nothing new. beocinuzivo: nothing after 22.12 evening items (seen). putevi-srbije 23.12: nothing for our roads. npfruskagora: only vehicle sale (seen). gspns.rs: school-runs notice (seen). 021.rs Vojvodina + servisne: nothing for Beočin/Bač (blood schedule seen). nsuzivo tag beocin: old items. kcobeocin.rs, turizambac.rs: nothing new. FB (text only): JKP Beočin (newest 21.12 Banoštor), РАКОВАЦ (election posts, Sremput — politics/seen), «моје село» (Podunavlje shops — seen), Sve i svašta (ads), KC Beočin (18.12 exhibition), TO Bač (Novogodišnje zagrevanje — published), LAG (donation) — nothing for the sites. WebSearch Beočin, Vajska/Bač, Rakovac, Provala: nothing new. NOT opened: Red Cross Beočin FB, «Бођани» group, RHMZ Danube level page (no hydro warnings). Pending: PGR Rakovac (waiting for outcome)."
+  },
+  {
+   "key": "https://bacvesti.com/2026/12/23/folklorasi-srcem-decija-predstava-u-bacu-za-pomoc-kud-u-prva-iskra-iz-barica/",
+   "site": "vajska.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "proposed",
+   "draft": "draft/2026-12-23-bac-charity-days-update",
+   "title": "Update to published 2026-12-17-bac-new-year-warm-up-29-dec: donations at the 29 Dec 16:00 children's play go to KUD «Prva iskra» Barič («Folkloraši srcem»); charity days continue Wed 30 Dec 20:00, orchestra «Bački», Plava sala of the library",
+   "reason": "One source (Bač vesti, media); TO Bač Facebook has no new post (only 17 Dec announcement)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/toplana-trazi-15-odsto-skuplje-grejanje-u-beocinu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "JP «Toplana» Beočin asks the Municipal Council to approve a 15% heating price rise (households 121.71 → 139.97 RSD/m² excl. VAT); request received 22 Dec, council has not decided",
+   "reason": "Rakovac is not on Beočin district heating (as on 2 Dec); only a request, no decision; amounts not checked against the municipal PDFs. Watch for the council decision"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/esdnevnik-pred-raspust-kako-do-ocena-u-beocinu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "esDnevnik before the holidays: parents in Beočin and Sušek can get grades from the class teacher/school; first term in Vojvodina ends 23 Dec",
+   "reason": "general/national advice, same day"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/kultura/knjizevno-vece-u-suseku-uz-stihove-igru-i-glumu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "Literary evening in Sušek with pupils of OŠ «Jovan Popović»",
+   "reason": "report on a past event in Sušek"
+  },
+  {
+   "key": "https://bacvesti.com/2026/12/23/dvd-bac-pomogao-u-gasenju-pozara-u-deronjama/",
+   "site": "vajska.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "skipped",
+   "title": "DVD Bač helped put out a fire in Deronje",
+   "reason": "incident chronicle in another municipality, no action for residents"
+  },
+  {
+   "key": "run:2026-12-23-1210",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-23",
+   "seen": "2026-12-23",
+   "status": "done",
+   "title": "Run 23 Dec 12:10–12:20 Belgrade (scheduled 12:07): nothing published, 1 proposed (vajska.rs: update of the 17 Dec Bač New Year news — donations to KUD «Prva iskra» Barič, «Bački» concert Wed 30 Dec 20:00; one source Bač vesti; draft/2026-12-23-bac-charity-days-update). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (23–26.12) live via Chrome no-store, last-modified 22.12 23:30 UTC (unchanged): no rows for our villages (both alphabets; «Оџаци» = Ratkovo 23.12; 24.12 N. Sad/Pančevo/Apatin/Sombor/Irig/S. Mitrovica; 25.12 N. Sad/Šid; 26.12 empty). Meteoalarm (live): 23.12 Srem & Bačka green (yellow Banat etc.), 24.12 all green, 25.12 Srem & Bačka green, 26.12 not issued. RHMZ upozorenja 23.12: none (meteo, hydro, agro). beocin.rs newest ?id=2581. beocinuzivo 23.12 ~10:54: Toplana 15% heating request (skipped — Rakovac not on district heating, no decision yet), esDnevnik, Sušek literary evening, politics — skipped. bac.rs newest 15.12. jkptvrdjavabac.rs newest 21.12 — water ban not lifted. bacvesti 23.12: «Folkloraši srcem» (proposed), DVD Bač Deronje fire (skipped). putevi-srbije 23.12: nothing for our roads. FB (text only): TO Bač (only 17.12 post), JKP Beočin (newest 21.12 Banoštor), РАКОВАЦ, «моје село», Sve i svašta, KC Beočin, LAG — nothing new. WebSearch Beočin, Vajska/Bač, Rakovac, Provala: nothing new. NOT re-read this run (checked at 09:17): gspns, npfruskagora, transfuzija, 021.rs, nsuzivo, kcobeocin.rs, turizambac.rs, RHMZ Danube levels; not opened: Red Cross Beočin FB, «Бођани» group. Pending: Bač charity update (proposed 23.12), PGR Rakovac."
   }
  ]
 }
