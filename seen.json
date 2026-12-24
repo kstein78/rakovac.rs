@@ -2438,6 +2438,32 @@
    "seen": "2026-12-24",
    "status": "done",
    "title": "Run 24 Dec 17:10–17:35 Belgrade (scheduled 17:09): nothing published, 1 proposed (vajska.rs: Bač state farmland lease call, deadline 12.01.2027 15:00; draft/2026-12-24-bac-state-land-lease). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (24–27.12) live via Chrome no-store, last-modified 24.12 14:39 UTC: no rows for our villages (both alphabets, all columns; 24.12 Novi Sad/S. Kamenica/Pančevo/Apatin/Sombor/Irig(Vrdnik)/S. Mitrovica; 25.12 Novi Sad/Šid; 26.12 Novi Sad/Rimski Šančevi; 27.12 Novi Sad/Kać). Meteoalarm (live): 24–26.12 Srem & Bačka green (25.12 yellow only ji/jz/km); 27.12 not issued. beocin.rs new: ?id=2582 road to naselje Dunav 25.12 10–13 (summary), ?id=2583 Red Cross packets (skipped). beocinuzivo (WP API) new 24.12: politics + voting outside polling station (skipped). bac.rs new: farmland lease call (proposed). jkptvrdjavabac.rs newest 21.12 — water ban (7.12) not lifted. bacvesti new: Hall Systems ad (skipped). transfuzija.rs home: no Beočin/Bač. FB (text only): JKP Beočin (newest 21.12), РАКОВАЦ & «моје село» (politics, Zmajevac–Vrdnička kula road cleaning — not ours), Sve i svašta (ads), KC Beočin (24.12 share of 16.12 «Kupuj s praga» 28.12 — already published), TO Bač (17.12 only). Not re-read: LAG FB, RHMZ upozorenja page (meteoalarm green), putevi-srbije, 021.rs, gspns, npfruskagora, kcobeocin.rs, turizambac.rs, nsuzivo, RHMZ Danube levels. Pending: Bač charity update (proposed 23.12, no answer; event 29–30 Dec), Bač farmland lease (proposed now), PGR Rakovac."
+  },
+  {
+   "key": "https://www.facebook.com/kcbeocin/posts/pfbid0kdds6MjvkXqA46QhbhX1wzrRP2NoEgzvSZUn6Sz1YNbsDKyoTomyCggUgg9PfjHel",
+   "site": "rakovac.rs",
+   "date": "2026-12-26",
+   "seen": "2026-12-24",
+   "status": "skipped",
+   "title": "KC Beočin (FB, 24.12): organiser UG «Vido» moves the paid «Goran Vinčić – Stand up show» from 13 Dec to Sat 26 Dec 2026 at KC Beočin; tickets stay valid, refunds via tickets.rs",
+   "reason": "paid touring show = advertisement (SOURCES.md §1, KC Beočin row)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/magazin/astrologija-i-feng-sui/tri-vrste-srece-sta-nam-je-dato-a-sta-biramo/",
+   "site": "rakovac.rs",
+   "date": "2026-12-24",
+   "seen": "2026-12-24",
+   "status": "skipped",
+   "title": "Beočin Uživo magazine column (astrology/feng shui)",
+   "reason": "not news"
+  },
+  {
+   "key": "run:2026-12-24-2110",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-24",
+   "seen": "2026-12-24",
+   "status": "done",
+   "title": "Run 24 Dec 21:10–21:20 Belgrade (scheduled 21:09): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (24–27.12) live via Chrome no-store, last-modified 24.12 14:39 UTC (unchanged): no rows for our villages (both alphabets, all columns; 26.12 «Бачка пут» in Rimski Šančevi = false hit). Meteoalarm (live, issued 24.12 19:04): 24 & 26.12 green; 25.12 yellow only ji/jz/km; 27.12 YELLOW fog (vis. <200 m) for Bačka, Srem and others — yellow, not top, summary only. beocin.rs: newest still ?id=2583 (2584+ empty). beocinuzivo (WP API) after 17:10: only magazine column (skipped). bac.rs: nothing new (top = farmland lease, proposed). jkptvrdjavabac.rs (WP API) newest 21.12 — water ban (7.12) not lifted. bacvesti after 23.12 12:00: only Hall Systems ad. transfuzija.rs «Akcije na terenu»: no Beočin/Bač. putevi-srbije «Stanje na državnim putevima» (24.12, textContent): no Rakovac/Beočin/Kamenica/Irig/Bač/Vajska. 021.rs home: nothing for our villages. WebSearch (Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora): nothing new. FB (text only): JKP Beočin newest 21.12; РАКОВАЦ & «моје село» politics only; Sve i svašta ads/greetings; KC Beočin 24.12 «Novi termin» stand-up 26.12 (skipped, ad); TO Bač newest 17.12; LAG newest 15.12. Not re-read: RHMZ upozorenja page (meteoalarm no orange), RHMZ Danube levels, gspns, npfruskagora/enaplata, kcobeocin.rs, turizambac.rs, nsuzivo. Pending (no answer): Bač charity update (proposed 23.12, events 29–30 Dec), Bač farmland lease (proposed 24.12 17:10), PGR Rakovac."
   }
  ]
 }
