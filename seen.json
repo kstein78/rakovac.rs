@@ -2464,6 +2464,75 @@
    "seen": "2026-12-24",
    "status": "done",
    "title": "Run 24 Dec 21:10–21:20 Belgrade (scheduled 21:09): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (24–27.12) live via Chrome no-store, last-modified 24.12 14:39 UTC (unchanged): no rows for our villages (both alphabets, all columns; 26.12 «Бачка пут» in Rimski Šančevi = false hit). Meteoalarm (live, issued 24.12 19:04): 24 & 26.12 green; 25.12 yellow only ji/jz/km; 27.12 YELLOW fog (vis. <200 m) for Bačka, Srem and others — yellow, not top, summary only. beocin.rs: newest still ?id=2583 (2584+ empty). beocinuzivo (WP API) after 17:10: only magazine column (skipped). bac.rs: nothing new (top = farmland lease, proposed). jkptvrdjavabac.rs (WP API) newest 21.12 — water ban (7.12) not lifted. bacvesti after 23.12 12:00: only Hall Systems ad. transfuzija.rs «Akcije na terenu»: no Beočin/Bač. putevi-srbije «Stanje na državnim putevima» (24.12, textContent): no Rakovac/Beočin/Kamenica/Irig/Bač/Vajska. 021.rs home: nothing for our villages. WebSearch (Beočin/Rakovac, Vajska/Bač, Provala, NP Fruška gora): nothing new. FB (text only): JKP Beočin newest 21.12; РАКОВАЦ & «моје село» politics only; Sve i svašta ads/greetings; KC Beočin 24.12 «Novi termin» stand-up 26.12 (skipped, ad); TO Bač newest 17.12; LAG newest 15.12. Not re-read: RHMZ upozorenja page (meteoalarm no orange), RHMZ Danube levels, gspns, npfruskagora/enaplata, kcobeocin.rs, turizambac.rs, nsuzivo. Pending (no answer): Bač charity update (proposed 23.12, events 29–30 Dec), Bač farmland lease (proposed 24.12 17:10), PGR Rakovac."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/radionice/decje-zimsko-raspustiliste-beocin-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-25",
+   "status": "published",
+   "title": "Children's winter holiday camp, Cultural Centre of Beočin: free workshops Mon 28 (literary), Tue 29 (creative «Papirko»), Wed 30 Dec (drawing), 11:00, small hall",
+   "url": "https://rakovac.rs/ru/news/2026-12-25-kc-winter-workshops/",
+   "sources": [
+    "https://www.facebook.com/kcbeocin/posts/pfbid02BkcGXPJKy3BYEZvZDKMdfFEGaUndAJNAdabUbyB74KczbttQEGurRUN7vsKzaco6l",
+    "https://beocinuzivo.rs/desavanja/radionice/decje-zimsko-raspustiliste-beocin-2026/"
+   ],
+   "draft": "draft/2026-12-25-kc-winter-workshops",
+   "note": "Auto-published (official: KC Beočin FB post; media: Beočin Uživo citing it). main 917773f, Build and deploy success (build, pages, live), 6 languages 200, on home page. Workshop leaders not named."
+  },
+  {
+   "key": "elektro:2026-12-28:Rakovac",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-25",
+   "status": "proposed",
+   "title": "Planned power cut Rakovac Mon 28 Dec 2026 08:00–10:00: Beočinski put from Invent to «Dumvov», Stanka Paunovića Veljka, firms Invent, Lakobrija, Elpro (ED NoviSad Dan_3, opština Beočin, last-modified 24.12 23:30 UTC)",
+   "draft": "draft/2026-12-25-rakovac-power-cut-28-dec",
+   "reason": "single source (ED only); no media report yet. NEXT RUNS: look for beocinuzivo/021/sremskenovine/nsuzivo report with same date/time/streets and re-check ED Dan_2/Dan_1; if confirmed — auto-publish (update date field, rerun checks), else publish when Kosta answers. Asked Kosta what «Dumvov» is."
+  },
+  {
+   "key": "https://www.facebook.com/groups/162591316887245/posts/1058954313917603/",
+   "site": "rakovac.rs",
+   "date": "2026-12-25",
+   "seen": "2026-12-25",
+   "status": "skipped",
+   "title": "SRK «Jaz» Beočin sells 2027 fishing permits: 9,000 RSD, «pensioners» 4,500 RSD, club premises Karađorđeva 31, Beočin (post of a private person shared by admin in «Раковац – моје село»)",
+   "reason": "money from a private post in a closed group; national Pravilnik for 2027 (Sl. glasnik RS 82/2026, via biznis.rs 7.9.2026/paragraf.rs) gives 9,000 annual, 4,500 for over-65/women/60–80% disability, 800 for under-18 etc. — 'pensioners' differs from the rule; gazette text not checked. Mentioned to Kosta in run summary as possible news."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/beocinski-djaci-i-zaposleni-prikupili-350930-dinara-za-baric/",
+   "site": "rakovac.rs",
+   "date": "2026-12-25",
+   "seen": "2026-12-25",
+   "status": "skipped",
+   "title": "Pupils and staff of Beočin schools collected 350,930 RSD for Barič",
+   "reason": "report on a past collection; amount not checked against the schools"
+  },
+  {
+   "key": "https://beocinuzivo.rs/sport/beocinski-klubovi-semafor-vlaga-tereni/",
+   "site": "rakovac.rs",
+   "date": "2026-12-25",
+   "seen": "2026-12-25",
+   "status": "skipped",
+   "title": "Assembly of the Sports Union of Beočin municipality",
+   "reason": "sports organisations, no action for residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/manifestacije/100-novosadski-nocni-bazar/",
+   "site": "rakovac.rs",
+   "date": "2026-12-26",
+   "seen": "2026-12-25",
+   "status": "skipped",
+   "title": "100th Novi Sad night bazaar this weekend",
+   "reason": "Novi Sad event, commercial"
+  },
+  {
+   "key": "run:2026-12-25-1311",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-25",
+   "seen": "2026-12-25",
+   "status": "done",
+   "title": "Run 25 Dec 13:11–13:45 Belgrade (scheduled 12:07, fired 13:11): 1 published (rakovac.rs: KC Beočin children's winter workshops 28–30.12), 1 proposed (rakovac.rs: power cut Rakovac Mon 28.12 08–10, draft/2026-12-25-rakovac-power-cut-28-dec). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (25–28.12) live via Chrome no-store, last-modified 24.12 23:30 UTC: 28.12 Beočin row = RAKOVAC (proposed); no rows for Vajska/Bač villages (both alphabets, all columns). Meteoalarm (live): 25–26.12 Srem & Bačka green; 27.12 yellow (known fog); 28.12 not issued. beocin.rs: newest still ?id=2583. beocinuzivo (WP API) 25.12: winter workshops (published), 350,930 RSD for Barič (skipped), sports assembly, NS bazaar, politics/crime (skipped); no power-cut post yet. bac.rs: nothing new (top = farmland lease, proposed 24.12). jkptvrdjavabac.rs newest 21.12 — water ban (7.12) not lifted. bacvesti 25.12: only Christmas greeting. transfuzija.rs Akcije na terenu (21–30.12): no Beočin/Bač. putevi-srbije: nothing new for our roads. WebSearch (Rakovac power cut, Beočin, Vajska/Bač, Provala): nothing new. FB (text only): JKP Beočin newest 21.12; РАКОВАЦ politics; «моје село»: KC workshops share, SRK Jaz fishing permits (skipped, see item); Sve i svašta ads; KC Beočin page (no newer post than workshops); TO Bač: TV show «Putevima Srbije» only; LAG nothing new. Not re-read: RHMZ upozorenja page (meteoalarm no orange), RHMZ Danube levels, gspns, npfruskagora/enaplata, kcobeocin.rs, turizambac.rs, nsuzivo, 021.rs home. Pending (no answer): Rakovac power cut 28.12 (proposed now), Bač charity update (proposed 23.12, events 29–30 Dec), Bač farmland lease (proposed 24.12), PGR Rakovac."
   }
  ]
 }
