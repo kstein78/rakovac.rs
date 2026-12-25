@@ -57,6 +57,12 @@ EXTRA = {
  'cone': ["M28 10 H36 L46 50 H18Z", "M25.5 20 H38.5 M23 30 H41 M20.5 40 H43.5", "M10 50 H54 V56 H10Z"],
  'crosier': ["M32 14 V60", "M32 14 C32 6 22 4 18 10 C16 14 20 18 24 16", "M32 14 C32 6 42 4 46 10 C48 14 44 18 40 16",
              "M26 24 H38"],
+ 'scissors': [("c", 20, 49, 7), ("c", 44, 49, 7), "M24 43 L46 8", "M40 43 L18 8", ("c", 32, 28, 1.6, 1)],
+ 'snowflake': ["M32 6 V58", "M9.5 19 L54.5 45", "M9.5 45 L54.5 19", "M26 10 L32 16 L38 10", "M26 54 L32 48 L38 54",
+               "M11 27 L19 24 L17 16", "M53 37 L45 40 L47 48", "M11 37 L19 40 L17 48", "M53 27 L45 24 L47 16"],
+ 'bolt': ["M37 6 L16 36 H30 L26 58 L48 26 H34 L37 6Z"],
+ 'pylon': ["M22 58 L29 8 H35 L42 58", "M12 18 H52", "M16 30 H48", "M26 36 L39 50 M38 36 L25 50 M27 22 L37 30 M37 22 L27 30",
+           "M12 18 V23 M52 18 V23 M16 30 V35 M48 30 V35", "M18 58 H46"],
 }
 CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'pahomije': ['inkwell', 'book', 'quill'],
@@ -77,6 +83,8 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'road-limit-30': ['cone', 'limit30', 'bridge'],
  'buy-local': ['bread', 'basket', 'heart'],
  'art-sale-result': ['palette', 'easel', 'coins'],
+ 'winter-workshops': ['book', 'snowflake', 'scissors'],
+ 'power-cut': ['pylon', 'bolt', 'clock'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):

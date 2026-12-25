@@ -3870,3 +3870,14 @@ card-art-sale-result:
   alt_cyr: "Цртежи сликарске палете, слике на штафелају и наслаганих новчића"
   alt_de: "Strichzeichnungen einer Malerpalette, eines Bildes auf einer Staffelei und gestapelter Münzen"
   alt_hu: "Vonalrajzok: festőpaletta, festmény állványon és egymásra rakott érmék"
+card-winter-workshops:
+  src: "img/card-winter-workshops.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of an open book, a snowflake and a pair of scissors"
+  temp: false
+  alt_ru: "Рисунки открытой книги, снежинки и ножниц"
+  alt_sr: "Crteži otvorene knjige, pahulje i makaza"
+  alt_cyr: "Цртежи отворене књиге, пахуље и маказа"
+  alt_de: "Strichzeichnungen eines aufgeschlagenen Buches, einer Schneeflocke und einer Schere"
+  alt_hu: "Vonalrajzok: nyitott könyv, hópehely és olló"
