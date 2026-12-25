@@ -2485,10 +2485,12 @@
    "site": "rakovac.rs",
    "date": "2026-12-28",
    "seen": "2026-12-25",
-   "status": "proposed",
+   "status": "published",
    "title": "Planned power cut Rakovac Mon 28 Dec 2026 08:00–10:00: Beočinski put from Invent to «Dumvov», Stanka Paunovića Veljka, firms Invent, Lakobrija, Elpro (ED NoviSad Dan_3, opština Beočin, last-modified 24.12 23:30 UTC)",
    "draft": "draft/2026-12-25-rakovac-power-cut-28-dec",
-   "reason": "single source (ED only); no media report yet. NEXT RUNS: look for beocinuzivo/021/sremskenovine/nsuzivo report with same date/time/streets and re-check ED Dan_2/Dan_1; if confirmed — auto-publish (update date field, rerun checks), else publish when Kosta answers. Asked Kosta what «Dumvov» is."
+   "reason": "Approved by Konstantin in chat 25 Dec 2026 («делаем конечно»). ED list re-checked before publishing (unchanged). «Dumvov» in the ED list = Dumbovo (hamlet west of Rakovac), per Konstantin. main 4e3676b + aa9e758, Build and deploy success (build, pages, live), 6 languages 200, on home page.",
+   "published": "2026-12-25",
+   "url": "https://rakovac.rs/ru/news/2026-12-25-rakovac-power-cut-28-dec/"
   },
   {
    "key": "https://www.facebook.com/groups/162591316887245/posts/1058954313917603/",
