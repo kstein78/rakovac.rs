@@ -3881,3 +3881,14 @@ card-winter-workshops:
   alt_cyr: "Цртежи отворене књиге, пахуље и маказа"
   alt_de: "Strichzeichnungen eines aufgeschlagenen Buches, einer Schneeflocke und einer Schere"
   alt_hu: "Vonalrajzok: nyitott könyv, hópehely és olló"
+card-power-cut:
+  src: "img/card-power-cut.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a power-line pylon, a lightning bolt and a clock"
+  temp: false
+  alt_ru: "Рисунки опоры линии электропередачи, молнии и часов"
+  alt_sr: "Crteži dalekovodnog stuba, munje i sata"
+  alt_cyr: "Цртежи далеководног стуба, муње и сата"
+  alt_de: "Strichzeichnungen eines Strommasts, eines Blitzes und einer Uhr"
+  alt_hu: "Vonalrajzok: távvezetékoszlop, villám és óra"
