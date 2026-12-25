@@ -1,6 +1,6 @@
 ---
 title: 'Rakovac bez struje u ponedeljak, 28. decembra, od 8 do 10 časova: Beočinski put i Stanka Paunovića Veljka'
-date: '2026-12-25T13:10:00+01:00'
+date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
 lead: 'Elektrodistribucija Srbije najavila je planirano isključenje struje u Rakovcu u ponedeljak, 28. decembra 2026, od 8 do 10 časova: na Beočinskom putu od Inventa do „Dumvova“, u ulici Stanka Paunovića Veljka i u firmama Invent, Lakobrija i Elpro.'

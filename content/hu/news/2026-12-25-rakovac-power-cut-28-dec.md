@@ -1,6 +1,6 @@
 ---
 title: 'Rakovac áram nélkül december 28-án, hétfőn 8 és 10 óra között: Beočinski put és Stanka Paunovića Veljka'
-date: '2026-12-25T13:10:00+01:00'
+date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
 lead: 'Az Elektrodistribucija Srbije tervezett áramszünetet jelentett be Rakovacon 2026. december 28-án, hétfőn 8 és 10 óra között: a Beočinski puton az Inventtől a „Dumvov”-ig, a Stanka Paunovića Veljka utcában, valamint az Invent, a Lakobrija és az Elpro cégeknél.'

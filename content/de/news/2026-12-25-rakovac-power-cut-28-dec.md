@@ -1,6 +1,6 @@
 ---
 title: 'Rakovac ohne Strom am Montag, 28. Dezember, 8–10 Uhr: Beočinski put und Stanka Paunovića Veljka'
-date: '2026-12-25T13:10:00+01:00'
+date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
 lead: 'Elektrodistribucija Srbije hat für Montag, 28. Dezember 2026, von 8 bis 10 Uhr eine geplante Stromabschaltung in Rakovac angekündigt: am Beočinski put von Invent bis „Dumvov“, in der Straße Stanka Paunovića Veljka und bei den Firmen Invent, Lakobrija und Elpro.'

@@ -1,6 +1,6 @@
 ---
 title: 'Rakovac without power on Monday, 28 December, 08:00–10:00: Beočinski put and Stanka Paunovića Veljka'
-date: '2026-12-25T13:10:00+01:00'
+date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
 lead: 'Elektrodistribucija Srbije has announced a planned power cut in Rakovac on Monday, 28 December 2026, from 08:00 to 10:00: on Beočinski put from Invent to “Dumvov”, in Stanka Paunovića Veljka street and at the firms Invent, Lakobrija and Elpro.'
