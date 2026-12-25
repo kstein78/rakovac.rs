@@ -3,16 +3,16 @@ title: 'Rakovac áram nélkül december 28-án, hétfőn 8 és 10 óra között:
 date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
-lead: 'Az Elektrodistribucija Srbije tervezett áramszünetet jelentett be Rakovacon 2026. december 28-án, hétfőn 8 és 10 óra között: a Beočinski puton az Inventtől a „Dumvov”-ig, a Stanka Paunovića Veljka utcában, valamint az Invent, a Lakobrija és az Elpro cégeknél.'
+lead: 'Az Elektrodistribucija Srbije tervezett áramszünetet jelentett be Rakovacon 2026. december 28-án, hétfőn 8 és 10 óra között: a Beočinski puton az Inventtől Dumbovóig, a Stanka Paunovića Veljka utcában, valamint az Invent, a Lakobrija és az Elpro cégeknél.'
 ---
 
 Az **Elektrodistribucija Srbije** tervezett kikapcsolásainak listája szerint (Újvidéki kirendeltség, Beočin község) **2026. december 28-án, hétfőn** **8 és 10 óra között** nem lesz áram Rakovac alábbi részein:
 
-- **Beočinski put**, az Inventtől a „Dumvov”-ig
+- **Beočinski put**, az Inventtől Dumbovóig
 - **Stanka Paunovića Veljka**
 - az **Invent**, a **Lakobrija** és az **Elpro** cég
 
-Az utcákat és a cégeket úgy közöljük, ahogy az Elektrodistribucija megadja.
+Az utcákat és a cégeket úgy közöljük, ahogy az Elektrodistribucija megadja. A listájában „Dumvov” szerepel: ez Dumbovo, a Rakovactól nyugatra, a Beočin felé vezető út mentén fekvő település.
 
 ## Hogyan készüljön fel
 

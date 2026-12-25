@@ -3,16 +3,16 @@ title: 'Rakovac ohne Strom am Montag, 28. Dezember, 8–10 Uhr: Beočinski put u
 date: '2026-12-25T14:41:00+01:00'
 feed: local
 cover: card-power-cut
-lead: 'Elektrodistribucija Srbije hat für Montag, 28. Dezember 2026, von 8 bis 10 Uhr eine geplante Stromabschaltung in Rakovac angekündigt: am Beočinski put von Invent bis „Dumvov“, in der Straße Stanka Paunovića Veljka und bei den Firmen Invent, Lakobrija und Elpro.'
+lead: 'Elektrodistribucija Srbije hat für Montag, 28. Dezember 2026, von 8 bis 10 Uhr eine geplante Stromabschaltung in Rakovac angekündigt: am Beočinski put von Invent bis Dumbovo, in der Straße Stanka Paunovića Veljka und bei den Firmen Invent, Lakobrija und Elpro.'
 ---
 
 Laut der Liste geplanter Abschaltungen von **Elektrodistribucija Srbije** (Zweigstelle Novi Sad, Gemeinde Beočin) gibt es am **Montag, 28. Dezember 2026**, von **8 bis 10 Uhr** in diesen Teilen von Rakovac keinen Strom:
 
-- **Beočinski put**, von Invent bis „Dumvov“
+- **Beočinski put**, von Invent bis Dumbovo
 - **Stanka Paunovića Veljka**
 - die Firmen **Invent**, **Lakobrija** und **Elpro**
 
-Straßen und Firmen sind so angegeben, wie Elektrodistribucija sie nennt.
+Straßen und Firmen sind so angegeben, wie Elektrodistribucija sie nennt. In ihrer Liste steht „Dumvov“: gemeint ist Dumbovo, der Weiler westlich von Rakovac an der Straße nach Beočin.
 
 ## So bereiten Sie sich vor
 
