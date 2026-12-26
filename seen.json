@@ -2569,6 +2569,23 @@
    "seen": "2026-12-25",
    "status": "done",
    "title": "Run 25 Dec 21:10–21:35 Belgrade (scheduled 21:09): nothing new to publish or propose; 1 skipped (KC Beočin: exhibition raised 86,570 RSD for Barič — past). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (25–28.12) live via Chrome no-store, last-modified 25.12 15:02 UTC (unchanged): only 28.12 Beočin row = Rakovac 08–10 (already published); no rows for Vajska/Bač villages (both alphabets, all columns). Meteoalarm (live): 25–26.12 Srem & Bačka green; 27.12 yellow (issued 25.12 11:31); 28–29.12 not issued. beocin.rs newest ?id=2583 (2584–2592 empty). beocinuzivo (WP API): nothing after 25.12 11:30. bac.rs: no new items (top = farmland lease, proposed 24.12). jkptvrdjavabac.rs newest 21.12 — water ban (7.12) not lifted. bacvesti newest 25.12 08:34 (Christmas greeting). transfuzija.rs Akcije na terenu: no Beočin/Bač. putevi-srbije (live to 25.12 21:05): nothing for our roads. 021.rs home: nothing (job ad in S. Kamenica, politics). WebSearch (Beočin/Rakovac, Vajska/Bač/Bođani, Provala, RHMZ): nothing new. FB (text only): JKP Beočin newest 21.12 Banoštor; РАКОВАЦ: political shares, firecrackers complaint (skipped); «моје село»: firecrackers (skipped), handmade ad, winter camp (published); Sve i svašta: ads/live sales; KC Beočin: 86,570 RSD exhibition result (skipped); TO Bač newest 17.12 (published); LAG newest 12.12. Not re-read: RHMZ upozorenja page and Danube (meteoalarm no orange), gspns, npfruskagora/enaplata, kcobeocin.rs, turizambac.rs."
+  },
+  {
+   "key": "fb:47046637665:2026-12-25-1807",
+   "site": "rakovac.rs",
+   "date": "2026-12-25",
+   "seen": "2026-12-26",
+   "status": "skipped",
+   "title": "Group РАКОВАЦ (admin post, 25.12 18:07): appeal to help a Rakovac neighbour in a difficult health situation, donations to a relative's private bank account",
+   "reason": "private persons by name, health details, money to a private account — not verifiable by an official source; mentioned to Konstantin in the run summary"
+  },
+  {
+   "key": "run:2026-12-26-0855",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-26",
+   "seen": "2026-12-26",
+   "status": "done",
+   "title": "Run 26 Dec 08:55–09:20 Belgrade (scheduled 08:09, fired 08:54): nothing new to publish or propose; 1 skipped (private fundraising appeal in РАКОВАЦ). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 live via Chrome no-store: still 25–28.12, last-modified 25.12 15:02 UTC (not updated; 29.12 not yet listed): only 28.12 Rakovac 08–10 (already published); no rows for Beočin otherwise or Vajska/Bač villages (both alphabets; 'Бач' hits = Bačka Topola only). Meteoalarm (live): 26.12 Srem & Bačka green; 27.12 yellow; 28.12 green; 29.12 not issued. beocin.rs newest ?id=2583. beocinuzivo (WP API): nothing after 25.12 11:30. bac.rs: no new items. jkptvrdjavabac.rs newest 21.12 — water ban (7.12) not lifted. bacvesti newest 25.12 08:34. transfuzija.rs Akcije na terenu: no Beočin/Bač (only Bačko Dobro Polje). putevi-srbije servisne informacije (to 26.12 08:00): nothing for our roads. 021.rs home: nothing for us. WebSearch (Beočin/Rakovac, Vajska/Bač/Bođani, Provala, RHMZ): nothing new. FB (text only): JKP Beočin newest 21.12; KC Beočin newest 25.12 18:57 (86,570 RSD, already skipped); РАКОВАЦ: political shares, firecrackers (skipped earlier), private fundraising appeal (skipped); «моје село»: political/Instagram shares, ads; Sve i svašta: ads; TO Bač newest 17.12; LAG newest 15.12. No top: true on any site. Open proposals unchanged: vajska Bač charity-days update (30.12), Bač farmland lease (to 12.01.2027)."
   }
  ]
 }
