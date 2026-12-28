@@ -2775,6 +2775,59 @@
    "seen": "2026-12-28",
    "status": "done",
    "title": "Run 28 Dec 12:10–12:45 Belgrade (scheduled 12:07, fired 12:09): nothing published, 1 proposed (rakovac.rs: police field training Brankovac/Crveni čot 28–31.12, draft/2026-12-28-police-training-brankovac), 3 skipped (JGSP director arrest; election results Beočin and Bač). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (28–31.12) live via Chrome no-store, last-modified 27.12 23:30 UTC (unchanged): 28.12 Rakovac 08–10 (published); 29.12 Čerević 08:30–09:30 (summary); 30.12, 31.12 empty; no rows for Vajska/Bač villages (both alphabets, incl. Оџаци). Meteoalarm live: 28–30.12 all green; 31.12 not published. beocin.rs newest ?id=2583 (2584–2592 empty). beocinuzivo WP API newest 28.12 12:10. bacvesti newest 28.12 09:28. bac.rs newest 24.12 (land lease, proposed). jkptvrdjavabac.rs newest 21.12. mup.gov.rs saopštenja (12–27.12): no training statement. FB text only: JKP Beočin newest 20/21.12; РАКОВАЦ / «моје село»: politics, food ad; Sve i svašta: ads; KC Beočin: winter camp day 1 (published). WebSearch (Rakovac/Beočin, Vajska/Bač/Bođani, Provala): nothing new. Not re-read this run (checked 08:10): transfuzija.rs, putevi-srbije, TO Bač, LAG, gspns, NP sites, RHMZ upozorenja/Danube (no orange on Meteoalarm); IN Medija, mitrovica.info not opened (fetch not permitted). Open proposals unchanged (no reply): vajska Bač charity-days update (29.12), Bač farmland lease (to 12.01.2027)."
+  },
+  {
+   "key": "https://www.facebook.com/profile.php?id=100095155881008#2026-12-28-water-fruskogorska",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "JKP Beočin (FB, 28.12, ~13:30): water interruption in Fruškogorska street, Beočin (valve replacement), until about 14:00",
+   "reason": "Beočin town, not Rakovac; already over at the time of the run (seen ~18:45)"
+  },
+  {
+   "key": "https://www.beocin.rs/sr/?id=2584",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "Municipality of Beočin: New Year packets for 400+ children in PU «Ljuba Stanković» kindergartens (Rakovac, Beočin selo, Beočin, Čerević, Banoštor, Susek, Lug); also beocinuzivo 28.12 13:38, nsuzivo",
+   "reason": "report on a past event"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/penzioneri-iz-beocina-donirali-pakete-za-baric/",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "Beočin pensioners donated packages worth 108,226.80 RSD for Barič via Red Cross Beočin",
+   "reason": "report on a past collection"
+  },
+  {
+   "key": "https://www.facebook.com/turistickaorganizacija.opstinebac/posts/pfbid0Ns4TfVSy4nCabKXvJU8DA4dQFyygcL8REPjiBhkYsA6oxKrKGYcFdzTJFWQfpMBMl",
+   "site": "vajska.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "TO Bač (FB, 28.12) reminder: «Novogodišnje zagrevanje» Tue 29 Dec 16:00, Gradski trg Bač; bazaar, humanitarian stalls, children's programme; play «Dudovo moje, Dudovo» (KUD «Mladost» Bač) 16:00 Plava sala, voluntary donation for Barič",
+   "reason": "matches already published vajska.rs news of 17.12 (date, time, place, play); does NOT mention KUD «Prva iskra» or the 30 Dec «Bački» concert, so the open draft draft/2026-12-23-bac-charity-days-update is still single-source"
+  },
+  {
+   "key": "https://www.021.rs/info/vojvodina/465541/video-zapalili-pirotehniku-u-opstini-becej-tokom-dodele-sportskih-priznanja",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "021.rs: pyrotechnics lit during sports awards in the municipality building",
+   "reason": "Bečej, not Beočin (search snippet misspelled)"
+  },
+  {
+   "key": "run:2026-12-28-1838",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "done",
+   "title": "Run 28 Dec 18:38–18:50 Belgrade (scheduled 17:07, fired 18:38): nothing new to publish or propose; 5 skipped (JKP Beočin water Fruškogorska 28.12 — past, Beočin town; kindergarten packets — past; pensioners' donation 108,226.80 RSD — past; TO Bač reminder for 29.12 — matches published news, no confirmation of the open update draft; 021 pyrotechnics — Bečej). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (28–31.12) live via Chrome no-store, last-modified 28.12 13:16 UTC: 28.12 Rakovac 08–10 (published, past); 29.12 Čerević 08:30–09:30 (summary); 30.12, 31.12 nothing for our villages; no rows for Vajska/Bač villages (both alphabets, incl. Оџаци). Meteoalarm live: 28–30.12 all regions green (issued 28.12 12:16); 31.12 not published. beocin.rs newest ?id=2584 (kindergarten packets; 2585–2592 empty). beocinuzivo WP API newest 28.12 14:29. bacvesti newest 28.12 09:28 (known). bac.rs: nothing new. jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). transfuzija.rs field actions: none for Beočin/Bač. putevi-srbije stanje (28–30.12): nothing for Rakovac/Beočin/Kamenica/Irig/Bač. FB (text only): JKP Beočin new post (above); РАКОВАЦ / «моје село»: politics (election, nova.rs video), a question, link share; Sve i svašta: ads, private complaint about firecrackers sold to minors; KC Beočin: winter camp day 1 (known); TO Bač: reminder (above); LAG newest 15.12. WebSearch (Rakovac/Beočin, Vajska/Bač/Bođani, Provala, Bač 30.12 concert): nothing new. Not re-read: gspns, NP sites, kcobeocin.rs, turizambac.rs, RHMZ upozorenja/Danube (no orange on Meteoalarm). Open proposal unchanged (no reply): vajska Bač charity-days update (29.12 play / 30.12 20:00 concert — goes stale after 30.12)."
   }
  ]
 }
