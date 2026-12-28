@@ -2390,10 +2390,12 @@
    "site": "vajska.rs",
    "date": "2026-12-24",
    "seen": "2026-12-24",
-   "status": "proposed",
+   "status": "published",
    "draft": "draft/2026-12-24-bac-state-land-lease",
    "title": "Municipality of Bač: call to lease state-owned farmland, 1st round of public bidding; online applications via UPZ until Tue 12 Jan 2027 15:00, ranking list Mon 18 Jan 2027 08:00; help 021/6070-075, office 213",
-   "reason": "single verified source (bac.rs, og:updated 24.12 13:52 UTC); UPZ PDF (upz.minpolj.gov.rs/.../Bac-oglas-1-krug-2026.pdf) not readable (WebFetch PROVENANCE_REQUIRED, shell proxy 403, Chrome PDF viewer no text); KO Vajska plots not verified; no sums in text"
+   "reason": "single verified source (bac.rs, og:updated 24.12 13:52 UTC); UPZ PDF (upz.minpolj.gov.rs/.../Bac-oglas-1-krug-2026.pdf) not readable (WebFetch PROVENANCE_REQUIRED, shell proxy 403, Chrome PDF viewer no text); KO Vajska plots not verified; no sums in text | Konstantin 28.12: «по Вайске публикуем аренду земли»; facts re-checked on bac.rs 28.12 12:40 (12.01.2027 15:00, 18.01.2027 08:00, 021/6070-075, office 213); date set to 28.12 12:30",
+   "url": "https://vajska.rs/ru/news/2026-12-24-bac-state-land-lease/",
+   "published": "2026-12-28"
   },
   {
    "key": "https://www.beocin.rs/sr/?id=2582",
@@ -2729,7 +2731,7 @@
    "site": "rakovac.rs",
    "date": "2026-12-28",
    "seen": "2026-12-28",
-   "status": "proposed",
+   "status": "declined",
    "draft": "draft/2026-12-28-police-training-brankovac",
    "title": "Police field training (Centar za osnovnu policijsku obuku, 62nd class) in NP Fruška Gora around Brankovac and Crveni čot, Mon 28 – Thu 31 Dec 2026, blank ammunition, shots may be heard; no closures announced",
    "sources": [
@@ -2737,7 +2739,7 @@
     "https://www.021.rs/novi-sad/vesti/465418/obuka-polaznika-policijske-skole-od-28-decembra-na-fruskoj-gori-koristice-oruzje-sa-manevarskom-municijom",
     "https://beocinuzivo.rs/servisne-informacije/policijska-obuka-na-brankovcu-i-crvenom-cotu/"
    ],
-   "reason": "official PU Novi Sad statement not found on mup.gov.rs (saopštenja 12–27.12 checked) — only media (Tanjug 21.12, 021.rs 28.12, Beočin Uživo 28.12) quoting the police; daily hours 08–16 only via IN Medija (unread) — left out"
+   "reason": "official PU Novi Sad statement not found on mup.gov.rs (saopštenja 12–27.12 checked) — only media (Tanjug 21.12, 021.rs 28.12, Beočin Uživo 28.12) quoting the police; daily hours 08–16 only via IN Medija (unread) — left out | Konstantin 28.12: «Учения не публикуем»"
   },
   {
    "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/uhapsen-direktor-jgsp-novi-sad-milan-",
