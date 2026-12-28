@@ -2723,6 +2723,56 @@
    "seen": "2026-12-28",
    "status": "done",
    "title": "Run 28 Dec 08:10–08:20 Belgrade (scheduled 08:07, fired 08:09): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (28–31.12) live via Chrome no-store, last-modified 27.12 23:30 UTC: 28.12 Rakovac 08–10 (already published, unchanged); 29.12 Čerević 08:30–09:30 (summary); 30.12 and 31.12 empty lists; no rows for Vajska/Bač villages (both alphabets, incl. Оџаци). Meteoalarm (live): 28, 29, 30.12 all regions green; 31.12 not yet published. beocin.rs newest ?id=2583 (2584–2592 empty). beocinuzivo WP API newest 27.12 21:35 (turnout — politics, not covered). bacvesti newest 27.12 11:38 (known). bac.rs newest 24.12 land lease (proposed). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). transfuzija.rs field actions: none for Beočin/Bač. putevi-srbije stanje 27–28.12: nothing for Rakovac/Beočin/Kamenica/Irig/Bač. FB (text only): JKP Beočin newest 20/21.12 (Banoštor, known); РАКОВАЦ newest 2 days (private appeal — skipped earlier; RERI repost about a Zaječar/Bor court ruling — not local; political post); «моје село»: election/political posts and nova.rs video (politics), food ad, 26.12 power-cut repost (published); Sve i svašta: ads only (shoes, dryer, van transport, clothes live, Zlatibor apartment, election call); KC Beočin newest 27.12 «Сутра у 11» = winter camp poster (published); TO Bač newest 17.12; LAG newest 15.12. WebSearch (Rakovac/Beočin, Vajska/Bač/Bođani, Provala, Danube/RHMZ, NP Fruška gora fees, GSP 77/78): nothing new. No second source found for open proposals. Open proposals unchanged (no reply): vajska Bač charity-days update (play Tue 29.12 16:00 — goes stale after 30.12), Bač farmland lease (to 12.01.2027). Not re-read: gspns.co.rs, npfruskagora/enaplata sites (search only), 021.rs home, kcobeocin.rs, turizambac.rs, RHMZ upozorenja/Danube (no orange on Meteoalarm)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/policijska-obuka-na-brankovcu-i-crvenom-cotu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "proposed",
+   "draft": "draft/2026-12-28-police-training-brankovac",
+   "title": "Police field training (Centar za osnovnu policijsku obuku, 62nd class) in NP Fruška Gora around Brankovac and Crveni čot, Mon 28 – Thu 31 Dec 2026, blank ammunition, shots may be heard; no closures announced",
+   "sources": [
+    "https://www.tanjug.rs/srbija/drustvo/308215/u-sremskoj-kamenici-od-28-do-31-decembra-terenska-obuka/vest",
+    "https://www.021.rs/novi-sad/vesti/465418/obuka-polaznika-policijske-skole-od-28-decembra-na-fruskoj-gori-koristice-oruzje-sa-manevarskom-municijom",
+    "https://beocinuzivo.rs/servisne-informacije/policijska-obuka-na-brankovcu-i-crvenom-cotu/"
+   ],
+   "reason": "official PU Novi Sad statement not found on mup.gov.rs (saopštenja 12–27.12 checked) — only media (Tanjug 21.12, 021.rs 28.12, Beočin Uživo 28.12) quoting the police; daily hours 08–16 only via IN Medija (unread) — left out"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/uhapsen-direktor-jgsp-novi-sad-milan-",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "JGSP «Novi Sad» director arrested (beocinuzivo/021, 28.12)",
+   "reason": "crime/politics, no change to bus lines 77/78"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/saicic-prvi-na-svih-16-birackih-mesta-u-opstini-beoc",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "Election results Beočin municipality (beocinuzivo 28.12); also turnout 30.05% 27.12 20:00",
+   "reason": "election topic — politics, not covered"
+  },
+  {
+   "key": "bacvesti:2026-12-28:election-results",
+   "site": "vajska.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "skipped",
+   "title": "How Bač municipality voted — highest turnout Bačko Novo Selo, lowest Bođani (bacvesti 28.12)",
+   "reason": "election topic — politics, not covered"
+  },
+  {
+   "key": "run:2026-12-28-1210",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-28",
+   "seen": "2026-12-28",
+   "status": "done",
+   "title": "Run 28 Dec 12:10–12:45 Belgrade (scheduled 12:07, fired 12:09): nothing published, 1 proposed (rakovac.rs: police field training Brankovac/Crveni čot 28–31.12, draft/2026-12-28-police-training-brankovac), 3 skipped (JGSP director arrest; election results Beočin and Bač). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (28–31.12) live via Chrome no-store, last-modified 27.12 23:30 UTC (unchanged): 28.12 Rakovac 08–10 (published); 29.12 Čerević 08:30–09:30 (summary); 30.12, 31.12 empty; no rows for Vajska/Bač villages (both alphabets, incl. Оџаци). Meteoalarm live: 28–30.12 all green; 31.12 not published. beocin.rs newest ?id=2583 (2584–2592 empty). beocinuzivo WP API newest 28.12 12:10. bacvesti newest 28.12 09:28. bac.rs newest 24.12 (land lease, proposed). jkptvrdjavabac.rs newest 21.12. mup.gov.rs saopštenja (12–27.12): no training statement. FB text only: JKP Beočin newest 20/21.12; РАКОВАЦ / «моје село»: politics, food ad; Sve i svašta: ads; KC Beočin: winter camp day 1 (published). WebSearch (Rakovac/Beočin, Vajska/Bač/Bođani, Provala): nothing new. Not re-read this run (checked 08:10): transfuzija.rs, putevi-srbije, TO Bač, LAG, gspns, NP sites, RHMZ upozorenja/Danube (no orange on Meteoalarm); IN Medija, mitrovica.info not opened (fetch not permitted). Open proposals unchanged (no reply): vajska Bač charity-days update (29.12), Bač farmland lease (to 12.01.2027)."
   }
  ]
 }
