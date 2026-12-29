@@ -2905,6 +2905,41 @@
    "seen": "2026-12-29",
    "status": "done",
    "title": "Run 29 Dec 11:28–12:05 Belgrade (scheduled 08:07, fired 11:27): 1 published (rakovac.rs: New Year buses, 2026-12-29-new-year-buses; JGSP + Beočin Uživo), 0 proposed, 4 skipped (Dom zdravlja director competition; Bač volleyball; private fundraising appeal in «моје село»). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (29.12–01.01) live via Chrome no-store, last-modified 28.12 23:30 UTC: 29.12 Čerević 08:30–09:30 (summary, known); 30.12–01.01 nothing for our villages (both alphabets incl. Оџаци; Subotica 'Бачки Виногради' false hit). Meteoalarm live: 29, 30, 31.12 all regions green; 01.01 not issued. beocin.rs newest ?id=2584 (2585–2588 empty). beocinuzivo WP API newest 29.12 11:15. bacvesti newest 29.12 09:08 (sport). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). gspns.rs aktuelno + intercity timetable read. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ: share of Dom zdravlja article, politics/humour; «моје село»: politics, fundraising appeal (skipped); Sve i svašta: ads; KC Beočin: winter camp (published); TO Bač: Novogodišnje zagrevanje (known). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala): nothing new. Not re-read: transfuzija.rs, putevi-srbije, LAG, NP sites, kcobeocin.rs, turizambac.rs, RHMZ upozorenja/Danube (no orange on Meteoalarm). Open proposal unchanged (no reply): vajska Bač charity-days update (30.12 20:00 concert — goes stale after 30.12)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/besplatno-parkiranje-u-novom-sadu-pijace-januar-2027/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2026-12-29",
+   "status": "skipped",
+   "title": "Free parking in Novi Sad on 1, 2 and 7 January (beocinuzivo 29.12 12:00)",
+   "reason": "Novi Sad parking, not Rakovac/Beočin"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/baka-mrazica-u-banostoru-paketici-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "skipped",
+   "title": "«Baka Mrazica» handed out New Year packets in Banoštor",
+   "reason": "report on a past event, Banoštor"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/tomislav-kovacic-paketici-crveni-krst-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "skipped",
+   "title": "Private donor helped Red Cross Beočin give packets to more children",
+   "reason": "report on a past donation; private person by name"
+  },
+  {
+   "key": "run:2026-12-29-1210",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "done",
+   "title": "Run 29 Dec 12:10–12:35 Belgrade (scheduled 12:07, fired 12:09, right after the 11:28–12:05 run): nothing new to publish or propose; 3 skipped (beocinuzivo 29.12: Novi Sad free parking; Banoštor packets — past; private donor packets — past). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (29.12–01.01) live via Chrome no-store, last-modified 28.12 23:30 UTC (unchanged): 29.12 Čerević 08:30–09:30 (summary, known); 30.12–01.01 nothing for our villages (both alphabets incl. Оџаци). Meteoalarm live: 29, 30, 31.12 all regions green; 01.01 not issued. beocin.rs newest ?id=2584 (2585–2589 empty). beocinuzivo WP API newest 29.12 12:00. bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). transfuzija.rs akcije na terenu (to 30.12): none in Beočin/Bač municipalities. putevi-srbije.rs: page froze in Chrome (renderer timeout) — NOT read. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ and «моје село»: politics/humour shares; Sve i svašta: ads; KC Beočin: winter camp (published); TO Bač: Novogodišnje zagrevanje / tourism fair (known). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala): nothing new. Not re-read: LAG, NP sites, kcobeocin.rs, turizambac.rs, gspns (read 11:30), RHMZ upozorenja/Danube (no orange on Meteoalarm). Open proposal unchanged (no reply): vajska Bač charity-days update (30.12 20:00 concert — goes stale after 30.12)."
   }
  ]
 }
