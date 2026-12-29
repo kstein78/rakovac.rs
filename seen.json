@@ -2940,6 +2940,32 @@
    "seen": "2026-12-29",
    "status": "done",
    "title": "Run 29 Dec 12:10–12:35 Belgrade (scheduled 12:07, fired 12:09, right after the 11:28–12:05 run): nothing new to publish or propose; 3 skipped (beocinuzivo 29.12: Novi Sad free parking; Banoštor packets — past; private donor packets — past). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (29.12–01.01) live via Chrome no-store, last-modified 28.12 23:30 UTC (unchanged): 29.12 Čerević 08:30–09:30 (summary, known); 30.12–01.01 nothing for our villages (both alphabets incl. Оџаци). Meteoalarm live: 29, 30, 31.12 all regions green; 01.01 not issued. beocin.rs newest ?id=2584 (2585–2589 empty). beocinuzivo WP API newest 29.12 12:00. bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). transfuzija.rs akcije na terenu (to 30.12): none in Beočin/Bač municipalities. putevi-srbije.rs: page froze in Chrome (renderer timeout) — NOT read. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ and «моје село»: politics/humour shares; Sve i svašta: ads; KC Beočin: winter camp (published); TO Bač: Novogodišnje zagrevanje / tourism fair (known). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala): nothing new. Not re-read: LAG, NP sites, kcobeocin.rs, turizambac.rs, gspns (read 11:30), RHMZ upozorenja/Danube (no orange on Meteoalarm). Open proposal unchanged (no reply): vajska Bač charity-days update (30.12 20:00 concert — goes stale after 30.12)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pomoc-za-baric-isplata-242840-dinara/",
+   "site": "rakovac.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "skipped",
+   "title": "Red Cross of Serbia starts paying 242,840 RSD per damaged household in Barič, Mala Moštanica, Mislođin (beocinuzivo 29.12 12:30)",
+   "reason": "concerns households in Barič area (Obrenovac), not Rakovac/Beočin residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/rezultati-izbora-u-beocinu-i-srbiji-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "skipped",
+   "title": "Election results in Beočin vs Serbia (beocinuzivo 29.12 12:15)",
+   "reason": "election topic — politics, not covered"
+  },
+  {
+   "key": "run:2026-12-29-1710",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-29",
+   "status": "done",
+   "title": "Run 29 Dec 17:10–17:30 Belgrade (scheduled 17:07, fired 17:09): nothing new to publish or propose; 2 skipped (beocinuzivo 29.12: Barič payments — not our area; election results — politics). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (29.12–01.01) live via Chrome no-store, last-modified 29.12 13:12 UTC: 29.12 Čerević 08:30–09:30 (summary, known); 30.12–01.01 nothing for our villages (both alphabets incl. Оџаци). Meteoalarm live: 29, 30, 31.12 all regions green (level 1); 01.01 not issued. beocin.rs newest ?id=2584 (2585–2590 empty). beocinuzivo WP API newest 29.12 12:30. bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs WP API newest 21.12 (water ban 7.12 not lifted). transfuzija.rs home: no Beočin/Bač; akcije-na-terenu page shows no schedule list. putevi-srbije.rs (Stanje, 29.12): no Rakovac/Beočin/Kamenica/Irig/Bač. npfruskagora.co.rs newest 09.09 (nothing new). gspns.rs/aktuelno newest 28.12 holiday timetable (published). FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ and «моје село»: politics/humour, known appeal; Sve i svašta: ads; KC Beočin: winter camp day 2 (published); TO Bač: Novogodišnje zagrevanje / tourism fair (known). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala): nothing new. Not re-read: LAG, enaplata, kcobeocin.rs, turizambac.rs, RHMZ upozorenja/Danube (no orange on Meteoalarm). Open proposal unchanged (no reply): vajska Bač charity-days update (30.12 20:00 concert — goes stale after 30.12)."
   }
  ]
 }
