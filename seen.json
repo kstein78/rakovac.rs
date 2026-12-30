@@ -3006,6 +3006,109 @@
    "seen": "2026-12-30",
    "status": "done",
    "title": "Run 30 Dec 12:10–12:40 Belgrade (scheduled 12:07, fired 12:09): 1 published (rakovac.rs: Dom zdravlja Beočin holiday hours, 2026-12-30-health-centre-holidays; Build and deploy success build/pages/live; checked en/sr/cyr/ru/de/hu + home). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 29.12 23:30 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци). Meteoalarm 30.12 (issued 10:36) and 31.12: yellow only JI/JZ/KM, Bačka & Srem green; 01.01 all green; 02.01 not issued. beocinuzivo newest 30.12 11:56 (DZ hours — published). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). beocin.rs newest ?id=2584 (2585–2590 empty). gspns.rs/aktuelno newest 28.12 (published). putevi-srbije Stanje: only 23.10 Irig–Rakovac corridor item (known). transfuzija.rs home: no Beočin/Bač. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ, «моје село»: politics/humour; Sve i svašta: ads; KC Beočin: winter camp (known); TO Bač: Novogodišnje zagrevanje (known); LAG: Barič donation (known). WebSearch (Beočin, Bač/Vajska, Rakovac, Provala): nothing new. Not re-read: enaplata, npfruskagora, kcobeocin.rs, turizambac.rs, RHMZ Danube. Open proposal unchanged (no reply): vajska draft/2026-12-23-bac-charity-days-update (30.12 20:00 concert — stale after tonight)."
+  },
+  {
+   "key": "https://jkptvrdjavabac.rs/neradni-dani-za-vreme-novogodisnjih-i-bozicnih-praznika-jkp-tvrdjava-bac/",
+   "site": "vajska.rs",
+   "date": "2027-01-01",
+   "seen": "2026-12-30",
+   "status": "proposed",
+   "draft": "draft/2026-12-30-jkp-tvrdjava-holidays",
+   "title": "JKP «Tvrđava» Bač closed 1, 6, 7 Jan 2027 — no rubbish collection by schedule those days; cash desk 31.12 until 10:30, other departments until 12:00 (two JKP posts 30.12 12:35 and 12:22)",
+   "sources": [
+    "https://jkptvrdjavabac.rs/neradni-dani-za-vreme-novogodisnjih-i-bozicnih-praznika-jkp-tvrdjava-bac/",
+    "https://jkptvrdjavabac.rs/obavestenje-o-radnom-vremenu-31-12-2026-godine/"
+   ],
+   "reason": "one source (official JKP site only; nothing on bacvesti/bac.rs yet); asked Kosta which weekday rubbish is collected in Vajska. Card card-tvrdjava-holidays (new glyph wastebin). Commit 9965137."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/skuplje-grejanje-novi-sad-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "JP «Toplana» Beočin requested +15% heating price (NO decision 624/2026, pricelist 625/2026 of 21.12; ~20.09 RSD/m² incl. VAT); Novi Sad +7.11% from 1.1",
+   "reason": "only a request, no consent of Opštinsko veće and no date yet; Beočin town district heating; Rakovac not mentioned — watch for decision in Službeni list"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/zahtev-za-penziju-31-decembar-2026/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "PIO: pension under 2026 conditions — employment must end by 30.12, application by 31.12; PIO office Beočin Svetosavska bb",
+   "reason": "national PIO deadline, narrow audience, expires tomorrow"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/bez-petardi-i-vatrometa-batut/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "Batut appeal: holidays without firecrackers",
+   "reason": "national appeal, no local decision in Beočin (article says so)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/srdanovic-najavio-proveru-konkursa-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "Provincial official announces check of competitions, Beočin on list",
+   "reason": "politics"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pritvor-do-30-dana-milan-balac/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "JGSP director custody 30 days",
+   "reason": "crime chronicle, no change to buses"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pomoc-nikolini-radicic/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "Humanitarian SMS appeal for a child (also reposted in FB group РАКОВАЦ 30.12 13:15)",
+   "reason": "private person (minor), health"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pomoc-lavu-petrovicu/",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "Red Cross Beočin appeal for help to a private person",
+   "reason": "private person, health"
+  },
+  {
+   "key": "https://kcobeocin.rs/vesti/240/digitalna-biblioteka-po-meri",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "KC Beočin: «Digitalna biblioteka po meri» — local heritage collection digitized, 636 scans (87 invitations, 175 posters, 139 periodicals, 17 awards, 45 leaflets, 173 photos), Provincial culture grant",
+   "reason": "project report, no public online access announced; of interest for the Rakovac history project (told Kosta)"
+  },
+  {
+   "key": "fb:162591316887245:2026-12-30:fish-ad",
+   "site": "rakovac.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "«Раковац – моје село» 30.12: smoked fish orders for Badnji dan",
+   "reason": "advertisement"
+  },
+  {
+   "key": "run:2026-12-30-1714",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "done",
+   "title": "Run 30 Dec 17:14–17:50 Belgrade (scheduled 17:07, fired 17:14): nothing published, 1 proposed (vajska.rs: JKP Tvrđava holidays 1/6/7 Jan + 31.12 hours, draft/2026-12-30-jkp-tvrdjava-holidays). Push dry-run OK. Chrome CONNECTED (dropped once ~5 min, reconnected). ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 30.12 13:21 UTC: no rows for our villages (both alphabets incl. Оџаци). Meteoalarm 30.12, 31.12: yellow only JI/JZ/KM, Bačka & Srem green; 01.01 all green; 02.01 not issued. beocinuzivo WP API newest 30.12 13:51 (7 new — all skipped). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs: 2 new 30.12 (proposed); water ban 7.12 not lifted. beocin.rs newest ?id=2584 (2585–2591 empty). gspns.rs/aktuelno newest 28.12 (published). FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ: child appeal repost, politics; «моје село»: fish ad, DZ hours (published), politics; Sve i svašta: ads, DZ hours; KC Beočin: winter camp day 3, digital library (skipped); TO Bač newest 17.12; LAG newest 15.12. WebSearch (Beočin/Rakovac, Vajska/Bač, Provala): nothing new. NOT opened: putevi-srbije (navigation did not finish), transfuzija.rs, enaplata, npfruskagora, turizambac.rs, RHMZ Danube; WebFetch of beocinuzivo pages refused (permission not answered) — read via Chrome instead. Open proposal draft/2026-12-23-bac-charity-days-update (30.12 20:00 concert) goes stale tonight — no reply."
   }
  ]
 }
