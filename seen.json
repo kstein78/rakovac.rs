@@ -2982,6 +2982,30 @@
    "seen": "2026-12-30",
    "status": "done",
    "title": "Run 30 Dec 08:10–08:35 Belgrade (scheduled 08:07, fired 08:09): nothing new to publish or propose. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 29.12 23:30 UTC: no rows for our villages (both alphabets incl. Оџаци); 30.12 only Novi Sad, Sr. Karlovci, Kikinda; 31.12–02.01 empty. Meteoalarm 30.12–01.01 all regions green (level 1); 02.01 not issued yet. beocin.rs newest ?id=2584 (2585–2588 empty template). beocinuzivo WP API newest 29.12 12:30 (known). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs WP newest 21.12 (water ban 7.12 not lifted). gspns.rs/aktuelno newest 28.12 (published). putevi-srbije Stanje: nothing new for Rakovac/Beočin/Kamenica/Irig/Bač/Vajska (only 22.10 Irig–Rakovac corridor item, Bogojevo bridge restriction). transfuzija.rs home: no Beočin/Bač. FB (text only): JKP Beočin newest 28.12 Fruškogorska (known); РАКОВАЦ: politics; «моје село»: election repost (known), politics/humour; Sve i svašta: ads; KC Beočin: winter camp day 2 (known theme); TO Bač: Novogodišnje zagrevanje / tourism fair (known); LAG FGD: newest 15.12/12.12 (known). WebSearch (Rakovac/Beočin, Vajska/Bač, Provala, 021/rtv/nsuzivo Beočin): nothing new (021 vote-buying tip — politics). Not re-read: enaplata, npfruskagora, kcobeocin.rs, turizambac.rs, RHMZ Danube. Open proposal unchanged (no reply): vajska Bač charity-days update draft/2026-12-23-bac-charity-days-update (30.12 20:00 concert — stale after tonight)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/radno-vreme-doma-zdravlja-beocin-praznici/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2026-12-30",
+   "status": "published",
+   "title": "Dom zdravlja «Dr Dušan Savić Doda» Beočin holiday hours: 1.1 and 7.1 emergency only 24h (064 641 98 55); 2.1 GP 08–12 (+064 641 98 56); 6.1 GP, paediatrics, lab 08–12; field clinics closed during holidays",
+   "url": "https://rakovac.rs/ru/news/2026-12-30-health-centre-holidays/",
+   "draft": "draft/2026-12-30-health-centre-holiday-hours",
+   "sources": [
+    "https://www.facebook.com/share/p/19KF3VtAXv/ (Dom zdravlja Beočin FB profile id 61572016280211, post 30.12 ~08:46 Belgrade — official)",
+    "https://beocinuzivo.rs/servisne-informacije/radno-vreme-doma-zdravlja-beocin-praznici/ (media, 30.12 11:56, quotes DZ in full)",
+    "https://dzbeocin.rs/?p=266 (booking number 064 6419856, 10.12)"
+   ],
+   "reason": "auto-published: official (DZ own FB) + media, all facts match; Rakovac ambulanta not named (Kosta: none exists)"
+  },
+  {
+   "key": "run:2026-12-30-1210",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "done",
+   "title": "Run 30 Dec 12:10–12:40 Belgrade (scheduled 12:07, fired 12:09): 1 published (rakovac.rs: Dom zdravlja Beočin holiday hours, 2026-12-30-health-centre-holidays; Build and deploy success build/pages/live; checked en/sr/cyr/ru/de/hu + home). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 29.12 23:30 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци). Meteoalarm 30.12 (issued 10:36) and 31.12: yellow only JI/JZ/KM, Bačka & Srem green; 01.01 all green; 02.01 not issued. beocinuzivo newest 30.12 11:56 (DZ hours — published). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 21.12 (water ban 7.12 not lifted). beocin.rs newest ?id=2584 (2585–2590 empty). gspns.rs/aktuelno newest 28.12 (published). putevi-srbije Stanje: only 23.10 Irig–Rakovac corridor item (known). transfuzija.rs home: no Beočin/Bač. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ, «моје село»: politics/humour; Sve i svašta: ads; KC Beočin: winter camp (known); TO Bač: Novogodišnje zagrevanje (known); LAG: Barič donation (known). WebSearch (Beočin, Bač/Vajska, Rakovac, Provala): nothing new. Not re-read: enaplata, npfruskagora, kcobeocin.rs, turizambac.rs, RHMZ Danube. Open proposal unchanged (no reply): vajska draft/2026-12-23-bac-charity-days-update (30.12 20:00 concert — stale after tonight)."
   }
  ]
 }
