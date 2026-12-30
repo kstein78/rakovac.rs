@@ -3109,6 +3109,23 @@
    "seen": "2026-12-30",
    "status": "done",
    "title": "Run 30 Dec 17:14–17:50 Belgrade (scheduled 17:07, fired 17:14): nothing published, 1 proposed (vajska.rs: JKP Tvrđava holidays 1/6/7 Jan + 31.12 hours, draft/2026-12-30-jkp-tvrdjava-holidays). Push dry-run OK. Chrome CONNECTED (dropped once ~5 min, reconnected). ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 30.12 13:21 UTC: no rows for our villages (both alphabets incl. Оџаци). Meteoalarm 30.12, 31.12: yellow only JI/JZ/KM, Bačka & Srem green; 01.01 all green; 02.01 not issued. beocinuzivo WP API newest 30.12 13:51 (7 new — all skipped). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs: 2 new 30.12 (proposed); water ban 7.12 not lifted. beocin.rs newest ?id=2584 (2585–2591 empty). gspns.rs/aktuelno newest 28.12 (published). FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ: child appeal repost, politics; «моје село»: fish ad, DZ hours (published), politics; Sve i svašta: ads, DZ hours; KC Beočin: winter camp day 3, digital library (skipped); TO Bač newest 17.12; LAG newest 15.12. WebSearch (Beočin/Rakovac, Vajska/Bač, Provala): nothing new. NOT opened: putevi-srbije (navigation did not finish), transfuzija.rs, enaplata, npfruskagora, turizambac.rs, RHMZ Danube; WebFetch of beocinuzivo pages refused (permission not answered) — read via Chrome instead. Open proposal draft/2026-12-23-bac-charity-days-update (30.12 20:00 concert) goes stale tonight — no reply."
+  },
+  {
+   "key": "https://npfruskagora.co.rs/#oglas-prodaja-vozila-2026-12-18",
+   "site": "rakovac.rs",
+   "date": "2026-12-18",
+   "seen": "2026-12-30",
+   "status": "skipped",
+   "title": "NP Fruška gora: sale of used motor vehicles by written bids (decision of acting director 18.12.2026)",
+   "reason": "sale notice / advertisement, no effect on residents"
+  },
+  {
+   "key": "run:2026-12-30-2110",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-30",
+   "seen": "2026-12-30",
+   "status": "done",
+   "title": "Run 30 Dec 21:10–21:35 Belgrade (scheduled 21:07, fired 21:09): nothing new to publish or propose; 1 skipped (NP Fruška gora used-vehicle sale). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (30.12–02.01) via Chrome no-store, last-modified 30.12 13:21 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци); 31.12 only Ruma; 01.01, 02.01 empty. Meteoalarm 30.12, 31.12: yellow only JI/JZ/KM, Bačka & Srem green; 01.01 all green; 02.01 not issued. RHMZ Danube forecast 30.12–03.01: Bogojevo 249–280 cm, Bačka Palanka 218–275, Novi Sad 202–258 (regular defence 600/530/450) — no flood risk. beocinuzivo WP API newest 30.12 13:51 (known). bacvesti newest 29.12 09:08 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed); water ban 7.12 not lifted. beocin.rs newest ?id=2584 (2585–2593 empty). gspns.rs/aktuelno newest 28.12 (published). npfruskagora: vehicle sale (skipped). transfuzija.rs home: no Beočin/Bač. FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ: politics; «моје село»: DZ hours (published), private appeals (skipped earlier), politics; Sve i svašta: ads; KC Beočin: winter camp day 3 (known); TO Bač: Novogodišnje zagrevanje (known); LAG: Barič donation (known). WebSearch (Beočin, Bač/Vajska, Provala, Rakovac/NP, 021/rtv/nsuzivo, Danube): nothing new (old 021 items 431775, 434084 — months old). NOT opened: putevi-srbije (navigation did not finish), enaplata, kcobeocin.rs, turizambac.rs. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — still one source (nothing on bacvesti/bac.rs/TO Bač); 31.12 hours relevant only until tomorrow noon."
   }
  ]
 }
