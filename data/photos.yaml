@@ -3892,3 +3892,14 @@ card-power-cut:
   alt_cyr: "Цртежи далеководног стуба, муње и сата"
   alt_de: "Strichzeichnungen eines Strommasts, eines Blitzes und einer Uhr"
   alt_hu: "Vonalrajzok: távvezetékoszlop, villám és óra"
+card-health-holidays:
+  src: "img/card-health-holidays.jpg"
+  author: "rakovac.rs"
+  license: "illustration, © rakovac.rs"
+  alt: "Line drawings of a snowflake, a medical cross and a clock"
+  temp: false
+  alt_ru: "Рисунки снежинки, медицинского креста и часов"
+  alt_sr: "Crteži snežne pahulje, medicinskog krsta i sata"
+  alt_cyr: "Цртежи снежне пахуље, медицинског крста и сата"
+  alt_de: "Strichzeichnungen einer Schneeflocke, eines medizinischen Kreuzes und einer Uhr"
+  alt_hu: "Vonalrajzok: hópehely, orvosi kereszt és óra"

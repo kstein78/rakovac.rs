@@ -63,6 +63,7 @@ EXTRA = {
  'bolt': ["M37 6 L16 36 H30 L26 58 L48 26 H34 L37 6Z"],
  'pylon': ["M22 58 L29 8 H35 L42 58", "M12 18 H52", "M16 30 H48", "M26 36 L39 50 M38 36 L25 50 M27 22 L37 30 M37 22 L27 30",
            "M12 18 V23 M52 18 V23 M16 30 V35 M48 30 V35", "M18 58 H46"],
+ 'medcross': ["M25 8 H39 V25 H56 V39 H39 V56 H25 V39 H8 V25 H25 Z"],
 }
 CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'pahomije': ['inkwell', 'book', 'quill'],
@@ -85,6 +86,7 @@ CARDS = {  # name -> glyphs left to right (the middle one is drawn larger)
  'art-sale-result': ['palette', 'easel', 'coins'],
  'winter-workshops': ['book', 'snowflake', 'scissors'],
  'power-cut': ['pylon', 'bolt', 'clock'],
+ 'health-holidays': ['snowflake', 'medcross', 'clock'],
 }
 
 def svg(glyphs, bg=('#2b4a3c', '#1d382c'), ink='#f2ead8'):
