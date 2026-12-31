@@ -3151,6 +3151,122 @@
    "seen": "2026-12-31",
    "status": "done",
    "title": "Run 31 Dec 12:10–12:20 Belgrade (scheduled 12:07, fired 12:09): nothing new to publish or propose; 1 skipped (bacvesti shop ad). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (31.12–03.01) via Chrome no-store, last-modified 30.12 23:31 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци); 31.12 only Ruma; 01–03.01 empty. Meteoalarm 31.12: yellow only JZ; 01.01, 02.01 all green; 03.01 not issued. beocinuzivo WP API newest 30.12 13:51 (known). bacvesti newest 31.12 08:30 (ad, skipped). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed); water ban 7.12 not lifted. beocin.rs newest ?id=2584 (2585–2600 empty). gspns.rs/aktuelno newest 28.12 (published). 021.rs tag Beočin: newest 463344 (known). FB (text only): JKP Beočin newest 28.12 (known); РАКОВАЦ: politics; «моје село»: politics, fish ad (known), DZ hours (published); Sve i svašta: ads, AI-content share, politics; KC Beočin: winter camp (known); TO Bač newest 29.12 reminder (known); LAG newest 12.12. WebSearch (Beočin/Rakovac, Vajska/Bač/Provala, Fruška gora, 021/rtv/nsuzivo/sremske): nothing new. Not re-read: putevi-srbije, npfruskagora, enaplata, transfuzija.rs, kcobeocin.rs, turizambac.rs, RHMZ Danube (read 30.12 21:10, no flood risk). Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — 31.12 hours part now expired; 1/6/7 Jan part still relevant."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/skuplja-putarina-novi-sad-srem/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Motorway tolls up from 1.1.2027 (NS–BG 350 RSD one way instead of 340; Ruma–Šimanovci 220) — beocinuzivo 31.12 17:57, citing Putevi Srbije decision 28.12",
+   "reason": "national toll change (+10 RSD per direction NS–BG), not local; motorway not on the daily Rakovac–Novi Sad route (road 119)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/kultura/zavicajna-zbirka-beocin/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Local heritage collection of library «Jovan Grčić Milenko» placed in KC Beočin hall, digitization",
+   "reason": "already skipped as KC digital library 30.12; report, no action for residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/16-minuta-tisine-novi-sad-1-januar/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "16 minutes of silence in Novi Sad 1.1 11:52 (Railway station, intersection blocked)",
+   "reason": "Novi Sad, political/commemorative gathering"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/kvalitet-vazduha-novi-sad-odgovor/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Air quality complaint in a Novi Sad street",
+   "reason": "Novi Sad, not Beočin"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/pokret-bravo-prijave-radni-sati/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Civic movement call to Novi Sad public employees",
+   "reason": "politics, Novi Sad"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/frilenseri-prijava-prihoda-cetvrti-kvartal-2026/",
+   "site": "rakovac.rs",
+   "date": "2027-01-15",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Freelancers: Q4 2026 income declaration",
+   "reason": "national tax rule, not local"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/samostalna-uplata-doprinosa-2027/",
+   "site": "rakovac.rs",
+   "date": "2027-01-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Voluntary PIO contributions 2027 from 13,721.28 RSD",
+   "reason": "national, not local"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/studentska-lista-lokalni-pokrajinski-izbori/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Student list and local/provincial elections",
+   "reason": "politics"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/zamena-beba-narodni-front/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Baby mix-up at a Belgrade maternity clinic 28.12",
+   "reason": "not local"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/srecna-nova-2027-godina/",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "Beočin Uživo New Year greeting",
+   "reason": "greeting"
+  },
+  {
+   "key": "fb:jkpbeocin:2026-12-31:new-year-greeting",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "JKP Beočin FB 31.12: New Year greeting card",
+   "reason": "greeting, no service info"
+  },
+  {
+   "key": "fb:turistickaorganizacija.opstinebac:2026-12-31:zagrevanje-report",
+   "site": "vajska.rs",
+   "date": "2026-12-29",
+   "seen": "2026-12-31",
+   "status": "skipped",
+   "title": "TO Bač FB 31.12: photo report «Novogodišnje zagrevanje» (event already past)",
+   "reason": "report on past event"
+  },
+  {
+   "key": "run:2026-12-31-2010",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2026-12-31",
+   "seen": "2026-12-31",
+   "status": "done",
+   "title": "Run 31 Dec 20:08–20:25 Belgrade (scheduled 17:07, fired 20:07): nothing new to publish or propose; 12 skipped (beocinuzivo 31.12 batch of 10 — toll increase national, Novi Sad/politics/national items; JKP Beočin and TO Bač FB greeting/report). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (31.12–03.01) via Chrome no-store, last-modified 31.12 12:29 UTC: no rows for our villages (both alphabets incl. Оџаци); 31.12 only Ruma; 01–03.01 empty. Meteoalarm (issued 31.12 18:36): 31.12, 01.01, 02.01 all green; 03.01 yellow Bačka and Pomoravlje only (Srem green) — no orange/red. beocinuzivo WP API newest 31.12 18:33 (10 new, all skipped). bacvesti newest 31.12 08:30 (known). bac.rs newest 24.12 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed); water ban 7.12 not lifted. beocin.rs newest ?id=2584. gspns.rs/aktuelno newest 28.12 (published). FB (text only): JKP Beočin 31.12 greeting; РАКОВАЦ: greeting, politics; «моје село»: politics; Sve i svašta: animal shelter Bor repost, politics, AI content; KC Beočin newest 30.12 (known); TO Bač 31.12 photo report (skipped); LAG newest 15.12. WebSearch (Beočin/Rakovac, Vajska/Bač, Provala, Fruška gora roads, site:021.rs Beočin): nothing new. putevi-srbije Stanje: fetched page had no mention of our roads (dynamic content may not be in fetch). Not re-read: npfruskagora, enaplata, transfuzija.rs, kcobeocin.rs, turizambac.rs, RHMZ Danube. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — still one source; 1/6/7 Jan part relevant from tomorrow."
   }
  ]
 }
