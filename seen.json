@@ -3275,6 +3275,32 @@
    "seen": "2026-12-31",
    "status": "done",
    "title": "Run 31 Dec 21:10–21:30 Belgrade (scheduled 21:07, fired 21:09; 45 min after the 20:08–20:25 run): nothing new to publish or propose, nothing new skipped. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (31.12–03.01) via Chrome no-store, last-modified 31.12 12:29 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци); 31.12 only Ruma; 01–03.01 empty. Meteoalarm: 31.12, 01.01, 02.01 green; 03.01 yellow Bačka (ba_2) and Pomoravlje only; 04.01 no warnings — no orange/red. beocinuzivo WP API newest 31.12 18:33 (known). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac.rs WP API newest 30.12 12:35 (proposed). FB (text only): РАКОВАЦ newest 4 h greeting (known); «моје село» newest 21 h politics (known); Sve i svašta newest 19 min — lifestyle/ad text (not news); JKP Beočin newest 4 h greeting (known); TO Bač newest 3 h photo report (known); KC Beočin newest 1 day «Zimsko raspustilište» day 3 report (past). WebSearch (Beočin/Rakovac 31.12, Vajska/Bač/Provala, JKP Tvrđava holidays second source): nothing new; no second source for JKP Tvrđava found. Not re-read this run: beocin.rs, bac.rs, gspns.rs, putevi-srbije, npfruskagora, enaplata, transfuzija.rs, kcobeocin.rs, turizambac.rs, RHMZ Danube (all checked in earlier runs today). Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — still one source; 1/6/7 Jan part relevant from tomorrow."
+  },
+  {
+   "key": "fb:jkpbeocin:2026-12-28-1245-fruskogorska",
+   "site": "rakovac.rs",
+   "date": "2026-12-28",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "JKP Beočin FB 28.12 12:45: water interruption in Fruškogorska street, Beočin (valve replacement, until 14:00)",
+   "reason": "past event (28.12), Beočin town, not Rakovac"
+  },
+  {
+   "key": "fb:sveisvasta:2026-12-31-dog-post",
+   "site": "rakovac.rs",
+   "date": "2026-12-31",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "Sve i svašta Beočin 31.12: private post accusing a person at a petrol station of taking a dog",
+   "reason": "private person, unverified accusation"
+  },
+  {
+   "key": "run:2027-01-01-0948",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "done",
+   "title": "Run 1 Jan 09:48–10:10 Belgrade (scheduled 08:07, fired 09:47): nothing new to publish or propose; 2 skipped (JKP Beočin 28.12 Fruškogorska water — past; Sve i svašta private dog post). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) via Chrome no-store, last-modified 31.12 23:31 UTC: no rows for our villages (both alphabets incl. Оџаци); 01–03.01 empty, 04.01 only Vršac. Meteoalarm: 01.01, 02.01 green; 03.01 yellow Bačka (ba_2) and Pomoravlje; 04.01 no map yet — no orange/red. beocinuzivo WP API newest 31.12 18:33 (known). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed). beocin.rs news (known, past). bac.rs (land lease, scholarships — known). gspns.rs/aktuelno holiday timetable (published). transfuzija.rs: nothing for Beočin/Bač. FB (text only): РАКОВАЦ newest 1 h shared text + political repost + greeting (not news); «моје село» newest 11 h admin video without caption (not news); Sve i svašta ads + private dog post; JKP Beočin newest text post 28.12; KC Beočin newest 30.12 (known); TO Bač 31.12 (known); LAG 12.12. WebSearch (Beočin 1.1, Bač/Vajska, Fruška gora Rakovac): nothing new. Not re-read: putevi-srbije, npfruskagora, enaplata, kcobeocin.rs, turizambac.rs, RHMZ Danube. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — one source; 1 Jan part is today, 6/7 Jan still ahead."
   }
  ]
 }
