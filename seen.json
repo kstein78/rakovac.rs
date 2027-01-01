@@ -3393,6 +3393,27 @@
    "seen": "2027-01-01",
    "status": "done",
    "title": "Run 1 Jan 20:00–20:35 Belgrade (scheduled 17:07, fired 19:58): 1 published on all three sites (RHMZ early snow announcement 4–5 Jan, 2027-01-01-snow-warning-4-5-jan; Build and deploy success; all langs + home checked), 0 proposed, 6 skipped (beocinuzivo 1.1: KC theatre shows 4–5 Jan — pending details; repeat vote 10.1 — none in Beočin/Bač; temporary financing; national minimum wage; first baby Betanija; FB РАКОВАЦ private dog post). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) via Chrome no-store, last-modified 31.12 23:31 UTC (unchanged): no rows for our villages. Meteoalarm: 01–02.01 Srem/Bačka green; 03.01 Srem green, Bačka (bc) green — yellow was Banat (ba, wind) and Pomoravlje; 04.01 Srem + Bačka yellow snow (valid from 19:06); 05.01 no map. NOTE: region code ba = Banat, bc = Bačka — earlier runs wrongly reported «ba_2 Bačka» for 03.01. RHMZ upozorenja: snow early announcement 1.1 13:40 (published); no hydro warnings. beocinuzivo WP API newest 1.1 14:12 (5 new, see above). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed). beocin.rs newest 28.12 (known). bac.rs newest 24.12 (known). gspns.rs/aktuelno 28.12 holiday timetable (published). kcobeocin.rs: phones 021/870-230 = 021/2970-230 (both listed). FB (text only): KC Beočin newest 30.12 (shows 4–5 Jan announced); JKP Beočin newest 1 day greeting (known); РАКОВАЦ: private dog post + greetings; «моје село»: reshared 2025 video, known items; Sve i svašta: ads/live streams; TO Bač 31.12 (known); LAG 15.12. WebSearch (RHMZ snow, Beočin sneg, Bač/Vajska): only the snow item. Not re-read: transfuzija.rs, putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — 6/7 Jan still ahead."
+  },
+  {
+   "key": "https://www.021.rs/novi-sad/vesti/466598/velika-havarija-u-novom-sadu-sta-se-desava-sa-strujom-i-vodom",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "Big outage in Novi Sad 1.1.2027: transformer station fault from ~12:00 (EDS via Dnevnik 12:17), most of the city without water, heating plants Jug/Istok/GRS without power (Toplana via 021 14:30), partial restoration (021 17:24). Reshared in «Раковац – моје село» 13:48 from NoviSad.com 12:14.",
+   "sources": [
+    "https://www.dnevnik.rs/novi-sad/servisne-informacije/delovi-novog-sada-ostali-bez-struje-vode-havarija-na-transformatorskoj-stanici-ekipe-na-terenu-2027-01-01",
+    "https://www.021.rs/novi-sad/servisne-informacije/466586/novosadjani-danas-i-bez-grejanja-sve-izazvao-nestanak-struje"
+   ],
+   "reason": "Novi Sad city only; none of the articles mention Beočin, Rakovac, Sremska Kamenica or Srem villages; JKP Beočin FB silent (newest 28.12 + greeting); ED has no planned rows. Re-check next run if JKP Beočin / beocinuzivo report effects on Rakovac."
+  },
+  {
+   "key": "run:2027-01-01-2110",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "done",
+   "title": "Run 1 Jan 21:10–21:30 Belgrade (scheduled 21:07, fired 21:09; ~35 min after the 20:00–20:35 run): nothing new to publish or propose; 1 skipped (Novi Sad 1.1 power/water outage — city only, our villages not mentioned). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) no-store, last-modified 31.12 23:31 UTC (unchanged): no rows for our villages (04.01 only Vršac). Meteoalarm: 02.01 sr/bc green; 03.01 sr/bc green (ba yellow); 04.01 sr/bc yellow (snow); 05.01 map not out. RHMZ upozorenja: only snow early announcement 1.1 13:40 (published). beocinuzivo WP API newest 1.1 14:12 (known). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac newest 30.12 (proposed). beocin.rs newest 28.12; bac.rs newest 24.12 (known). transfuzija.rs: field-action schedule not found on page (no Beočin/Bač mention). FB (text only): РАКОВАЦ known; «моје село» reshare of Novi Sad outage (skipped); Sve i svašta ad; JKP Beočin newest 28.12; KC Beočin 30.12; TO Bač 31.12. Not re-read: putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels, gspns. Open proposal unchanged: vajska draft/2026-12-30-jkp-tvrdjava-holidays (6/7 Jan ahead)."
   }
  ]
 }
