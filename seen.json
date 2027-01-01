@@ -3309,6 +3309,90 @@
    "seen": "2027-01-01",
    "status": "done",
    "title": "Run 1 Jan 13:10–13:14 Belgrade (scheduled 12:07, fired 13:09): nothing new to publish or propose, nothing new skipped. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) via Chrome no-store, last-modified 31.12 23:31 UTC (unchanged): no rows for our villages (both alphabets incl. Оџаци). Meteoalarm: 01.01, 02.01, 04.01 no warning images; 03.01 yellow Bačka (ba_2) and Pomoravlje — no orange/red. RHMZ upozorenja 01.01: no meteo/hydro warnings. beocinuzivo WP API newest 31.12 18:33 (known). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed). beocin.rs newest 28.12 (known). bac.rs newest 24.12 (known). gspns.rs/aktuelno: holiday timetable 28.12 (published). transfuzija.rs home: nothing for Beočin/Bač. putevi-srbije home: nothing naming our area (road-status page not re-read). FB (text only): РАКОВАЦ newest 12 min New Year greeting + shared text (not news); «моје село» newest 14 h (known video); Sve i svašta: shared video, PS4 ad, beauty ad; JKP Beočin newest 20 h greeting (known); KC Beočin newest 2 days (known); TO Bač 31.12 (known); LAG 15.12. WebSearch (Beočin, Bač/Vajska/Bođani, RHMZ, Provala): nothing new. Not re-read: npfruskagora, enaplata, kcobeocin.rs, turizambac.rs, Danube levels. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — 6/7 Jan still ahead."
+  },
+  {
+   "key": "rhmz:2027-01-01-1340-rana-najava-sneg-4-5-jan",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-04",
+   "seen": "2027-01-01",
+   "status": "published",
+   "title": "RHMZ early snow announcement (1.1 13:40, valid until 5.1 18:31): snow from night Sun→Mon 3/4 Jan, Mon–Tue 4–5 Jan; lowlands of northern/western/southern Serbia 5–10 cm, locally ~15; hilly 10–20; Meteoalarm 4.1 (valid from 19:06 1.1): Srem and Bačka (bc) yellow — snow, smaller snow cover; 5.1 map not yet out. Not top (yellow).",
+   "url": "https://rakovac.rs/ru/news/2027-01-01-snow-warning-4-5-jan/",
+   "also": [
+    "https://vajska.rs/ru/news/2027-01-01-snow-warning-4-5-jan/",
+    "https://provala.rs/ru/news/2027-01-01-snow-warning-4-5-jan/"
+   ],
+   "draft": "draft/2027-01-01-snow-warning-4-5-jan (all three repos)",
+   "sources": [
+    "https://www.hidmet.gov.rs/latin/upozorenja/index.php",
+    "https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2027-01-04",
+    "https://n1info.rs/vesti/rhmz-najavio-sneg-sirom-srbije-od-nedelje-uvece",
+    "https://www.mojnovisad.com/stize-prava-zima-rhmz-najavio-sneg-i-formiranje-sneznog-pokrivaca-i-na-severu-srbije/",
+    "https://vreme.com/drustvo/rhmz-najavljuje-sneg-u-vecem-delu-srbije-lokalno-i-do-20-centimetara/"
+   ],
+   "reason": "auto-published: official RHMZ (upozorenja + Meteoalarm) + media N1 14:21, Moj Novi Sad 18:58, Vreme 15:45 — all cite RHMZ, figures match. Covers: rakovac village-garden-snow (Kosta), vajska/provala new card-snow-warning (tree, snowflake, lantern). Build and deploy success on all three; all languages + home checked."
+  },
+  {
+   "key": "https://beocinuzivo.rs/desavanja/predstave-beocin/zimsko-raspustiliste-u-beocinu-predstave/",
+   "site": "rakovac.rs",
+   "date": "2027-01-04",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "KC Beočin winter holiday camp continues Mon 4 and Tue 5 Jan with theatre shows for children (KC FB post «Treći dan zimskog raspustilišta» 30.12 + beocinuzivo 1.1 14:07)",
+   "reason": "PENDING details: organizer confirmed only the dates — no titles, start time, venue or age. Re-check KC Beočin FB / kcobeocin.rs / beocinuzivo on 2–3 Jan; when the programme is posted (new URL) publish (KC = official + beocinuzivo). Dec part published 25.12 (2026-12-25-kc-winter-workshops)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/ponovno-glasanje-10-januara/",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2027-01-10",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "Repeat presidential vote Sun 10 Jan at 11 polling stations; none in Beočin municipality (Bačka Palanka no. 19, Žabalj no. 30)",
+   "reason": "election topic; none of our municipalities affected"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/privremeno-finansiranje-srbije-beocin/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "Temporary financing of Serbia: 12,156,818 RSD non-earmarked transfer for Beočin for Q1",
+   "reason": "budget/politics, no direct effect on residents"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/minimalna-zarada-penzije-ebolovanje-2027/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "Minimum wage, pensions, e-sick-leave from 2027",
+   "reason": "national rules, not local"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/prva-beba-rodjena-u-betaniji-2027/",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "First baby of 2027 born at Betanija (Novi Sad)",
+   "reason": "not local; private persons"
+  },
+  {
+   "key": "fb:47046637665:2027-01-01:dog-puppies",
+   "site": "rakovac.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "skipped",
+   "title": "РАКОВАЦ group 1.1: private post — dog with five puppies on the way to the swing on the hill, asking whom to call",
+   "reason": "private person request, not news"
+  },
+  {
+   "key": "run:2027-01-01-2000",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-01",
+   "seen": "2027-01-01",
+   "status": "done",
+   "title": "Run 1 Jan 20:00–20:35 Belgrade (scheduled 17:07, fired 19:58): 1 published on all three sites (RHMZ early snow announcement 4–5 Jan, 2027-01-01-snow-warning-4-5-jan; Build and deploy success; all langs + home checked), 0 proposed, 6 skipped (beocinuzivo 1.1: KC theatre shows 4–5 Jan — pending details; repeat vote 10.1 — none in Beočin/Bač; temporary financing; national minimum wage; first baby Betanija; FB РАКОВАЦ private dog post). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) via Chrome no-store, last-modified 31.12 23:31 UTC (unchanged): no rows for our villages. Meteoalarm: 01–02.01 Srem/Bačka green; 03.01 Srem green, Bačka (bc) green — yellow was Banat (ba, wind) and Pomoravlje; 04.01 Srem + Bačka yellow snow (valid from 19:06); 05.01 no map. NOTE: region code ba = Banat, bc = Bačka — earlier runs wrongly reported «ba_2 Bačka» for 03.01. RHMZ upozorenja: snow early announcement 1.1 13:40 (published); no hydro warnings. beocinuzivo WP API newest 1.1 14:12 (5 new, see above). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac.rs newest 30.12 12:35 (proposed). beocin.rs newest 28.12 (known). bac.rs newest 24.12 (known). gspns.rs/aktuelno 28.12 holiday timetable (published). kcobeocin.rs: phones 021/870-230 = 021/2970-230 (both listed). FB (text only): KC Beočin newest 30.12 (shows 4–5 Jan announced); JKP Beočin newest 1 day greeting (known); РАКОВАЦ: private dog post + greetings; «моје село»: reshared 2025 video, known items; Sve i svašta: ads/live streams; TO Bač 31.12 (known); LAG 15.12. WebSearch (RHMZ snow, Beočin sneg, Bač/Vajska): only the snow item. Not re-read: transfuzija.rs, putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels. Open proposal unchanged (no reply): vajska draft/2026-12-30-jkp-tvrdjava-holidays — 6/7 Jan still ahead."
   }
  ]
 }
