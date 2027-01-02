@@ -3486,6 +3486,23 @@
    "seen": "2027-01-02",
    "status": "done",
    "title": "Run 2 Jan 16:25–17:05 Belgrade (scheduled 12:07, fired 16:24; no 08:07 run recorded today): 1 update published on all three sites (snow article 2027-01-01-snow-warning-4-5-jan updated with RHMZ warning 2.1 09:55; Build and deploy success, rakovac jobs build/pages/live success; all languages + home pages checked live), 0 new items, 0 proposed, 5 skipped. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (02–05.01) no-store, last-modified 01.01 23:30 UTC: no rows for our villages (04.01 only Vršac). Meteoalarm: 02–03.01 sr/bc green (ba yellow); 04.01 sr/bc yellow snow (valid from 10:00 2.1; su/po/is/jz orange); 05–06.01 maps not out. RHMZ upozorenja: 2.1 09:55 heavy precipitation + snow warnings (3/4 and 4.1), no hydro warning. RHMZ forecast 2.1 11:00: Novi Sad Mon min 0 max 2. beocinuzivo WP API newest 2.1 16:12 (4 new: blood donation, Mićin, Reljanović, snow in Srem). bacvesti newest 31.12 (known). jkptvrdjavabac newest 30.12 (proposed). beocin.rs newest 28.12; bac.rs newest 24.12 (known). gspns.rs/aktuelno 28.12 holiday timetable (known). FB (text only, zoom of one JKP post = New Year card): JKP Beočin newest greeting 1.1 (known) + 28.12 water; KC Beočin 30.12; РАКОВАЦ 1.1 dog post (known); «моје село» 2.1 reshare of 2023 post; Sve i svašta song text; TO Bač 31.12; LAG 26.12. WebSearch (Beočin/Rakovac, Vajska/Bač, RHMZ snow): nothing new. Not re-read: transfuzija.rs (covered via beocinuzivo/021), putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels (RHMZ: no hydro warning). Open proposal unchanged: vajska draft/2026-12-30-jkp-tvrdjava-holidays (6/7 Jan ahead)."
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/putovanja-u-11-zemalja-bliskog-istoka/",
+   "site": "rakovac.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "MFA advises against travel to 11 Middle East countries (beocinuzivo 2.1 16:27)",
+   "reason": "national/international, not local"
+  },
+  {
+   "key": "run:2027-01-02-1710",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "done",
+   "title": "Run 2 Jan 17:10–17:30 Belgrade (scheduled 17:07, fired 17:09; ~5 min after the 16:25–17:05 run): nothing new to publish or propose; 1 skipped (MFA Middle East travel advice). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (02–05.01) no-store, last-modified 01.01 23:30 UTC (unchanged): no rows for our villages (04.01 only Vršac). Meteoalarm: 03.01 sr/bc green; 04.01 sr/bc yellow snow (valid from 10:00 2.1); 05–06.01 maps not out. RHMZ upozorenja: still 2.1 09:55 (published). beocinuzivo WP API newest 2.1 16:27 (skipped). bacvesti newest 31.12 08:30; jkptvrdjavabac newest 30.12 (proposed); beocin.rs newest 28.12; bac.rs newest 24.12 (all known). FB (text only): JKP Beočin newest 2 days (known); РАКОВАЦ 1.1 dog post (known); «моје село» 2023 reshare (known); Sve i svašta private song text (not news); KC Beočin 30.12; TO Bač 31.12. WebSearch Beočin/Rakovac, Bač/Vajska/Provala: nothing new. Not re-read: transfuzija.rs, putevi-srbije, npfruskagora, enaplata, turizambac.rs, gspns, LAG, Danube levels (RHMZ: no hydro warning). Open proposal unchanged: vajska draft/2026-12-30-jkp-tvrdjava-holidays (6/7 Jan ahead)."
   }
  ]
 }
