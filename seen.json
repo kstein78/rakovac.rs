@@ -3414,6 +3414,78 @@
    "seen": "2027-01-01",
    "status": "done",
    "title": "Run 1 Jan 21:10–21:30 Belgrade (scheduled 21:07, fired 21:09; ~35 min after the 20:00–20:35 run): nothing new to publish or propose; 1 skipped (Novi Sad 1.1 power/water outage — city only, our villages not mentioned). Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (01–04.01) no-store, last-modified 31.12 23:31 UTC (unchanged): no rows for our villages (04.01 only Vršac). Meteoalarm: 02.01 sr/bc green; 03.01 sr/bc green (ba yellow); 04.01 sr/bc yellow (snow); 05.01 map not out. RHMZ upozorenja: only snow early announcement 1.1 13:40 (published). beocinuzivo WP API newest 1.1 14:12 (known). bacvesti newest 31.12 08:30 (known). jkptvrdjavabac newest 30.12 (proposed). beocin.rs newest 28.12; bac.rs newest 24.12 (known). transfuzija.rs: field-action schedule not found on page (no Beočin/Bač mention). FB (text only): РАКОВАЦ known; «моје село» reshare of Novi Sad outage (skipped); Sve i svašta ad; JKP Beočin newest 28.12; KC Beočin 30.12; TO Bač 31.12. Not re-read: putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels, gspns. Open proposal unchanged: vajska draft/2026-12-30-jkp-tvrdjava-holidays (6/7 Jan ahead)."
+  },
+  {
+   "key": "rhmz:2027-01-02-0955-upozorenje-sneg-3-4-jan",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "published",
+   "title": "RHMZ warning 2.1 09:55 (valid 2.1 09:56 – 4.1 09:56): rain to wet snow on Sun evening 3.1 in W/SW, night to Mon 4.1 elsewhere; 10–20 cm lowlands / 20–30 cm hills only SW–central–east; elsewhere smaller snow cover. Meteoalarm (from 2.1 10:00): Srem and Bačka yellow on 4.1 (snow, smaller snow cover), none on 3.1; 5.1 map not out.",
+   "sources": [
+    "https://www.hidmet.gov.rs/latin/upozorenja/index.php",
+    "https://www.meteoalarm.rs/latin/meteo_alarm_region.php?reg=sr&dat=2027-01-04",
+    "https://www.meteoalarm.rs/latin/meteo_alarm_region.php?reg=bc&dat=2027-01-04",
+    "https://beocinuzivo.rs/servisne-informacije/sneg-u-sremu-fruska-gora/"
+   ],
+   "draft": "draft/2027-01-02-snow-warning-update (all three repos)",
+   "reason": "update of the 1.1 article (not a new item): title, lead and an update block at the top; early announcement kept below under its own heading. Two sources: RHMZ + Meteoalarm (official) + Beočin Uživo 2.1 15:27 citing RHMZ 9:55 (rakovac). Yellow → no top.",
+   "published": "2027-01-02",
+   "commit": "rakovac 9bbca2f, vajska 91846a6, provala 0a8f158",
+   "url": "https://rakovac.rs/ru/news/2027-01-01-snow-warning-4-5-jan/ ; https://vajska.rs/ru/news/2027-01-01-snow-warning-4-5-jan/ ; https://provala.rs/ru/news/2027-01-01-snow-warning-4-5-jan/"
+  },
+  {
+   "key": "https://beocinuzivo.rs/servisne-informacije/davanje-krvi-u-novom-sadu-5-i-9-januara/",
+   "site": "rakovac.rs, vajska.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "Blood donation 4–10 Jan: Novi Sad SNP hall Tue 5.1 10–13, ZTK Sat 9.1 8–12; Ruma 4.1, Sr. Mitrovica 5.1, Sombor 4.1, Gajdobra 5.1 etc.; no action in Beočin (or Bač) municipality; none on 6–7 Jan",
+   "reason": "no action in our municipalities (precedent 20.12: schedule without Beočin/Bač skipped)"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/vesti-iz-drustva-beocin/micin-o-nestanku-vode-u-novom-sadu/",
+   "site": "rakovac.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "Official on 1 Jan Novi Sad water outage and backup power",
+   "reason": "Novi Sad city only"
+  },
+  {
+   "key": "https://beocinuzivo.rs/vesti/politika/reljanovic-najavio-proveru-partijskog-zaposljavanja/",
+   "site": "rakovac.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "Announced check of party employment in public sector",
+   "reason": "politics, national"
+  },
+  {
+   "key": "fb:162591316887245:2027-01-02:reshare-2023",
+   "site": "rakovac.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "«Раковац – моје село» 2.1: reshare of a 2023 post; «Да ли знамо шта једемо» generic post",
+   "reason": "not news"
+  },
+  {
+   "key": "fb:407473320017011:2027-01-02:song-text",
+   "site": "rakovac.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "skipped",
+   "title": "Sve i svašta Beočin 2.1: private person's song text",
+   "reason": "not news"
+  },
+  {
+   "key": "run:2027-01-02-1625",
+   "site": "rakovac.rs, vajska.rs, provala.rs",
+   "date": "2027-01-02",
+   "seen": "2027-01-02",
+   "status": "done",
+   "title": "Run 2 Jan 16:25–17:05 Belgrade (scheduled 12:07, fired 16:24; no 08:07 run recorded today): 1 update published on all three sites (snow article 2027-01-01-snow-warning-4-5-jan updated with RHMZ warning 2.1 09:55; Build and deploy success, rakovac jobs build/pages/live success; all languages + home pages checked live), 0 new items, 0 proposed, 5 skipped. Push dry-run OK. Chrome CONNECTED. ED NoviSad Dan_0–3 (02–05.01) no-store, last-modified 01.01 23:30 UTC: no rows for our villages (04.01 only Vršac). Meteoalarm: 02–03.01 sr/bc green (ba yellow); 04.01 sr/bc yellow snow (valid from 10:00 2.1; su/po/is/jz orange); 05–06.01 maps not out. RHMZ upozorenja: 2.1 09:55 heavy precipitation + snow warnings (3/4 and 4.1), no hydro warning. RHMZ forecast 2.1 11:00: Novi Sad Mon min 0 max 2. beocinuzivo WP API newest 2.1 16:12 (4 new: blood donation, Mićin, Reljanović, snow in Srem). bacvesti newest 31.12 (known). jkptvrdjavabac newest 30.12 (proposed). beocin.rs newest 28.12; bac.rs newest 24.12 (known). gspns.rs/aktuelno 28.12 holiday timetable (known). FB (text only, zoom of one JKP post = New Year card): JKP Beočin newest greeting 1.1 (known) + 28.12 water; KC Beočin 30.12; РАКОВАЦ 1.1 dog post (known); «моје село» 2.1 reshare of 2023 post; Sve i svašta song text; TO Bač 31.12; LAG 26.12. WebSearch (Beočin/Rakovac, Vajska/Bač, RHMZ snow): nothing new. Not re-read: transfuzija.rs (covered via beocinuzivo/021), putevi-srbije, npfruskagora, enaplata, turizambac.rs, Danube levels (RHMZ: no hydro warning). Open proposal unchanged: vajska draft/2026-12-30-jkp-tvrdjava-holidays (6/7 Jan ahead)."
   }
  ]
 }
