@@ -1,10 +1,19 @@
 ---
-title: 'Snow from Sunday night: RHMZ expects 5–10 cm in the lowlands of northern Serbia on 4 and 5 January'
+title: 'Snow on the night to Monday, 4 January: RHMZ warning, yellow level for Srem'
 date: '2027-01-01T19:52:00+01:00'
 feed: local
 cover: village-garden-snow
-lead: 'On Friday, 1 January, the Republic Hydrometeorological Service of Serbia (RHMZ) issued an early announcement of snowfall: from the night of Sunday to Monday, and on Monday and Tuesday, 4 and 5 January, snow is expected with a snow cover forming. In the lowlands of northern Serbia the RHMZ expects 5 to 10 cm, locally about 15 cm. On the Meteoalarm map, Srem and so Rakovac is on yellow for Monday.'
+lead: 'Updated 2 January. On Saturday, 2 January, at 9:55 the RHMZ issued a snow warning: during the night from Sunday to Monday, 3 to 4 January, rain will turn into wet snow and a snow cover will form. For Srem, and so Rakovac, the RHMZ expects a smaller snow cover, without giving a depth in centimetres; on the Meteoalarm map Srem is on yellow for Monday, 4 January. The most snow, 10–20 cm in the lowlands, is expected in south-western, central and eastern Serbia.'
 ---
+
+**Update, Saturday 2 January.** At 9:55 the RHMZ issued a warning of snow and a snow cover forming for 3/4 and 4 January, which refines the early announcement of 1 January:
+
+- **When:** on Sunday evening, 3 January, in western and south-western Serbia, and **during the night to Monday, 4 January, elsewhere too**, rain will turn into wet snow and a snow cover will form.
+- **How much:** where precipitation is heaviest (from the south-west through central to eastern Serbia), 10–20 cm in the lowlands and 20–30 cm in hilly and mountain areas, locally more. **Elsewhere, a smaller snow cover**; the RHMZ gave no depth in centimetres for Srem.
+- **Meteoalarm** (valid from 10:00 on 2 January): **Srem is on yellow for Monday, 4 January**: snow with a small snow cover forming; snow on the roads and slippery roads are possible. There is no warning for Srem for Sunday, 3 January. The map for Tuesday, 5 January, has not been published yet.
+- The RHMZ warning is valid until 9:56 on Monday, 4 January.
+
+## Early announcement of 1 January
 
 On Friday, 1 January 2027, at 13:40 the RHMZ published an **early announcement of snowfall for Serbia for 4 and 5 January**:
 
@@ -32,4 +41,4 @@ Rakovac lies on the slopes of Fruška Gora: the roads towards Sremska Kamenica a
 
 All useful numbers are on the [Useful information]({{< relref "useful" >}}) page. The forecast may still change: we will follow the RHMZ updates.
 
-Sources: [RHMZ — upozorenja](https://www.hidmet.gov.rs/latin/upozorenja/index.php), [RHMZ — Meteoalarm, 4 January](https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2027-01-04), [N1](https://n1info.rs/vesti/rhmz-najavio-sneg-sirom-srbije-od-nedelje-uvece), [Moj Novi Sad](https://www.mojnovisad.com/stize-prava-zima-rhmz-najavio-sneg-i-formiranje-sneznog-pokrivaca-i-na-severu-srbije/), [Vreme](https://vreme.com/drustvo/rhmz-najavljuje-sneg-u-vecem-delu-srbije-lokalno-i-do-20-centimetara/).
+Sources: [RHMZ — upozorenja](https://www.hidmet.gov.rs/latin/upozorenja/index.php), [RHMZ — Meteoalarm, 4 January](https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2027-01-04), [N1](https://n1info.rs/vesti/rhmz-najavio-sneg-sirom-srbije-od-nedelje-uvece), [Moj Novi Sad](https://www.mojnovisad.com/stize-prava-zima-rhmz-najavio-sneg-i-formiranje-sneznog-pokrivaca-i-na-severu-srbije/), [Vreme](https://vreme.com/drustvo/rhmz-najavljuje-sneg-u-vecem-delu-srbije-lokalno-i-do-20-centimetara/), [RHMZ — Meteoalarm, Srem, 4 January](https://www.meteoalarm.rs/latin/meteo_alarm_region.php?reg=sr&dat=2027-01-04), [Beočin Uživo](https://beocinuzivo.rs/servisne-informacije/sneg-u-sremu-fruska-gora/).

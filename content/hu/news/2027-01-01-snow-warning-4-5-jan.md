@@ -1,10 +1,19 @@
 ---
-title: 'Havazás vasárnap éjjeltől: az RHMZ 5–10 cm havat vár Észak-Szerbia alföldjein január 4-én és 5-én'
+title: 'Havazás hétfőre virradó éjjel, január 4-én: RHMZ-figyelmeztetés, a Szerémségben sárga fokozat'
 date: '2027-01-01T19:52:00+01:00'
 feed: local
 cover: village-garden-snow
-lead: 'A Szerb Köztársasági Hidrometeorológiai Intézet (RHMZ) január 1-jén, pénteken korai előrejelzést adott ki havazásra: vasárnapról hétfőre virradó éjjeltől, valamint hétfőn és kedden, január 4-én és 5-én havazás várható, hótakaró kialakulásával. Észak-Szerbia alacsonyabb fekvésű vidékein az RHMZ 5–10 cm-t, helyenként mintegy 15 cm-t vár. A Meteoalarm térképén a Szerémség, így Rakovac is, hétfőre sárga figyelmeztetést kapott.'
+lead: 'Frissítve január 2-án. Az RHMZ január 2-án, szombaton 9:55-kor figyelmeztetést adott ki havazásra: vasárnapról hétfőre virradó éjjel, január 3-áról 4-re az eső nedves hóba megy át, hótakaró alakul ki. A Szerémségre, így Rakovacra is, az RHMZ kisebb hótakarót vár, centiméterben megadott vastagság nélkül; a Meteoalarm térképén a Szerémség hétfőre, január 4-re sárga fokozatú figyelmeztetést kapott. A legtöbb hó, az alacsonyabb fekvésű vidékeken 10–20 cm, Délnyugat-, Közép- és Kelet-Szerbiában várható.'
 ---
+
+**Frissítés, január 2., szombat.** Az RHMZ 9:55-kor figyelmeztetést adott ki havazásra és hótakaró kialakulására január 3/4-re és 4-re, amely pontosítja a január 1-jei korai előrejelzést:
+
+- **Mikor:** vasárnap este, január 3-án Nyugat- és Délnyugat-Szerbiában, **a hétfőre, január 4-re virradó éjjel pedig a többi területen is** az eső nedves hóba megy át, hótakaró alakul ki.
+- **Mennyi:** ahol a csapadék a legerősebb lesz (Délnyugat-Szerbiától a középső részeken át Kelet-Szerbiáig), az alacsonyabb fekvésű vidékeken 10–20 cm, a dombos és hegyvidéki területeken 20–30 cm, helyenként több. **A többi területen kisebb hótakaró**; a Szerémségre az RHMZ nem adott meg vastagságot centiméterben.
+- **Meteoalarm** (január 2., 10:00-tól érvényes): **a Szerémség hétfőre, január 4-re sárga fokozatú figyelmeztetést kapott**: havazás kisebb hótakaró kialakulásával, havas és csúszós utak lehetségesek. Vasárnapra, január 3-ra a Szerémségre nincs figyelmeztetés. A január 5-i, keddi térkép még nem jelent meg.
+- Az RHMZ figyelmeztetése hétfőig, január 4-én 9:56-ig érvényes.
+
+## Korai előrejelzés január 1-jén
 
 2027. január 1-jén, pénteken 13:40-kor az RHMZ **korai előrejelzést tett közzé a január 4-i és 5-i szerbiai havazásról**:
 
@@ -32,4 +41,4 @@ Rakovac a Fruška Gora lejtőin fekszik: a hegyen át Sremska Kamenica és Irig 
 
 Minden hasznos telefonszám a [Hasznos információk]({{< relref "useful" >}}) oldalon található. Az előrejelzés még változhat: követjük az RHMZ frissítéseit.
 
-Források: [RHMZ — upozorenja](https://www.hidmet.gov.rs/latin/upozorenja/index.php), [RHMZ — Meteoalarm, január 4.](https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2027-01-04), [N1](https://n1info.rs/vesti/rhmz-najavio-sneg-sirom-srbije-od-nedelje-uvece), [Moj Novi Sad](https://www.mojnovisad.com/stize-prava-zima-rhmz-najavio-sneg-i-formiranje-sneznog-pokrivaca-i-na-severu-srbije/), [Vreme](https://vreme.com/drustvo/rhmz-najavljuje-sneg-u-vecem-delu-srbije-lokalno-i-do-20-centimetara/).
+Források: [RHMZ — upozorenja](https://www.hidmet.gov.rs/latin/upozorenja/index.php), [RHMZ — Meteoalarm, január 4.](https://www.meteoalarm.rs/latin/meteo_alarm.php?ma_datum=2027-01-04), [N1](https://n1info.rs/vesti/rhmz-najavio-sneg-sirom-srbije-od-nedelje-uvece), [Moj Novi Sad](https://www.mojnovisad.com/stize-prava-zima-rhmz-najavio-sneg-i-formiranje-sneznog-pokrivaca-i-na-severu-srbije/), [Vreme](https://vreme.com/drustvo/rhmz-najavljuje-sneg-u-vecem-delu-srbije-lokalno-i-do-20-centimetara/), [RHMZ — Meteoalarm, Szerémség, január 4.](https://www.meteoalarm.rs/latin/meteo_alarm_region.php?reg=sr&dat=2027-01-04), [Beočin Uživo](https://beocinuzivo.rs/servisne-informacije/sneg-u-sremu-fruska-gora/).
